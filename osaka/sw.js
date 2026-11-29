@@ -1,4 +1,4 @@
-const CACHE = 'osaka-planner-v98';
+const CACHE = 'osaka-planner-v99';
 const CORE = [
   './',
   './index.html',
