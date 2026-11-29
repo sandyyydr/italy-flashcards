@@ -3150,6 +3150,7 @@ function renderPlaces(){
   const plCnt = l => PLACES.filter(p=>p.l===l).length;
   const plLbl = {pf1:'① 확정 일정 '+plCnt(1), pf2:'② 맛집·카페 '+plCnt(2), pf3:'③ 쇼핑·기타 '+plCnt(3), pf4:'🏧 ATM '+plCnt(4)};
   Object.keys(plLbl).forEach(id=>{ const b=document.getElementById(id); if(b) b.textContent=plLbl[id]; });
+  const pf0b=document.getElementById('pf0'); if(pf0b) pf0b.textContent='전체 '+PLACES.length;
   const apBtn=document.getElementById('allPlBtn');
   if(apBtn) apBtn.textContent = showAllPlaces ? '⭐ 추천 '+PLACES.length+'곳 숨기기' : '⭐ 추천 '+PLACES.length+'곳 함께 보기';
   const apCnt=document.getElementById('allPlCnt');
