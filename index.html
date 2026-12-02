@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#58cc02">
-<title>이탈리아 회화 플래시카드 · Day 1~4</title>
+<title>이탈리아 회화 플래시카드 · Day 1~5</title>
 <style>
 :root{
   --g:#58cc02; --gd:#46a302; --g-t:#d7ffb8;
@@ -1000,6 +1000,134 @@ const DAYS_DATA = [
       {id:"d4ex3", tag:"상황", q:"사람이 많은 골목에서 앞사람 사이를 지나가야 해요. 가장 짧은 말은?",
        options:["Permesso.", "Prego!", "Arrivederci!", "Nessun problema."], a:0,
        explain:"permesso = 실례(지나갈게요). “Scusi, permesso.”라고 하면 더 정중해요."}
+    ]
+  }
+,
+  {
+    day: 5,
+    title: "1주 실전 응용 & 1주 총복습 (왕초보)",
+    sheet: "cards/day05.png",
+    short: "1주 총복습·응용",
+    sub: "2~4단어 생존 표현 · 공항·호텔·길찾기·인사 한 큐에 꿰기",
+    cards: [
+      /* ---------- 이탈리아어 (왕초보 2~4단어) ---------- */
+      {id:"d5it01", type:"it", tag:"요청 / 구매", chapter:"실전·응용", front:"Posso avere questo?", pron:"포소 아베레 퀘스토", ko:"이거 가질(살) 수 있나요?", en:"Can I have this?",
+       breakdown:[["Posso","제가 ~해도 돼요?"],["avere","갖다 · 가지다"],["questo","이것"]],
+       related:[["Vorrei questo.","이거 원해요(주세요)"],["Quanto costa?","얼마예요?"]],
+       tip:"가게나 카페에서 손가락으로 가리키며 “Posso avere questo?”. 만능 표현이에요.",
+       example:{exText:"Posso avere questo, per favore?", exPron:"포소 아베레 퀘스토, 뻬르 파보레", exMeaning:"이거 가질 수 있을까요, 부탁해요?"}},
+      {id:"d5it02", type:"it", tag:"길찾기", chapter:"실전·응용", front:"Dov’è l’uscita?", pron:"도베 루시타", ko:"출구가 어디예요?", en:"Where is the exit?",
+       breakdown:[["Dov’è","어디예요?"],["l’uscita","그 출구"]],
+       related:[["Dov’è l’entrata?","입구가 어디예요?"],["Dov’è il bagno?","화장실 어디예요?"]],
+       tip:"역·공항·박물관에서 나가는 길을 잃었을 때. ‘도베 루시타?’ 하나면 끝!",
+       example:{exText:"Mi scusi, dov’è l’uscita?", exPron:"미 스쿠지, 도베 루시타", exMeaning:"실례합니다, 출구가 어디예요?"}},
+      {id:"d5it03", type:"it", tag:"결제 확인", chapter:"실전·응용", front:"Posso pagare con carta?", pron:"포소 파가레 콘 카르타", ko:"카드로 결제할 수 있나요?", en:"Can I pay by card?",
+       breakdown:[["Posso","제가 ~해도 돼요?"],["pagare","계산하다"],["con carta","카드로"]],
+       related:[["In contanti","현금으로"],["Il conto, per favore.","계산서 부탁해요"]],
+       tip:"이탈리아 대부분 카드가 되지만, 작은 젤라또 가게나 택시에서 미리 물어볼 때 딱이에요.",
+       example:{exText:"Posso pagare con carta qui?", exPron:"포소 파가레 콘 카르타 퀴", exMeaning:"여기서 카드로 결제할 수 있나요?"}},
+      {id:"d5it04", type:"it", tag:"진행 / 재촉", chapter:"실전·응용", front:"Andiamo!", pron:"안디아모", ko:"출발해요 · 가자!", en:"Let’s go!",
+       breakdown:[["Andiamo","우리 가요 · 가자"]],
+       related:[["Andare","가다"],["Avanti!","앞으로 · 어서요"]],
+       tip:"일행이나 택시기사에게 “자, 출발해요!” 할 때 밝게 외치는 단어예요.",
+       example:{exText:"Va bene, andiamo!", exPron:"바 베네, 안디아모", exMeaning:"좋아요, 출발해요!"}},
+      {id:"d5it05", type:"it", tag:"복습·요청", chapter:"실전·응용", front:"Posso lasciare i bagagli?", pron:"포소 라샤레 이 바갈리", ko:"짐을 맡길 수 있을까요?", en:"Can I leave my bags?",
+       breakdown:[["Posso","제가 ~해도 돼요?"],["lasciare","남겨두다 · 맡기다"],["i bagagli","짐들"]],
+       related:[["i bagagli","수하물 · 짐들"],["per favore","부탁합니다"]],
+       tip:"Day 2 핵심 복습! 호텔 체크인 전후에 짐 맡길 때 쓰는 최고 빈출 문장이에요.",
+       example:{exText:"Posso lasciare i bagagli qui?", exPron:"포소 라샤레 이 바갈리 퀴", exMeaning:"여기 짐을 맡길 수 있을까요?"}},
+      {id:"d5it06", type:"it", tag:"복습·길찾기", chapter:"실전·응용", front:"Dov’è la stazione?", pron:"도베 라 스타치오네", ko:"기차역이 어디예요?", en:"Where is the station?",
+       breakdown:[["Dov’è","어디예요?"],["la stazione","역"]],
+       related:[["la fermata","정류장"],["il binario","승강장"]],
+       tip:"Day 3 핵심 복습! ‘도베 라 ~’ 뒤에 장소만 붙이면 어디든 물어볼 수 있어요.",
+       example:{exText:"Dov’è la stazione Termini?", exPron:"도베 라 스타치오네 테르미니", exMeaning:"테르미니 역이 어디예요?"}},
+      {id:"d5it07", type:"it", tag:"복습·감사", chapter:"실전·응용", front:"Grazie mille!", pron:"그라찌에 밀레", ko:"정말 감사합니다!", en:"Thanks so much!",
+       breakdown:[["Grazie","감사"],["mille","1000 · 매우"]],
+       related:[["Prego!","천만에요!"],["Molto gentile!","정말 친절하시네요!"]],
+       tip:"Day 1·4 핵심 복습! 천(1000) 번 감사하다는 뜻으로 매일 수십 번 쓰게 돼요.",
+       example:{exText:"Grazie mille per l’aiuto!", exPron:"그라찌에 밀레 뻬르 라이우토", exMeaning:"도와주셔서 정말 감사합니다!"}},
+      {id:"d5it08", type:"it", tag:"복습·작별", chapter:"실전·응용", front:"Arrivederci!", pron:"아리베데르치", ko:"안녕히 계세요", en:"Goodbye",
+       breakdown:[["Arrivederci","또 뵈어요 (정중한 작별)"]],
+       related:[["Ciao!","안녕"],["Buona giornata!","좋은 하루 보내세요!"]],
+       tip:"Day 4 핵심 복습! 상점이나 식당 문을 열고 나갈 때 웃으며 한 마디.",
+       example:{exText:"Arrivederci, alla prossima!", exPron:"아리베데르치, 알라 프로시마", exMeaning:"안녕히 계세요, 다음에 또 봐요!"}},
+
+      /* ---------- 영어 (실전 구·덩어리) ---------- */
+      {id:"d5en01", type:"en", tag:"결제", chapter:"실전·응용", front:"Could we pay separately?",
+       ko:"따로 계산할 수 있을까요?",
+       breakdown:[["Could we","저희가 ~할 수 있을까요?"],["pay separately","따로 계산하다"]],
+       related:[["split the bill","계산서 나누다"],["by card","카드로"]],
+       tip:"동행과 각자 카드로 긁거나 나눠서 낼 때 바로 쓰는 덩어리예요.",
+       example:{exText:"Could we pay separately by card?", exPron:"", exMeaning:"저희 각자 카드로 따로 계산할 수 있을까요?"}},
+      {id:"d5en02", type:"en", tag:"확인", chapter:"실전·응용", front:"Just to double-check, is this right?",
+       ko:"확인차 여쭤보는데 이게 맞나요?",
+       breakdown:[["Just to double-check","재확인차"],["is this right?","이게 맞나요?"]],
+       related:[["make sure","확인하다"],["the right platform","맞는 승강장"]],
+       tip:"기차 플랫폼이나 예약 내역이 헷갈릴 때 부담 없이 확인하는 표현이에요.",
+       example:{exText:"Just to double-check, is this train to Florence?", exPron:"", exMeaning:"확인차 여쭤보는데 이 기차가 피렌체행 맞나요?"}},
+      {id:"d5en03", type:"en", tag:"도움 요청", chapter:"실전·응용", front:"Could you give us a hand?",
+       ko:"저희 좀 도와주실 수 있나요?",
+       breakdown:[["Could you","~해주실 수 있나요?"],["give us a hand","도와주다 · 손을 빌려주다"]],
+       related:[["need some help","도움이 필요하다"],["with this bag","이 가방 드는 것"]],
+       tip:"무거운 캐리어를 올리거나 계단에서 손이 모자랄 때 쓰는 다정한 표현이에요.",
+       example:{exText:"Could you give us a hand with this bag?", exPron:"", exMeaning:"이 짐 드는 것 좀 도와주실 수 있을까요?"}},
+      {id:"d5en04", type:"en", tag:"마무리", chapter:"실전·응용", front:"All set, thank you kindly.",
+       ko:"다 됐어요, 친절에 감사드립니다",
+       breakdown:[["All set","다 준비됨 · 완료됨"],["thank you kindly","친절에 진심으로 감사드려요"]],
+       related:[["Everything is fine.","모두 괜찮아요"],["Have a nice day.","좋은 하루 보내세요"]],
+       tip:"체크아웃을 마치거나 서류 작성을 끝냈을 때 직원에게 던지는 세련된 마무리예요.",
+       example:{exText:"We’re all set, thank you kindly.", exPron:"", exMeaning:"저희 다 됐어요, 친절에 감사드립니다."}},
+
+      /* ---------- 단어 (알아듣기 필수) ---------- */
+      {id:"d5w01", type:"word", tag:"단어", chapter:"실전·응용", front:"uscita", pron:"우시타", ko:"출구", en:"exit",
+       breakdown:[["uscita","나가는 곳 · 출구"]],
+       related:[["entrata","입구"],["aperto","열림"]],
+       tip:"공항·지하철역 초록색 표지판에 적힌 단어예요. 출구 찾을 땐 ‘uscita’만 찾으세요.",
+       example:{exText:"L’uscita è a destra.", exPron:"루시타 에 아 데스트라", exMeaning:"출구는 오른쪽에 있어요."}},
+      {id:"d5w02", type:"word", tag:"단어", chapter:"실전·응용", front:"entrata", pron:"엔트라타", ko:"입구", en:"entrance",
+       breakdown:[["entrata","들어가는 곳 · 입구"]],
+       related:[["uscita","출구"],["chiuso","닫힘"]],
+       tip:"박물관이나 성당에 들어갈 때 표지판에 적혀 있어요.",
+       example:{exText:"Dov’è l’entrata principale?", exPron:"도베 렌트라타 프린치팔레", exMeaning:"정문 입구가 어디예요?"}},
+      {id:"d5w03", type:"word", tag:"단어", chapter:"실전·응용", front:"carta", pron:"카르타", ko:"카드 (신용카드)", en:"card",
+       breakdown:[["carta","종이 · 카드 (carta di credito = 신용카드)"]],
+       related:[["contanti","현금"],["pagare","결제하다"]],
+       tip:"직원이 “Carta o contanti?” 하고 물으면 “Carta!” 하고 카드를 보여주세요.",
+       example:{exText:"Pago con carta.", exPron:"파고 콘 카르타", exMeaning:"카드로 계산할게요."}},
+      {id:"d5w04", type:"word", tag:"단어", chapter:"실전·응용", front:"contanti", pron:"콘탄티", ko:"현금", en:"cash",
+       breakdown:[["contanti","현금"]],
+       related:[["carta","카드"],["resto","거스름돈"]],
+       tip:"유로 지폐나 동전을 쓸 땐 “In contanti(현금으로)”라고 해요.",
+       example:{exText:"Solo contanti, grazie.", exPron:"솔로 콘탄티, 그라찌에", exMeaning:"현금만 가능해요, 감사합니다."}},
+      {id:"d5w05", type:"word", tag:"단어", chapter:"실전·응용", front:"andata", pron:"안다타", ko:"가는 편 (편도)", en:"one-way",
+       breakdown:[["andata","가는 것 (andare = 가다)"]],
+       related:[["ritorno","돌아오는 것 (귀환)"],["biglietto","표"]],
+       tip:"기차표 살 때 “Solo andata(편도만)” vs “Andata e ritorno(왕복)”.",
+       example:{exText:"Un biglietto di sola andata.", exPron:"운 빌리에토 디 솔라 안다타", exMeaning:"편도 티켓 한 장이요."}}
+    ],
+
+    qa: [
+      {id:"d5qa1", speaker:"🏪 상점 직원", q:"Carta o contanti?", qPron:"카르타 오 콘탄티?", qKo:"카드요, 현금요?",
+       a:"Con carta, grazie.", aPron:"콘 카르타, 그라찌에", aKo:"카드로요, 감사합니다",
+       tip:"계산대에서 직원이 둘 중 하나를 물어봐요. 카드 내밀며 “Con carta!”"},
+      {id:"d5qa2", speaker:"🚉 역 직원", q:"Solo andata?", qPron:"솔로 안다타?", qKo:"편도인가요? (왕복인가요)",
+       a:"Solo andata.", aPron:"솔로 안다타", aKo:"편도예요",
+       tip:"기차 창구에서 물어볼 때 편도면 “Solo andata”, 왕복이면 “Andata e ritorno”."},
+      {id:"d5qa3", speaker:"🏨 호텔 직원", q:"Ha una prenotazione?", qPron:"아 우나 프레노타치오네?", qKo:"예약하셨나요?",
+       a:"Sì, a nome Lee.", aPron:"시, 아 노메 리", aKo:"네, 이(Lee) 이름으로요",
+       tip:"체크인할 때 먼저 물어봐요. “Sì, a nome [성]”으로 답하고 여권을 건네세요."}
+    ],
+
+    extra: [
+      {id:"d5ex1", tag:"상황", q:"가게나 카페에서 마음에 드는 물건을 가리키며 “이거 살 수 있나요?”라고 묻는 말은?",
+       options:["Posso avere questo?", "Dov’è l’uscita?", "Mi scusi.", "Solo andata."], a:0,
+       explain:"Posso avere questo? = 이거 가질(살) 수 있나요? 손가락으로 가리키며 말하면 통해요."},
+      {id:"d5ex2", tag:"단어", q:"기차역이나 박물관에서 ‘출구’를 뜻하는 이탈리아어 단어는?",
+       options:["uscita", "entrata", "stazione", "binario"], a:0,
+       explain:"uscita = 출구 (초록 표지판). entrata는 입구, stazione은 역, binario는 승강장이에요."},
+      {id:"d5ex3", tag:"상황", q:"계산대에서 직원이 “Carta o contanti?”(카드요, 현금요?)라고 물었을 때 카드로 낼 때 알맞은 답은?",
+       options:["Con carta, grazie.", "Prego!", "Arrivederci!", "Solo guardo."], a:0,
+       explain:"카드는 Con carta(콘 카르타), 현금은 In contanti(인 콘탄티)예요."}
     ]
   }
 ];
