@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#58cc02">
-<title>이탈리아 회화 플래시카드 · Day 1~9</title>
+<title>이탈리아 회화 플래시카드 · Day 1~10</title>
 <style>
 :root{
   --g:#58cc02; --gd:#46a302; --g-t:#d7ffb8;
@@ -1640,6 +1640,134 @@ const DAYS_DATA = [
       {id:"d9ex3", tag:"상황", q:"직원이 ‘Contanti o carta?’(현금이세요 카드세요?)라고 물었을 때 카드로 내는 말은?",
        options:["Carta, grazie.", "Contanti, grazie.", "Alle dieci.", "Quanti euro?"], a:0,
        explain:"카드는 Carta, 현금은 Contanti. ‘Carta, grazie.’면 카드로 계산해요."}
+    ]
+  },
+
+  {
+    day: 10,
+    title: "시간 · 영업시간 · 예약 확인 (왕초보)",
+    sheet: "cards/day10.png",
+    short: "영업시간·예약",
+    sub: "몇 시에 열어요 · 지금 열었어요 · 예약했어요 · 2명 자리 + Day 9 복습",
+    cards: [
+      /* ---------- 이탈리아어 (왕초보 2~4단어) ---------- */
+      {id:"d10it01", type:"it", tag:"여는 시간", chapter:"숫자·시간·가격", front:"A che ora apre?", pron:"아 케 오라 아프레?", ko:"몇 시에 열어요?", en:"What time does it open?",
+       breakdown:[["A che ora","몇 시에"],["apre","열어요"]],
+       related:[["A che ora chiude?","몇 시에 닫아요?"],["È aperto.","열려 있어요"]],
+       tip:"가게·박물관 문 앞에서. Day 9의 ‘A che ora chiude?’(몇 시에 닫아요?)와 세트예요.",
+       example:{exText:"A che ora apre domani?", exPron:"아 케 오라 아프레 도마니", exMeaning:"내일 몇 시에 열어요?"}},
+      {id:"d10it02", type:"it", tag:"영업 여부", chapter:"숫자·시간·가격", front:"È aperto adesso?", pron:"에 아페르토 아데쏘?", ko:"지금 열었어요?", en:"Is it open now?",
+       breakdown:[["È aperto","열려 있나요"],["adesso","지금"]],
+       related:[["È chiuso adesso?","지금 닫았나요?"],["Aperto oggi?","오늘 영업하나요?"]],
+       tip:"들어가기 전에 가볍게. 문 앞 표지판에 APERTO가 보이면 영업 중이에요.",
+       example:{exText:"Scusi, è aperto adesso?", exPron:"스쿠지, 에 아페르토 아데쏘", exMeaning:"실례지만 지금 열었어요?"}},
+      {id:"d10it03", type:"it", tag:"예약 확인", chapter:"숫자·시간·가격", front:"Ho una prenotazione.", pron:"오 우나 프레노타찌오네", ko:"예약했어요", en:"I have a reservation",
+       breakdown:[["Ho","가지고 있어요"],["una prenotazione","예약 하나"]],
+       related:[["A nome di Lee.","이(Lee) 이름으로요"],["Ho prenotato.","예약해 뒀어요"]],
+       tip:"식당·투어·미술관 도착해서 첫 마디로. 바로 성을 말하면 돼요.",
+       example:{exText:"Buonasera, ho una prenotazione.", exPron:"부오나세라, 오 우나 프레노타찌오네", exMeaning:"안녕하세요, 예약하고 왔어요."}},
+      {id:"d10it04", type:"it", tag:"2인 자리", chapter:"숫자·시간·가격", front:"Tavolo per due.", pron:"타볼로 뻬르 두에", ko:"두 명 자리요", en:"A table for two",
+       breakdown:[["Tavolo","테이블·자리"],["per due","두 명을 위한"]],
+       related:[["Per due, per favore.","두 명이요, 부탁해요"],["Fuori o dentro?","야외석/실내석?"]],
+       tip:"예약 없이 식당·카페에 들어갈 때. 손가락 2개를 같이 보여주면 더 확실해요.",
+       example:{exText:"Un tavolo per due, grazie.", exPron:"운 타볼로 뻬르 두에, 그라찌에", exMeaning:"두 명 자리 부탁해요, 감사합니다."}},
+      {id:"d10it05", type:"it", tag:"보조 · 8시", chapter:"숫자·시간·가격", front:"Alle otto.", pron:"알레 오토", ko:"8시에요", en:"At eight",
+       breakdown:[["alle","∼시에"],["otto","8 (여덟)"]],
+       related:[["Alle sette.","7시에요"],["Alle nove.","9시에요"]],
+       tip:"저녁 식사나 투어 시작 시간에서 자주 쓰는 8시. ‘Alle + 숫자’만 기억하면 돼요.",
+       example:{exText:"La cena è alle otto.", exPron:"라 체나 에 알레 오토", exMeaning:"저녁은 8시에요."}},
+      {id:"d10it06", type:"it", tag:"보조 · 오늘 휴무", chapter:"숫자·시간·가격", front:"È chiuso oggi.", pron:"에 키우조 오지", ko:"오늘 휴무예요", en:"It’s closed today",
+       breakdown:[["È chiuso","닫혔어요"],["oggi","오늘"]],
+       related:[["Aperto domani.","내일 열어요"],["Chiuso lunedì.","월요일 휴무"]],
+       tip:"문 앞 안내문이나 직원이 말할 때. ‘chiuso’가 들리면 휴무라는 뜻이에요.",
+       example:{exText:"Mi dispiace, è chiuso oggi.", exPron:"미 디스피아체, 에 키우조 오지", exMeaning:"죄송하지만 오늘 휴무예요."}},
+      {id:"d10it07", type:"it", tag:"복습·Day 9", chapter:"숫자·시간·가격", front:"C’è uno sconto?", pron:"체 우노 스콘토?", ko:"할인되나요?", en:"Is there a discount?",
+       breakdown:[["C’è","있어요"],["uno sconto","할인"]],
+       related:[["Troppo caro.","너무 비싸요"],["Lo scontrino, per favore.","영수증 주세요"]],
+       tip:"Day 9 복습! 가격표나 물건을 가리키며 가볍게 물어보세요.",
+       example:{exText:"C’è uno sconto oggi?", exPron:"체 우노 스콘토 오지", exMeaning:"오늘 할인되나요?"}},
+      {id:"d10it08", type:"it", tag:"복습·Day 9", chapter:"숫자·시간·가격", front:"Lo scontrino, per favore.", pron:"로 스콘트리노, 뻬르 파보레", ko:"영수증 주세요", en:"The receipt, please",
+       breakdown:[["lo scontrino","영수증"],["per favore","부탁해요"]],
+       related:[["A che ora chiude?","몇 시에 닫아요?"],["Contanti o carta?","현금/카드?"]],
+       tip:"Day 9 복습! 계산 후 택스리펀이나 확인용으로 영수증을 챙길 때 써요.",
+       example:{exText:"Mi dà lo scontrino?", exPron:"미 다 로 스콘트리노", exMeaning:"영수증 주시겠어요?"}},
+
+      /* ---------- 영어 (실전 구·덩어리) ---------- */
+      {id:"d10en01", type:"en", tag:"영업 여부", chapter:"숫자·시간·가격", front:"Are you open right now?",
+       ko:"지금 영업 중인가요?",
+       breakdown:[["Are you open","열었나요"],["right now","지금 바로"]],
+       related:[["Are you still open?","아직 영업 중인가요?"],["What time do you open?","몇 시에 여나요?"]],
+       tip:"입구에서 들어가기 애매할 때 가볍게. 마감 직전엔 ‘still open’을 써요.",
+       example:{exText:"Excuse me, are you open right now?", exPron:"", exMeaning:"실례지만 지금 영업 중인가요?"}},
+      {id:"d10en02", type:"en", tag:"예약 확인", chapter:"숫자·시간·가격", front:"We have a reservation.",
+       ko:"예약하고 왔어요",
+       breakdown:[["We have","우리는 가지고 있어요"],["a reservation","예약"]],
+       related:[["Under the name Lee.","이(Lee) 이름으로요"],["Booked for eight.","8시로 예약했어요"]],
+       tip:"식당·투어 카운터에서 가장 깔끔한 첫 마디. 바로 이름이나 시간을 붙이면 돼요.",
+       example:{exText:"Hi, we have a reservation at eight.", exPron:"", exMeaning:"안녕하세요, 8시에 예약하고 왔어요."}},
+      {id:"d10en03", type:"en", tag:"시간 변경", chapter:"숫자·시간·가격", front:"Could we push it back?",
+       ko:"시간을 조금 미룰 수 있을까요?",
+       breakdown:[["Could we","우리가 할 수 있을까요"],["push it back","뒤로 미루다"]],
+       related:[["Make it thirty minutes later.","30분 뒤로 할 수 있나요?"],["Running a bit late.","조금 늦고 있어요"]],
+       tip:"일정이 밀렸을 때 ‘delay’보다 훨씬 자연스러운 원어민 구어 표현이에요.",
+       example:{exText:"Could we push it back by thirty minutes?", exPron:"", exMeaning:"30분 정도 미룰 수 있을까요?"}},
+      {id:"d10en04", type:"en", tag:"마지막 입장", chapter:"숫자·시간·가격", front:"What’s the last entry?",
+       ko:"마지막 입장이 몇 시인가요?",
+       breakdown:[["What’s","무엇인가요"],["the last entry","마지막 입장"]],
+       related:[["Still time to go in?","아직 들어갈 시간 있나요?"],["How long does it take?","보통 얼마나 걸리나요?"]],
+       tip:"미술관·성당·전망대 매표소 앞에서. 닫는 시간보다 ‘last entry’가 먼저 끝나는 곳이 많아요.",
+       example:{exText:"What’s the last entry for today?", exPron:"", exMeaning:"오늘 마지막 입장이 몇 시인가요?"}},
+
+      /* ---------- 단어 (영업 상태 · 시간) ---------- */
+      {id:"d10w01", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"aperto", pron:"아페르토", ko:"열린 · 영업 중", en:"open",
+       breakdown:[["aperto","열린 · 영업 중인"]],
+       related:[["sempre aperto","연중무휴·항상 열림"],["chiuso","닫힌"]],
+       tip:"가게 문 팻말에 APERTO라고 적혀 있으면 어서 들어가도 된다는 뜻이에요.",
+       example:{exText:"Il museo è aperto oggi.", exPron:"일 무제오 에 아페르토 오지", exMeaning:"박물관은 오늘 열려 있어요."}},
+      {id:"d10w02", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"chiuso", pron:"키우조", ko:"닫힌 · 휴무", en:"closed",
+       breakdown:[["chiuso","닫힌 · 휴무인"]],
+       related:[["chiuso per ferie","휴가 휴무"],["aperto","열린"]],
+       tip:"문 앞 CHIUSO 팻말은 닫았다는 뜻. ‘chiude’(닫는다)와 한 가족이에요.",
+       example:{exText:"Il negozio è chiuso.", exPron:"일 네고찌오 에 키우조", exMeaning:"그 가게는 닫았어요."}},
+      {id:"d10w03", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"adesso", pron:"아데쏘", ko:"지금", en:"now",
+       breakdown:[["adesso","지금 · 당장"]],
+       related:[["ora","지금 (짧게)"],["dopo","나중에"]],
+       tip:"‘È aperto adesso?’(지금 열었어요?)처럼 문장 끝에 붙이면 바로 지금을 뜻해요.",
+       example:{exText:"Partiamo adesso.", exPron:"빠르티아모 아데쏘", exMeaning:"지금 출발해요."}},
+      {id:"d10w04", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"oggi", pron:"오지", ko:"오늘", en:"today",
+       breakdown:[["oggi","오늘"]],
+       related:[["oggi sera","오늘 저녁"],["domani","내일"]],
+       tip:"‘오늘 영업하나요?’ ‘오늘 할인되나요?’ 어디에나 붙이기 좋은 단어예요.",
+       example:{exText:"Oggi fa bello.", exPron:"오지 파 벨로", exMeaning:"오늘 날씨 좋네요."}},
+      {id:"d10w05", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"domani", pron:"도마니", ko:"내일", en:"tomorrow",
+       breakdown:[["domani","내일"]],
+       related:[["domani mattina","내일 아침"],["oggi","오늘"]],
+       tip:"내일 일정이나 내일 오픈 시간 물을 때 ‘A che ora apre domani?’처럼 써요.",
+       example:{exText:"A domani!", exPron:"아 도마니", exMeaning:"내일 봐요!"}}
+    ],
+
+    qa: [
+      {id:"d10qa1", speaker:"🏪 가게 직원", q:"A che ora?", qPron:"아 케 오라?", qKo:"몇 시에요? (시간 되묻기)",
+       a:"Alle otto, grazie.", aPron:"알레 오토, 그라찌에", aKo:"8시에요, 감사해요",
+       tip:"‘Alle + 숫자’면 시간 대답 끝! 7시는 Alle sette, 9시는 Alle nove예요."},
+      {id:"d10qa2", speaker:"🍝 식당 직원", q:"A che nome?", qPron:"아 케 노메?", qKo:"성함이 어떻게 되세요?",
+       a:"Lee, per favore.", aPron:"리, 뻬르 파보레", aKo:"이(Lee)예요",
+       tip:"예약 확인 시 가장 먼저 묻는 말. 영어로 성을 또박또박 말하면 바로 찾아요."},
+      {id:"d10qa3", speaker:"🎟️ 안내 직원", q:"Per quante persone?", qPron:"뻬르 콴테 뻬르소네?", qKo:"몇 분이세요?",
+       a:"Per due, grazie.", aPron:"뻬르 두에, 그라찌에", aKo:"두 명이요, 감사해요",
+       tip:"식당·매표소·투어 모두 ‘Per due’ 한 마디면 두 명 자리·표로 바로 연결돼요."}
+    ],
+
+    extra: [
+      {id:"d10ex1", tag:"상황", q:"가게나 박물관 문 앞에서 ‘몇 시에 열어요?’라고 묻는 이탈리아어는?",
+       options:["A che ora apre?", "A che ora chiude?", "È chiuso oggi.", "Tavolo per due."], a:0,
+       explain:"apre = 열어요, chiude = 닫아요. ‘A che ora apre?’는 여는 시간을 묻는 말이에요."},
+      {id:"d10ex2", tag:"단어", q:"가게 문에 ‘APERTO’라고 적혀 있을 때 뜻은?",
+       options:["열린 · 영업 중", "닫힌 · 휴무", "지금", "내일"], a:0,
+       explain:"aperto = 열린/영업 중, chiuso = 닫힌/휴무예요."},
+      {id:"d10ex3", tag:"상황", q:"식당 직원이 ‘A che nome?’이라고 물었을 때 적절한 대답은?",
+       options:["Lee, per favore.", "Per due, grazie.", "Alle otto, grazie.", "Tavolo per due."], a:0,
+       explain:"A che nome? = 성함이 어떻게 되세요? 예약자 성(Lee)을 말하면 돼요."}
     ]
   }
 ];
