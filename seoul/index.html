@@ -131,6 +131,14 @@ main{padding:12px 14px calc(env(safe-area-inset-bottom,16px) + 78px);max-width:6
 .chk-txt{flex:1;font-size:13.5px;line-height:1.5;font-weight:700;}
 .chk-row.done .chk-txt{text-decoration:line-through;color:#9A968A;font-weight:600;}
 .chk-sub{display:block;font-size:11.5px;color:var(--sub);font-weight:600;margin-top:2px;}
+/* 반지 상담 체크리스트 */
+.ra-n{display:inline-flex;align-items:center;justify-content:center;min-width:19px;height:19px;border-radius:6px;background:var(--gold);color:var(--green);font-size:11.5px;font-weight:900;margin-right:5px;}
+.chk-row.done .ra-n{background:#EAE4D3;color:#9A968A;}
+#ringAskList .chk-btn{border-color:#D9A94B;}
+#ringAskList .chk-row.done .chk-btn{background:#D9A94B;border-color:#D9A94B;}
+.ra-memo{font-size:12px;line-height:1.6;background:#FDF6E6;border:1px solid #EFE0BF;border-radius:11px;padding:8px 10px;margin:0 0 8px;color:#6B5B3E;font-weight:700;}
+.ra-memo b{color:#8A6D3B;}
+.ra-reset{border:none;background:none;color:var(--sub);font-size:11.5px;font-weight:700;text-decoration:underline;font-family:inherit;cursor:pointer;padding:0;}
 .prog{height:9px;border-radius:99px;background:#EAE4D3;overflow:hidden;margin:2px 0 9px;}
 .prog i{display:block;height:100%;background:var(--green);border-radius:99px;transition:width .25s;}
 .mag-hero{background:var(--green);color:#FAF7F0;border-radius:16px;padding:14px 15px;margin-bottom:12px;}
@@ -337,6 +345,15 @@ a.tel{color:var(--green);font-weight:800;text-decoration:none;}
         <tr><td>다음 이동</td><td>→ 공방301<br/>도보 15분·900m</td><td>→ 제이버튼<br/>버스 14분·도보 18분</td><td>→ 호텔<br/>도보 10분</td></tr>
       </table>
       <p class="hint">가격대 단위 = 만 원(한 쌍) · 순위는 이 3곳 안에서 매긴 순서예요 · 세 곳 다 예약이 끝나서 빈자리 걱정은 없어요</p>
+    </div>
+
+    <div class="sec-card" id="ringAskCard">
+      <h3>💍 반지 상담 체크리스트 <span class="sub" id="ringAskProg"></span></h3>
+      <div class="chip-scroll" id="ringAskChips" style="padding-bottom:8px;"></div>
+      <div class="ra-memo" id="ringAskMemo"></div>
+      <div class="prog"><i id="ringAskBar" style="width:0%"></i></div>
+      <div id="ringAskList"></div>
+      <p class="hint">매장에서 하나씩 눌러 확인하세요 — 매장별로 따로 저장되고, 앱을 껐다 켜도 남아 있어요. <button class="ra-reset" onclick="resetRingAsk()">체크 지우기</button></p>
     </div>
 
     <div class="sec-card">
@@ -678,6 +695,56 @@ const CHECKS = [
   ['교통', '교통카드 충전', '1호선·2호선·5호선 + 143번·9401번 버스']
 ];
 
+/* ───────── 반지 상담 체크리스트 ───────── */
+const RINGASK = [
+  {t:'금 중량(g) 기재', q:'"14K·안쪽 메움까지 포함해서 총 중량 몇 g인지" 견적서에 적어 달라고 하기', w:'총액÷g로 3곳을 같은 기준에서 비교 · 나중에 확인할 근거'},
+  {t:'안쪽 메움(속채움) 비용', q:'"안쪽 메움은 기본 포함인지, 추가하면 얼마인지"', w:'원골드 약 15만 원대(타 업체 30만 원+) · 포함/별도로 견적에 표시'},
+  {t:'중량 차액 환급', q:'"완성 반지가 샘플보다 가볍게 나오면 차액을 현금이나 계좌로 돌려받을 수 있는지"', w:'원골드 후기 기준 현찰 환급 · 환급 기준(0.1g 단위 등)도 확인'},
+  {t:'평생 A/S 무상 범위', q:'"폴리싱·재도금·사이즈 수정이 언제까지 무상이고, 유상으로 바뀌면 얼마인지"', w:'제이버튼 1년 무상 후 1만 원대 유상 · 공방301 반 호수 내 무상, 큰 변경은 10만 원 1회 재제작'},
+  {t:'제작 기간 & 각인', q:'"제작이 얼마나 걸리는지, 무료 각인은 글자 수·폰트까지 포함인지"', w:'보통 1~2개월 · 완성 날짜를 날짜로 받아 두기'},
+  {t:'최종 할인가 & 결제', q:'"예약·당일·리뷰 할인을 다 합친 최종 금액" · 카드·계좌이체(현금영수증)·서울·종로사랑상품권', w:'원골드 예약 최대 6만 · 공방301 당일 5만·리뷰 6만 · 제이버튼 평일·당일 각 10%·후기 7만'},
+  {t:'예약금·취소 확인', q:'"공방301 예약금 2만 원이 계약하면 차감되는지" · 3곳 모두 계약서 특약에 조건을 적어 달라고 하기', w:'공방301은 상담만 받고 계약 안 하면 환불 불가 · 원골드·제이버튼은 예약금 0원'}
+];
+const RASK_SHOPS = [
+  ['onegold','15:00 원골드','<b>원골드 (15:00)</b> — 안쪽 메움 약 15만 원대 · 중량 미달 시 현찰 환급 후기 · 예약 시 최대 6만 원 할인 · 18K/Pt950 가능'],
+  ['gongbang','17:00 공방301','<b>공방301 (17:00)</b> — 5색 금 색감 비교 · 반 호수 내 조정 무상, 큰 변경은 10만 원에 1회 재제작 · 당일 5만 원·리뷰 최대 6만 원 · 서울·종로사랑상품권 결제 가능 · 예약금 2만 원'],
+  ['jbutton','18:30 제이버튼','<b>제이버튼 (18:30)</b> — 내 사진 4장과 일치 · A/S 1년 무상 후 1만 원대 소액 유상 · 평일·당일 각 10%·후기 최대 7만 원 · 예약금 0원']
+];
+const RASK_KEY = 'seoul1211_ringask_v1';
+let raskShop = 'onegold';
+let raskState = {};
+try{ raskState = JSON.parse(localStorage.getItem(RASK_KEY) || '{}'); }catch(e){ raskState = {}; }
+function raskDone(){ if(!raskState[raskShop]) raskState[raskShop] = {}; return raskState[raskShop]; }
+function renderRingAsk(){
+  const shop = RASK_SHOPS.find(s=>s[0]===raskShop) || RASK_SHOPS[0];
+  $('ringAskChips').innerHTML = RASK_SHOPS.map(s=>'<button class="cpill' + (raskShop===s[0]?' active':'') + '" onclick="setRingAskShop(\'' + s[0] + '\')">' + esc(s[1]) + '</button>').join('');
+  $('ringAskMemo').innerHTML = shop[2];
+  const done = raskDone();
+  $('ringAskList').innerHTML = RINGASK.map((c,i)=>{
+    const on = !!done[i];
+    return '<div class="chk-row' + (on?' done':'') + '" onclick="toggleRingAsk(' + i + ')">' +
+      '<button class="chk-btn" aria-label="체크">' + (on?'✓':'') + '</button>' +
+      '<div class="chk-txt"><span class="ra-n">' + (i+1) + '</span>' + esc(c.t) +
+        '<span class="chk-sub">' + esc(c.q) + '</span>' +
+        '<span class="chk-sub" style="color:#8A6D3B;">💡 ' + esc(c.w) + '</span></div></div>';
+  }).join('');
+  const n = RINGASK.filter((_,i)=>done[i]).length;
+  $('ringAskProg').textContent = shop[1].replace(/^\S+ /,'') + ' ' + n + ' / ' + RINGASK.length + ' 완료';
+  $('ringAskBar').style.width = Math.round(n / RINGASK.length * 100) + '%';
+}
+function setRingAskShop(k){ raskShop = k; renderRingAsk(); }
+function toggleRingAsk(i){
+  const done = raskDone();
+  if(done[i]) delete done[i]; else done[i] = true;
+  try{ localStorage.setItem(RASK_KEY, JSON.stringify(raskState)); }catch(e){}
+  renderRingAsk();
+}
+function resetRingAsk(){
+  raskState[raskShop] = {};
+  try{ localStorage.setItem(RASK_KEY, JSON.stringify(raskState)); }catch(e){}
+  renderRingAsk();
+}
+
 /* ───────── 맛집·카페 데이터 ───────── */
 const FOODS = [
   {cat:'star', name:'도우룸 광화문', tag:'스타 셰프', meta:'세종대로 178 2층 · 광화문역 2번 출구<br/>금·토 11:30~14:30 / 17:30~22:00 · 라스트오더 20:30',
@@ -996,7 +1063,7 @@ function goTab(id, btn){
 }
 
 /* ───────── 오프라인 ───────── */
-const SW_CACHE = 'seoul-1211-v7';
+const SW_CACHE = 'seoul-1211-v8';
 let offList = null, offBusy = false;
 function isOffline(){ return !navigator.onLine; }
 function offToast(msg){
@@ -1084,7 +1151,7 @@ document.addEventListener('keydown', e=>{
 
 /* 시작 */
 dday();
-renderPlan(); renderRings(); renderCand(); renderChecks(); renderFood(); renderLunchPanel();
+renderPlan(); renderRings(); renderCand(); renderChecks(); renderRingAsk(); renderFood(); renderLunchPanel();
 updateOffBadge(); setTimeout(updateOffBadge, 2500); setTimeout(updateOffBadge, 7000);
 if(!isOffline()) setTimeout(()=>ensureOffline(false), 1500);
 if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').then(reg=>{

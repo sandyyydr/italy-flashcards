@@ -1,4 +1,4 @@
-const CACHE = 'seoul-1211-v7';
+const CACHE = 'seoul-1211-v8';
 const CORE = [
   './',
   './index.html',
