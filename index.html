@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#58cc02">
-<title>이탈리아 회화 플래시카드 · Day 1~10</title>
+<title>이탈리아 회화 플래시카드 · Day 1~11</title>
 <style>
 :root{
   --g:#58cc02; --gd:#46a302; --g-t:#d7ffb8;
@@ -1768,6 +1768,134 @@ const DAYS_DATA = [
       {id:"d10ex3", tag:"상황", q:"식당 직원이 ‘A che nome?’이라고 물었을 때 적절한 대답은?",
        options:["Lee, per favore.", "Per due, grazie.", "Alle otto, grazie.", "Tavolo per due."], a:0,
        explain:"A che nome? = 성함이 어떻게 되세요? 예약자 성(Lee)을 말하면 돼요."}
+    ]
+  },
+
+  {
+    day: 11,
+    title: "가격 · 거스름돈 · 계산 실전 (왕초보)",
+    sheet: "cards/day11.png",
+    short: "가격·계산",
+    sub: "전부 얼마예요 · 거스름돈은 가지세요 · 이렇게 결제해도 돼요 · 이게 맞나요 + Day 10 복습",
+    cards: [
+      /* ---------- 이탈리아어 (왕초보 2~4단어) ---------- */
+      {id:"d11it01", type:"it", tag:"총액 묻기", chapter:"숫자·시간·가격", front:"Quant’è in totale?", pron:"꽌테 인 토탈레?", ko:"전부 얼마예요?", en:"How much in total?",
+       breakdown:[["Quant’è","얼마예요 (Quanto è)"],["in totale","전부·합계로"]],
+       related:[["Il totale, per favore.","총액 주세요"],["Quanto costa?","얼마예요?"]],
+       tip:"계산대에서 물건을 다 올린 뒤 마지막에. Day 8의 ‘Quanto costa?’를 총액용으로 바꾼 말이에요.",
+       example:{exText:"Scusi, quant’è in totale?", exPron:"스꾸지, 꽌테 인 토탈레", exMeaning:"실례지만 전부 얼마예요?"}},
+      {id:"d11it02", type:"it", tag:"거스름돈", chapter:"숫자·시간·가격", front:"Tenga il resto.", pron:"텡가 일 레스토", ko:"거스름돈은 가지세요", en:"Keep the change",
+       breakdown:[["Tenga","가지세요 (정중형)"],["il resto","거스름돈"]],
+       related:[["Il resto, per favore.","거스름돈 주세요"],["Tenga pure.","그냥 가지세요"]],
+       tip:"현금으로 내고 잔돈이 적을 때 한 마디. 카드 결제에는 쓰지 않아요.",
+       example:{exText:"Tenga il resto, grazie.", exPron:"텡가 일 레스토, 그라찌에", exMeaning:"거스름돈은 가지세요."}},
+      {id:"d11it03", type:"it", tag:"이렇게 결제", chapter:"숫자·시간·가격", front:"Posso pagare così?", pron:"포쏘 파가레 코지?", ko:"이렇게 결제해도 돼요?", en:"Can I pay like this?",
+       breakdown:[["Posso","∼해도 되나요"],["pagare","결제하다"],["così","이렇게"]],
+       related:[["Posso pagare con carta?","카드로 결제해도 돼요?"],["Solo contanti.","현금만 돼요"]],
+       tip:"카드나 현금을 내밀며 한 마디. Day 5의 ‘Posso pagare con carta?’를 더 짧게 줄인 말이에요.",
+       example:{exText:"Posso pagare così, per favore?", exPron:"포쏘 파가레 코지, 뻬르 파보레", exMeaning:"이렇게 결제해도 될까요?"}},
+      {id:"d11it04", type:"it", tag:"맞는지 확인", chapter:"숫자·시간·가격", front:"È giusto così?", pron:"에 주스토 코지?", ko:"이게 맞나요?", en:"Is this correct?",
+       breakdown:[["È giusto","맞아요"],["così","이렇게"]],
+       related:[["Va bene così?","이렇게 괜찮아요?"],["Manca qualcosa.","빠진 게 있어요"]],
+       tip:"거스름돈·영수증 금액이 이상할 때, 다투지 않고 조용히 확인하는 말이에요.",
+       example:{exText:"Scusi, è giusto così?", exPron:"스꾸지, 에 주스토 코지", exMeaning:"실례지만 이게 맞나요?"}},
+      {id:"d11it05", type:"it", tag:"보조 · 20유로", chapter:"숫자·시간·가격", front:"Costa venti euro.", pron:"코스따 벤띠 에우로", ko:"20유로예요", en:"It costs twenty euros",
+       breakdown:[["costa","비용이 들다"],["venti","20"],["euro","유로"]],
+       related:[["Cinquanta euro.","50유로"],["Quanto costa?","얼마예요?"]],
+       tip:"값을 되받아 확인할 때. 숫자만 바꾸면 ‘Cinquanta euro.’(50유로)도 바로 말해요.",
+       example:{exText:"Questo costa venti euro.", exPron:"퀘스토 코스따 벤띠 에우로", exMeaning:"이건 20유로예요."}},
+      {id:"d11it06", type:"it", tag:"보조 · 빠진 것", chapter:"숫자·시간·가격", front:"Manca qualcosa.", pron:"만까 꽐코자", ko:"빠진 게 있어요", en:"Something’s missing",
+       breakdown:[["manca","빠져 있어요"],["qualcosa","뭔가"]],
+       related:[["Manca il resto.","거스름돈이 빠졌어요"],["Tutto qui?","이게 다예요?"]],
+       tip:"거스름돈이 모자라거나 물건이 빠졌을 때. ‘È giusto così?’와 같이 쓰면 좋아요.",
+       example:{exText:"Scusi, manca qualcosa.", exPron:"스꾸지, 만까 꽐코자", exMeaning:"실례지만 빠진 게 있어요."}},
+      {id:"d11it07", type:"it", tag:"복습·Day 10", chapter:"숫자·시간·가격", front:"A che ora apre?", pron:"아 케 오라 아프레?", ko:"몇 시에 열어요?", en:"What time does it open?",
+       breakdown:[["A che ora","몇 시에"],["apre","열어요"]],
+       related:[["È aperto adesso?","지금 열었어요?"],["A che ora chiude?","몇 시에 닫아요?"]],
+       tip:"Day 10 복습! 오늘은 계산 전에 ‘지금 영업 중인지’ 한 번 더 확인해 보세요.",
+       example:{exText:"A che ora apre domani?", exPron:"아 케 오라 아프레 도마니", exMeaning:"내일 몇 시에 열어요?"}},
+      {id:"d11it08", type:"it", tag:"복습·Day 10", chapter:"숫자·시간·가격", front:"È aperto adesso?", pron:"에 아페르토 아데쏘?", ko:"지금 열었어요?", en:"Is it open now?",
+       breakdown:[["È aperto","열려 있나요"],["adesso","지금"]],
+       related:[["È chiuso oggi.","오늘 휴무예요"],["Quanto costa?","얼마예요?"]],
+       tip:"Day 10 복습! 계산대 앞에서도 짧게 묻고 ‘Grazie’로 닫으면 충분해요.",
+       example:{exText:"Scusi, è aperto adesso?", exPron:"스꾸지, 에 아페르토 아데쏘", exMeaning:"실례지만 지금 열었어요?"}},
+
+      /* ---------- 영어 (실전 구·덩어리) ---------- */
+      {id:"d11en01", type:"en", tag:"거스름돈", chapter:"숫자·시간·가격", front:"Please keep the change.",
+       ko:"거스름돈은 가지세요",
+       breakdown:[["keep","가지다·그대로 두다"],["the change","거스름돈"]],
+       related:[["Keep the change, thanks.","거스름돈은 가지세요"],["Here’s the change.","여기 거스름돈이요"]],
+       tip:"현금으로 낼 때. 택시·작은 가게에서 특히 자연스러운 한 마디예요.",
+       example:{exText:"That’s fine, keep the change.", exPron:"", exMeaning:"괜찮아요, 거스름돈은 가지세요."}},
+      {id:"d11en02", type:"en", tag:"나눠 계산", chapter:"숫자·시간·가격", front:"Could we split the bill?",
+       ko:"나눠서 계산할 수 있을까요?",
+       breakdown:[["split","나누다"],["the bill","계산서"]],
+       related:[["Separate checks, please.","따로 계산해 주세요"],["Together, please.","같이 계산해 주세요"]],
+       tip:"친구와 여행 중 식당에서. 미국식은 ‘check’, 영국식은 ‘bill’을 더 써요.",
+       example:{exText:"Could we split the bill three ways?", exPron:"", exMeaning:"셋으로 나눠 계산할 수 있을까요?"}},
+      {id:"d11en03", type:"en", tag:"총액 포함", chapter:"숫자·시간·가격", front:"Is service included in the total?",
+       ko:"서비스료가 총액에 포함됐나요?",
+       breakdown:[["service","서비스료"],["included","포함된"],["in the total","총액에"]],
+       related:[["Is the tip included?","팁 포함인가요?"],["Any extra charge?","추가 요금 있나요?"]],
+       tip:"이탈리아는 보통 ‘coperto’(자릿세)가 붙어요. 계산 전에 확인하면 마음이 편해요.",
+       example:{exText:"Is service included in the total?", exPron:"", exMeaning:"서비스료가 총액에 포함됐나요?"}},
+      {id:"d11en04", type:"en", tag:"영수증 확인", chapter:"숫자·시간·가격", front:"Let’s check the receipt again.",
+       ko:"영수증을 다시 확인해 보자",
+       breakdown:[["check","확인하다"],["the receipt","영수증"],["again","다시"]],
+       related:[["Could I see the receipt?","영수증 좀 볼 수 있을까요?"],["That doesn’t add up.","계산이 안 맞아요"]],
+       tip:"금액이 이상할 때 직원 앞에서 조용히 한 번 더. 함께 온 사람에게 말할 때도 써요.",
+       example:{exText:"Let’s check the receipt again.", exPron:"", exMeaning:"영수증을 다시 확인해 보자."}},
+
+      /* ---------- 단어 (계산 · 큰 숫자) ---------- */
+      {id:"d11w01", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"totale", pron:"토탈레", ko:"총액 · 전부", en:"total",
+       breakdown:[["totale","총액 · 전체"]],
+       related:[["in totale","전부 합쳐서"],["il totale","총액"]],
+       tip:"‘Quant’è in totale?’(전부 얼마예요?)의 그 단어예요.",
+       example:{exText:"Quant’è in totale?", exPron:"꽌테 인 토탈레", exMeaning:"전부 얼마예요?"}},
+      {id:"d11w02", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"resto", pron:"레스토", ko:"거스름돈", en:"change",
+       breakdown:[["resto","거스름돈 · 나머지"]],
+       related:[["Tenga il resto.","거스름돈은 가지세요"],["il resto","나머지"]],
+       tip:"restare(남다)에서 온 말. 남는 돈이 resto예요.",
+       example:{exText:"Tenga il resto, grazie.", exPron:"텡가 일 레스토, 그라찌에", exMeaning:"거스름돈은 가지세요."}},
+      {id:"d11w03", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"venti", pron:"벤띠", ko:"20 (스무)", en:"twenty",
+       breakdown:[["venti","20"]],
+       related:[["venti euro","20유로"],["trenta","30"]],
+       tip:"10(dieci) 다음 큰 숫자. 20은 venti, 30은 trenta예요.",
+       example:{exText:"Venti euro, grazie.", exPron:"벤띠 에우로, 그라찌에", exMeaning:"20유로예요, 감사해요."}},
+      {id:"d11w04", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"cinquanta", pron:"친콴따", ko:"50 (쉰)", en:"fifty",
+       breakdown:[["cinquanta","50"]],
+       related:[["cinquanta euro","50유로"],["cento","100"]],
+       tip:"cinque(5)에서 온 말. 50유로 지폐를 낼 때 가장 자주 들어요.",
+       example:{exText:"Cinquanta euro, per favore.", exPron:"친콴따 에우로, 뻬르 파보레", exMeaning:"50유로예요."}},
+      {id:"d11w05", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"insieme", pron:"인시에메", ko:"함께", en:"together",
+       breakdown:[["insieme","함께 · 같이"]],
+       related:[["Tutto insieme?","다 같이 계산할까요?"],["insieme a te","너와 함께"]],
+       tip:"계산대에서 ‘Tutto insieme?’(같이 계산할까요?)로 가장 먼저 만나는 단어예요.",
+       example:{exText:"Tutto insieme, per favore.", exPron:"뚜또 인시에메, 뻬르 파보레", exMeaning:"다 같이 계산해 주세요."}}
+    ],
+
+    qa: [
+      {id:"d11qa1", speaker:"🧾 계산대 직원", q:"Tutto insieme?", qPron:"뚜또 인시에메?", qKo:"다 같이 계산할까요?",
+       a:"Sì, insieme, grazie.", aPron:"시, 인시에메, 그라찌에", aKo:"네, 같이요",
+       tip:"두 명 이상일 때 가장 먼저 듣는 말. 따로 내려면 ‘No, separatamente.’"},
+      {id:"d11qa2", speaker:"🧾 계산대 직원", q:"Separatamente?", qPron:"세빠라따멘떼?", qKo:"따로 계산할까요?",
+       a:"Sì, separatamente.", aPron:"시, 세빠라따멘떼", aKo:"네, 따로요",
+       tip:"카드를 각자 내고 싶을 때. ‘Sì’만 해도 충분히 통해요."},
+      {id:"d11qa3", speaker:"💶 안내 직원", q:"Va bene così?", qPron:"바 베네 코지?", qKo:"이렇게 괜찮으세요? (금액 확인)",
+       a:"Sì, giusto così.", aPron:"시, 주스토 코지", aKo:"네, 이게 맞아요",
+       tip:"거스름돈을 건네며 물을 때. 금액이 틀리면 ‘Manca qualcosa.’(빠진 게 있어요)."}
+    ],
+
+    extra: [
+      {id:"d11ex1", tag:"상황", q:"계산대에서 ‘전부 얼마예요?’라고 묻는 이탈리아어는?",
+       options:["Quant’è in totale?", "A che ora apre?", "Lo scontrino, per favore.", "Tenga il resto."], a:0,
+       explain:"Quant’è in totale? = 전부 얼마예요? Quant’è(얼마예요) + in totale(전부)예요."},
+      {id:"d11ex2", tag:"단어", q:"이탈리아어로 ‘거스름돈’을 뜻하는 단어는?",
+       options:["resto", "totale", "insieme", "venti"], a:0,
+       explain:"resto = 거스름돈. totale(총액) · insieme(함께) · venti(20)와 구분하세요."},
+      {id:"d11ex3", tag:"상황", q:"현금으로 내고 ‘거스름돈은 가지세요’라고 할 때 쓰는 말은?",
+       options:["Tenga il resto.", "Quant’è in totale?", "Posso pagare così?", "Manca qualcosa."], a:0,
+       explain:"Tenga il resto. = 거스름돈은 가지세요. Tenga(가지세요) + il resto(거스름돈)예요."}
     ]
   }
 ];
