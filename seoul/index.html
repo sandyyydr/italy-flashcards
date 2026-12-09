@@ -225,29 +225,30 @@ a.tel{color:var(--green);font-weight:800;text-decoration:none;}
   <!-- 🗓️ 일정 -->
   <section id="tab-plan">
     <div class="flight-card">
-      <b>KTX 가는 편</b> 12/11(금) 김천구미 11:44 → 서울역 13:11 · 2매 예매 완료<br/>
+      <b>가는 편</b> 12/11(금) ITX-새마을 1006 김천 10:18 → 서울역 13:15 · 2매 확정<br/>
+      <b>오는 편</b> 12/12(토) ITX-새마을 1025 서울 20:09 → 김천 22:56 · 2매 확정<br/>
       <b>숙소</b> 트래디업 호텔 (12/11 15:00 ~ 12/12 12:00) · <b>본식</b> 12/12(토) 14:30 로얄호텔서울
     </div>
     <div class="sum">
-      <div><b>6</b><span>확정</span></div>
-      <div><b>4</b><span>예약 전</span></div>
-      <div><b>2</b><span>두 사람이 정할 것</span></div>
+      <div><b>9</b><span>확정</span></div>
+      <div><b>2</b><span>아직 안 정함</span></div>
+      <div><b>2</b><span>선택 코스</span></div>
     </div>
     <div class="day-scroll">
-      <button class="day-chip active" id="chipD1" onclick="pickDay(1,this)"><div class="d1">12/11</div><div class="d2">금요일</div><div class="d3">반지 3곳 + 15:30 선택</div></button>
-      <button class="day-chip" id="chipD2" onclick="pickDay(2,this)"><div class="d1">12/12</div><div class="d2">토요일</div><div class="d3">본식 · A/B</div></button>
+      <button class="day-chip active" id="chipD1" onclick="pickDay(1,this)"><div class="d1">12/11</div><div class="d2">금요일</div><div class="d3">반지 3곳 확정</div></button>
+      <button class="day-chip" id="chipD2" onclick="pickDay(2,this)"><div class="d1">12/12</div><div class="d2">토요일</div><div class="d3">본식 · 사진</div></button>
     </div>
 
     <div id="day1">
       <div class="day-banner">
-        <h2>12/11(금) — 김천 → 서울 → 반지 3곳 + 15:30 선택</h2>
-        <p>11:44 KTX → 13:29 호텔 짐 보관 → 14:30 원골드 → 15:30 선택 대기(후보 중) → 17:00 공방301(확정) → 18:30 새미 → 저녁 → 21:00 체크인</p>
+        <h2>12/11(금) — 김천 → 서울 · 반지 3곳 확정</h2>
+        <p>10:18 ITX → 13:15 서울역 → 13:30 호텔에 짐 → 13:40 점심 → 15:00 원골드 → 17:00 공방301 → 18:30 제이버튼 → 저녁</p>
       </div>
       <div id="tl1"></div>
       <div class="sec-card">
         <h3>🏨 숙소 <span class="sub">12/11~12 · 1박</span></h3>
         <div class="row"><div><b>트래디업 호텔 바이 더 디자이너스</b><br/><span style="font-size:12px;color:var(--sub);">종로구 삼일대로26길 7 · 디럭스 트윈 · 조식 포함 · 주차 불가</span></div><span class="pill p-g">확정</span></div>
-        <div class="row"><div>체크인 12/11 <b>15:00</b> · 체크아웃 12/12 <b>12:00</b><br/><span style="font-size:12px;color:var(--sub);">짐은 13:29에 미리 맡겨두고 15:00 이후 체크인</span></div></div>
+        <div class="row"><div>체크인 12/11 <b>15:00</b> · 체크아웃 12/12 <b>12:00</b><br/><span style="font-size:12px;color:var(--sub);">짐은 13:30에 맡겨 두고, 체크인은 16:00~16:45 쉬는 시간이나 저녁 19:30 이후에</span></div></div>
         <div class="row"><div>기존 <b>북촌애 한옥</b>은 취소 완료</div><span class="pill p-n">취소 완료</span></div>
         <div class="row"><div>프런트 <a class="tel" href="tel:027633196">02-763-3196</a></div><a class="act-btn map" target="_blank" rel="noopener" href="http://place.map.kakao.com/1186497591">카카오맵</a></div>
       </div>
@@ -261,40 +262,31 @@ a.tel{color:var(--green);font-weight:800;text-decoration:none;}
 
     <div id="day2" class="hidden">
       <div class="day-banner">
-        <h2>12/12(토) — 두 갈래로 움직여 14:30에 만납니다</h2>
-        <p>08:30 조식 → 10:30 짐 맡기기 → 승현 11:05 출발·12:00 리우 → 14:30 본식 → 16:30 종료 → A안(해방촌) / B안(서촌)</p>
+        <h2>12/12(토) — 11:10 체크아웃 · 14:30 본식 · 17:00 촬영</h2>
+        <p>11:10 체크아웃 → 12:00 리우 → 14:30 로얄호텔 본식(혼주) → 16:40 오디티모드 광화문점 → 17:00 촬영 → 18:00 마켓·빛초롱(선택) → 19:20 종각 → 20:09 ITX</p>
       </div>
       <div id="tl2"></div>
 
-      <div class="sec-card" style="border-color:#E2C3CB;background:#FFFBFB;">
-        <h3 style="color:var(--rose);">🅰️🅱️ 예식 후 — 아직 두 사람이 정할 것</h3>
-        <p class="hint" style="margin-top:0;">호텔 밤 짐 픽업(20~21시)이 확정되면 <b>A안</b>, 아니면 <b>B안</b>이 안전해요. 정하면 바로 귀가 KTX를 예매하면 됩니다.</p>
-        <div class="seg ab" style="margin:11px 0 11px;">
-          <button class="active" id="segA" onclick="pickAB('A')">🅰️ A안 · 해방촌</button>
-          <button id="segB" onclick="pickAB('B')">🅱️ B안 · 서촌</button>
-        </div>
-        <div id="abA"></div>
-        <div id="abB" class="hidden"></div>
+      <div class="sec-card" style="border-color:#CFE0D9;background:#FBFDFB;">
+        <h3>📸 예식 후 — 확정 <span class="sub">오디티모드 신라스테이 광화문점</span></h3>
+        <div class="row"><div><b>17:00 촬영 · 예약번호 1428826933</b><br/><span style="font-size:12px;color:var(--sub);">종로구 삼봉로 71 · 컬러/그레이 · 촬영 20분 + 셀렉 20분 · 당일 인화</span></div><span class="pill p-g">확정</span></div>
+        <div class="row"><div>촬영 10분 전 도착 · <b>12/11까지 무료 취소</b><br/><span style="font-size:12px;color:var(--sub);">처음 잡았던 마포점(1428799235)은 지점이 달라 광화문점으로 다시 예약</span></div></div>
+        <div class="row"><div>가격 <b>2인 컬러 60,000원 · 흑백 50,000원</b></div></div>
+        <p class="hint">16:50 도착이면 10분 전 도착 조건에 맞아요. 촬영·셀렉이 끝나면 18:00~19:00에 광화문 마켓과 청계천 빛초롱을 보고 종각으로 내려가면 됩니다.</p>
       </div>
 
       <div class="sec-card">
-        <h3>⚖️ 한 줄 비교</h3>
-        <table class="cmp">
-          <tr><th></th><th class="a">A안 · 해방촌</th><th class="b">B안 · 서촌</th></tr>
-          <tr><td>사진</td><td>즉석 2장 + 인화 1장<br/><b>30,000원</b></td><td>포토부스 1~2곳<br/><b>5,000~12,000원</b></td></tr>
-          <tr><td>귀가</td><td>22:08 KTX · 23:32 김천구미</td><td>19:35 KTX · 20:57 김천구미</td></tr>
-          <tr><td>리스크</td><td>호텔 밤 짐 픽업 확인 필요</td><td>캐리어를 들고 다님</td></tr>
-          <tr><td>매력</td><td>남산 일몰 17:14 · 시장 저녁</td><td>골목·전시·카페 · 집에 일찍</td></tr>
-        </table>
+        <h3>🚄 귀가 — ITX-새마을 1025 <span class="sub">서울 20:09 → 김천 22:56</span></h3>
+        <div class="row"><div><b>20:09 → 22:56</b> ITX-새마을 1025<br/><span style="font-size:12px;color:var(--sub);">서울역 20:09 출발 · 김천 22:56 도착</span></div><span class="pill p-g">2매 확정</span></div>
+        <div class="row"><div><b>19:20 → 19:35</b> 오디티모드 → 서울역<br/><span style="font-size:12px;color:var(--sub);">1호선 종각 → 서울역 11분(2.5km) + 도보 · 30분 여유</span></div></div>
+        <p class="hint">12/10 09:00 철도 총파업이 예고된 상태예요(12/8 노조 발표). 파업으로 열차가 운휴되면 위약금 없이 전액 자동 환불되고, 그때는 서울경부 19:50 → 구미 고속버스를 대안으로 쓰면 됩니다.</p>
       </div>
 
       <div class="sec-card">
-        <h3>🚄 귀가 KTX <span class="sub">A/B 정한 뒤 예매 · 전부 미예매</span></h3>
-        <div class="row"><div><b>19:35 → 20:57</b> KTX-산천 69<br/><span style="font-size:12px;color:var(--sub);">B안 · 서촌 18:51 버스</span></div><span class="pill p-b">B안</span></div>
-        <div class="row"><div><b>20:58 → 22:27</b> KTX 075<br/><span style="font-size:12px;color:var(--sub);">A안 빠른 귀가 · 해방촌 19:50 출발</span></div><span class="pill p-o">A안</span></div>
-        <div class="row"><div><b>22:08 → 23:32</b> KTX-산천 229<br/><span style="font-size:12px;color:var(--sub);">A안 여유 · 해방촌 20:45 출발</span></div><span class="pill p-o">A안</span></div>
-        <div class="row"><div><b>22:58 → 00:32</b> KTX 137<br/><span style="font-size:12px;color:var(--sub);">놓쳤을 때 마지막 수단 · 코레일톡에서 확인</span></div><span class="pill p-n">예비</span></div>
-        <p class="hint">오는 편 3개 모두 아직 예매 전이에요(2026-11-01 개정 시간표).</p>
+        <h3>💡 시간이 남으면 <span class="sub">지금 일정엔 없는 대안 코스</span></h3>
+        <div class="row"><div><b>서촌 포토부스</b><br/><span style="font-size:12px;color:var(--sub);">오토마티코 6,000원 · 오토포토·영카이브 24시간 무인 · 경복궁역 방면</span></div><a class="act-btn map" target="_blank" rel="noopener" href="http://place.map.kakao.com/2027326801">지도</a></div>
+        <div class="row"><div><b>해방촌 지름길 사진관</b><br/><span style="font-size:12px;color:var(--sub);">2인 20,000 + 인화 10,000 = 30,000원 · 신흥시장 골목</span></div><a class="act-btn map" target="_blank" rel="noopener" href="http://place.map.kakao.com/767261590">지도</a></div>
+        <p class="hint">17:00 촬영이 끝나면 18:00~19:00가 비어 있어요. 마켓·빛초롱 대신 이 중 한 곳만 골라도 됩니다(이동이 20분 이상이라 둘 다는 빠듯해요).</p>
       </div>
     </div>
   </section>
@@ -302,57 +294,47 @@ a.tel{color:var(--green);font-weight:800;text-decoration:none;}
   <!-- 💍 반지·체크 -->
   <section id="tab-ring" class="hidden">
     <div class="sec-card" style="background:var(--green);border-color:var(--green);color:#FAF7F0;">
-      <h3 style="color:var(--gold);margin-bottom:6px;">12/11(금) 반지 3곳 + 15:30 선택 — 금 색감·가성비 순</h3>
+      <h3 style="color:var(--gold);margin-bottom:6px;">12/11(금) 반지 3곳 확정 — 금 색감·취향 순</h3>
       <div style="font-size:13px;line-height:1.65;color:#DFEDE7;">
-        14:30 <b style="color:#fff;">원골드</b> → 15:30 <b style="color:var(--gold);">선택 대기</b>(후보 중 고르기) → 17:00 <b style="color:#fff;">공방301</b>(확정) → 18:30 <b style="color:#fff;">새미쥬얼리</b><br/>
-        15:30은 아직 비워 둔 자리라 아래 <b style="color:var(--gold);">후보 7곳 비교</b>에서 그때 고르면 돼요. 나비드주얼리는 이번엔 <b style="color:var(--gold);">제외</b>예요(18:00 마감 · 새미와 겹침).
-      </div>
-      <div class="it-actions" style="margin-top:9px;">
-        <button class="act-btn gold wide" onclick="jump7()">💍 후보 7곳 비교 · 바로 보기 ↓</button>
+        15:00 <b style="color:#fff;">원골드</b> → 17:00 <b style="color:#fff;">공방301</b> → 18:30 <b style="color:#fff;">제이버튼 주얼리 본점</b><br/>
+        세 곳 다 <b style="color:var(--gold);">예약 확정</b>이라 그때 고민할 자리는 없어요. 도보 6~15분·버스 14분 거리라 20~30분 여유를 두고 움직이면 돼요.
       </div>
     </div>
 
     <div class="sec-card">
       <h3>💛 취향 · 예산</h3>
-      <div class="row"><div><b>취향</b></div><div style="text-align:right;font-size:13px;">샴페인골드 · 세로결 · 밀그레인<br/><span style="color:var(--sub);font-size:12px;">흰주얼리는 제외</span></div></div>
+      <div class="row"><div><b>취향</b></div><div style="text-align:right;font-size:13px;">샴페인골드 · 세로결 · 밀그레인<br/><span style="color:var(--sub);font-size:12px;">엣지 밀그레인·무광 헤어라인·바게트 1포인트 · 흰주얼리 제외</span></div></div>
       <div class="row"><div><b>예산</b></div><div style="text-align:right;font-size:13px;">한 쌍 <b>150~250만 원</b></div></div>
-      <div class="row"><div><b>물어볼 것</b></div><div style="text-align:right;font-size:13px;">예약금·취소 규정<br/>평일 예약 할인·상품권 적용 여부</div></div>
+      <div class="row"><div><b>물어볼 것</b></div><div style="text-align:right;font-size:13px;">예약금·취소 규정 · 평일 할인<br/>18K/Pt950 <b>중량(g)</b>을 계약서에 적어 달라고 하기</div></div>
     </div>
 
     <div class="sec-card">
-      <h3>📋 3곳 확정 비교 <span class="sub">시간·가성비·취소</span></h3>
+      <h3>📋 3곳 확정 비교 <span class="sub">시간·가격·취소</span></h3>
       <table class="cmp ring">
-        <tr><th></th><th>원골드</th><th>공방301</th><th>새미</th></tr>
-        <tr><td>시간</td><td><b>14:30</b></td><td><b>17:00</b></td><td><b>18:30</b></td></tr>
-        <tr><td>가격대</td><td>80~170</td><td>160~230</td><td>230~280</td></tr>
-        <tr><td>가성비</td><td>1위</td><td>2위</td><td>3위</td></tr>
-        <tr><td>금 색감</td><td>2위</td><td><b>1위</b></td><td>3위</td></tr>
-        <tr><td>취소</td><td>당일도 무료</td><td><b>환불 불가</b></td><td>당일도 무료</td></tr>
+        <tr><th></th><th>원골드</th><th>공방301</th><th>제이버튼</th></tr>
+        <tr><td>시간</td><td><b>15:00</b></td><td><b>17:00</b></td><td><b>18:30</b></td></tr>
+        <tr><td>가격대</td><td>80~170</td><td>160~230</td><td>150~250</td></tr>
+        <tr><td>강점</td><td>가성비·디자인 폭</td><td><b>5색 금 색감</b></td><td>내 사진 4장과 일치</td></tr>
+        <tr><td>예약금</td><td>0원</td><td>2만 원</td><td>0원</td></tr>
+        <tr><td>취소</td><td>당일도 무료</td><td><b>환불 불가</b></td><td>연락만 하면 변경</td></tr>
+        <tr><td>다음 이동</td><td>→ 공방301<br/>도보 15분·900m</td><td>→ 제이버튼<br/>버스 14분·도보 18분</td><td>→ 호텔<br/>도보 10분</td></tr>
       </table>
-      <p class="hint">가격대 단위 = 만 원(한 쌍) · 순위는 이 3곳 안에서 매긴 순서예요 · 15:30 자리는 아래 후보 7곳에서 고르면 돼요</p>
+      <p class="hint">가격대 단위 = 만 원(한 쌍) · 순위는 이 3곳 안에서 매긴 순서예요 · 세 곳 다 예약이 끝나서 빈자리 걱정은 없어요</p>
     </div>
 
-    <div class="sec-card" id="cmp7">
-      <h3>💍 후보 7곳 비교 <span class="sub">가성비 · 감성 · 예약금 · 취소</span></h3>
-      <p class="hint" style="margin:0 0 9px;">12/11(금) <b>15:30 자리를 고를 때</b> 보는 표예요. <b>12/11</b> 칸에 "15:30 가능"으로 된 곳이 지금 예약할 수 있는 후보예요. 가격은 <b>한 쌍</b> 기준이고 후기·상담으로 확인된 범위라 정확한 금액은 매장에서 확인해 주세요.</p>
-      <div class="seg7" id="seg7">
-        <button class="on" data-k="value" onclick="setSort7('value')">가성비순</button>
-        <button data-k="safe" onclick="setSort7('safe')">예약금 안전순</button>
-        <button data-k="look" onclick="setSort7('look')">내 취향순</button>
-      </div>
-      <table class="cmp cmp7" id="ring7Table"></table>
-      <p class="hint">예약금·취소는 2026-11-26 네이버 예약 화면에서 확인한 내용이에요. <span class="t-ok">초록</span>은 부담 없음 · <span class="t-warn">주황</span>은 기한 주의 · <span class="t-bad">빨강</span>은 환불 불가예요.</p>
-      <div id="ring7List" style="margin-top:10px;"></div>
-      <p class="hint">카드를 누르면 감성·동선·예약 링크가 열려요. 15:30에 고른 곳이 마음에 안 들면 다음 17:00 공방301로 그냥 넘어가면 돼요(예약금 0원 후보라면 정리해도 손해 없음).</p>
+    <div class="sec-card">
+      <h3>💤 이번엔 안 가는 후보 <span class="sub">다음에 볼 때 참고</span></h3>
+      <div id="ringCand"></div>
+      <p class="hint">12/11은 확정 3곳으로 끝나요. 아래 4곳은 시간·면적이 맞지 않아 이번 투어에서 뺐고 가격대·특징만 남겨 뒀어요.</p>
     </div>
 
     <div id="ringCards"></div>
 
     <div class="sec-card">
       <h3>🔁 취소 규정 정리 <span class="sub">확정 3곳</span></h3>
-      <div class="row"><div><b>취소 자유</b><br/><span style="font-size:12px;color:var(--sub);">원골드 · 새미 — 예약금 0원, 그 자리에서 정리해도 손해 없음</span></div><span class="pill p-g">안전</span></div>
+      <div class="row"><div><b>취소 자유</b><br/><span style="font-size:12px;color:var(--sub);">원골드 · 제이버튼 — 예약금 0원, 당일 취소도 무료이거나 연락만 하면 돼요</span></div><span class="pill p-g">안전</span></div>
       <div class="row"><div><b>취소 불가</b><br/><span style="font-size:12px;color:var(--sub);">공방301 — 취소·미계약·15분 이상 지연이면 예약금 2만 원 환불 불가</span></div><span class="pill p-r">고정</span></div>
-      <p class="hint">15:30 후보는 위 <b>후보 7곳 비교</b>의 예약금 칸을 보면 돼요 — 제이버튼·나비드는 0원, 센슈얼링은 1만 원(방문 상담 시 환불 · 12/10~11 당일 취소는 환불 불가).</p>
+      <p class="hint">공방301은 17:00 자리라 점심·원골드 상담이 길어져도 <b>16:40엔 나가면</b> 걸리지 않아요.</p>
     </div>
 
     <div class="sec-card">
@@ -367,16 +349,18 @@ a.tel{color:var(--green);font-weight:800;text-decoration:none;}
       <div class="row"><div><b>로얄호텔서울</b> (예식)<br/><span style="font-size:12px;color:var(--sub);">명동길 61</span></div><a class="act-btn map" href="tel:027561112">02-756-1112</a></div>
       <div class="row"><div><b>트래디업 호텔</b> (짐)<br/><span style="font-size:12px;color:var(--sub);">삼일대로26길 7</span></div><a class="act-btn map" href="tel:027633196">02-763-3196</a></div>
       <div class="row"><div><b>리우 메이크업</b><br/><span style="font-size:12px;color:var(--sub);">성수일로4가길 7 · 카톡만</span></div><a class="act-btn" href="tel:07077777582">070-7777-7582</a></div>
-      <div class="row"><div><b>지름길 사진관</b><br/><span style="font-size:12px;color:var(--sub);">소월로20길 36</span></div><a class="act-btn" href="tel:01084312368">010-8431-2368</a></div>
+      <div class="row"><div><b>오디티모드 신라스테이 광화문점</b><br/><span style="font-size:12px;color:var(--sub);">삼봉로 71 · 12/12 17:00 · 예약 1428826933</span></div><a class="act-btn map" target="_blank" rel="noopener" href="https://map.kakao.com/link/search/%EC%98%A4%EB%94%94%ED%8B%B0%EB%AA%A8%EB%93%9C%20%EC%8B%A0%EB%9D%BC%EC%8A%A4%ED%85%8C%EC%9D%B4%20%EA%B4%91%ED%99%94%EB%AC%B8">지도</a></div>
+      <div class="row"><div><b>제이버튼 주얼리 본점</b><br/><span style="font-size:12px;color:var(--sub);">종로 119 2층 · 18:30</span></div><a class="act-btn map" target="_blank" rel="noopener" href="https://map.kakao.com/link/search/%EC%A0%9C%EC%9D%B4%EB%B2%84%ED%8A%BC%20%EC%A3%BC%EC%96%BC%EB%A6%AC">지도</a></div>
       <div class="row"><div><b>공방301 종로점</b><br/><span style="font-size:12px;color:var(--sub);">예약번호 1414646049</span></div><a class="act-btn" target="_blank" rel="noopener" href="http://place.map.kakao.com/1616862769">지도</a></div>
     </div>
 
     <div class="sec-card">
       <h3>⏱️ 밀렸을 때</h3>
-      <div class="row"><div><b>예식 인사가 길면</b><br/><span style="font-size:12px;color:var(--sub);">A안은 지름길 사진관 17:00만, B안은 포토부스 1곳만 찍고 골목 30분</span></div></div>
-      <div class="row"><div><b>사진관 대기 길면</b><br/><span style="font-size:12px;color:var(--sub);">일몰 17:14를 먼저 보고 내려와 촬영 · 순서를 바꿔도 됨</span></div></div>
-      <div class="row"><div><b>택시가 안 잡히면</b><br/><span style="font-size:12px;color:var(--sub);">해방촌 → 서울역 버스 402 (20:56 → 21:10) · 단 호텔 짐은 못 찾음</span></div></div>
-      <div class="row"><div><b>KTX를 놓치면</b><br/><span style="font-size:12px;color:var(--sub);">22:58 KTX 137 → 00:32 김천구미</span></div></div>
+      <div class="row"><div><b>점심이 길어지면</b><br/><span style="font-size:12px;color:var(--sub);">14:50엔 무조건 원골드로 (도보 6분·400m)</span></div></div>
+      <div class="row"><div><b>원골드 상담이 길면</b><br/><span style="font-size:12px;color:var(--sub);">16:40엔 공방301로 출발 · 15분 넘게 늦으면 예약금 2만 원</span></div></div>
+      <div class="row"><div><b>버스가 안 오면</b><br/><span style="font-size:12px;color:var(--sub);">공방301 → 제이버튼 도보 18분·1.2km로 걸어가기</span></div></div>
+      <div class="row"><div><b>예식이 길어지면</b><br/><span style="font-size:12px;color:var(--sub);">오디티모드 17:00은 10분 전 도착 조건 — 16:40엔 로얄호텔을 나서기</span></div></div>
+      <div class="row"><div><b>기차를 놓치면</b><br/><span style="font-size:12px;color:var(--sub);">코레일톡에서 다음 열차 확인 · 파업 시 서울경부 19:50 → 구미 버스</span></div></div>
     </div>
   </section>
 
@@ -384,7 +368,7 @@ a.tel{color:var(--green);font-weight:800;text-decoration:none;}
   <section id="tab-food" class="hidden">
     <div class="day-banner" style="background:#FBEEE5;">
       <h2 style="color:var(--org);">🍽️ 전부 선택이에요</h2>
-      <p>12/11은 카페 1 + 저녁 1이면 충분하고, <b>예약이 필요한 건 스타 셰프 3곳</b>뿐이에요. 카드를 누르면 지도·예약으로 바로 갑니다.</p>
+      <p>12/11은 점심 1 + 카페 1 + 저녁 1이면 충분하고, <b>예약이 필요한 건 스타 셰프 3곳</b>뿐이에요. 점심은 호텔 도보 3분 후보부터 보면 됩니다.</p>
     </div>
     <div class="chip-scroll" id="foodChips"></div>
     <div id="foodList"></div>
@@ -402,10 +386,10 @@ a.tel{color:var(--green);font-weight:800;text-decoration:none;}
     <div class="sec-card">
       <h3>핀 목록 <span class="sub">누르면 지도에서 그 자리로</span></h3>
       <div class="pinlist" id="pinList"></div>
-      <p class="hint" style="margin-top:8px;">색: <b style="color:#1F8A5B;">반지·호텔</b> · <b style="color:#2D6FD0;">12/12 오전</b> · <b style="color:#C25A2A;">A안 해방촌</b> · <b style="color:#7A4B8E;">B안 서촌</b> · <b style="color:#8C8A80;">카페·맛집</b> · <b style="color:#B03A3A;">축제</b></p>
+      <p class="hint" style="margin-top:8px;">색: <b style="color:#1F8A5B;">반지·호텔</b> · <b style="color:#2D6FD0;">12/12 오전·본식·촬영</b> · <b style="color:#C25A2A;">해방촌 대안</b> · <b style="color:#7A4B8E;">서촌 대안</b> · <b style="color:#8C8A80;">카페·맛집</b> · <b style="color:#B03A3A;">축제</b></p>
     </div>
     <div class="sec-card">
-      <h3>🛰️ 전체 동선 위성지도 <span class="sub">A/B 둘 다 표시</span></h3>
+      <h3>🛰️ 전체 동선 위성지도 <span class="sub">확정 동선 + 대안 표시</span></h3>
       <div class="mapimg" onclick="openMapOv()"><img src="./img/route_map_small.webp" alt="12/11~12 서울 전체 동선 위성지도"/></div>
       <div class="it-actions" style="margin-top:10px;">
         <button class="act-btn map wide" onclick="openMapOv()">🔍 크게 보기</button>
@@ -419,7 +403,7 @@ a.tel{color:var(--green);font-weight:800;text-decoration:none;}
   <section id="tab-mag" class="hidden">
     <div class="mag-hero">
       <div class="mt">📖 서울 가이드 9쪽</div>
-      <div class="ms">결혼식 & 반지 투어 통합본 · 세로형 큰 글씨 · 2026-11-24 기준 확정본</div>
+      <div class="ms">결혼식 & 반지 투어 통합본 · 세로형 큰 글씨 · 2026-11-24 인쇄본</div>
       <div class="mag-btns">
         <a class="mag-btn solid" href="./magazine.pdf" target="_blank" rel="noopener">🔍 PDF로 보기</a>
         <a class="mag-btn out" href="./magazine.pdf" download="1211_1212_서울_결혼식_반지투어.pdf">⬇️ 저장</a>
@@ -427,7 +411,7 @@ a.tel{color:var(--green);font-weight:800;text-decoration:none;}
       <div class="mag-note">지하철·비행기처럼 인터넷이 없을 때는 아래 이미지 뷰가 바로 열려요.</div>
     </div>
     <div style="background:var(--orgbg);border-left:3.5px solid var(--org);border-radius:10px;padding:9px 11px;font-size:12.5px;line-height:1.55;color:#7A3214;font-weight:600;margin-bottom:10px;">
-      매거진 2·3쪽은 반지 <b>5곳(나비드 포함)</b>으로 만들어진 인쇄본이에요. 앱 기준 확정은 <b>3곳(원골드 14:30 · 공방301 17:00 · 새미 18:30)</b>이고 <b>15:30은 후보 7곳에서 고르는 자리</b>예요.
+      매거진은 <b>2026-11-24 인쇄본</b>이라 반지 5곳·예전 시각이 들어 있어요. 지금 기준은 <b>반지 3곳(원골드 15:00 · 공방301 17:00 · 제이버튼 18:30)</b>과 <b>12/12 17:00 오디티모드 촬영</b>이고, 일정은 앱의 '일정' 탭을 보세요.
     </div>
     <div class="mag-jump" id="magJump"></div>
     <div id="magPages"></div>
@@ -524,7 +508,8 @@ const P = {
   sensualing:{name:'센슈얼링 종로점', lat:37.57634, lng:126.99078},
   jbutton:{name:'제이버튼 주얼리', lat:37.57062, lng:126.99084},
   navid:{name:'나비드주얼리', lat:37.57148, lng:126.99867},
-  soulnj:{name:'소울앤제이', lat:37.57442, lng:126.99120}
+  soulnj:{name:'소울앤제이', lat:37.57442, lng:126.99120},
+  oddymode:{name:'오디티모드 신라스테이 광화문점', lat:37.57272, lng:126.98110, link:kakaoSearch('오디티모드 신라스테이 광화문점')}
 };
 
 /* ───────── 이동 막대바 ───────── */
@@ -544,246 +529,136 @@ function routeBar(segs, totalTxt){
 
 /* ───────── 일정 데이터 ───────── */
 const DAY1 = [
-  {t:'11:44 → 13:11', title:'김천구미 → 서울역', pill:['확정','p-g'],
-   note:'KTX-산천 182 · <b>2매 예매 완료</b> · 도착하면 지하 1호선으로 바로 내려가면 돼요.',
-   move:[{k:'train',t:'KTX-산천',m:87}], total:'KTX-산천 1시간 27분',
+  {t:'10:18 → 13:15', title:'김천 → 서울역', pill:['확정','p-g'],
+   note:'ITX-새마을 1006 · <b>2매 확정</b> · 서울역 13:15에 도착하면 지하 1호선으로 바로 내려가요.',
+   move:[{k:'train',t:'ITX-새마을',m:177}], total:'ITX-새마을 2시간 57분',
    acts:[['서울역 지도', P.seoulStn, 'map']]},
-  {t:'13:11 → 13:29', title:'서울역 → 트래디업 호텔 (짐 보관)', pill:['짐 보관','p-b'],
-   note:'1호선 3정거장 15분 · 종로3가역 → 삼일대로26길 7<br/>15:00 체크인 전이라 프런트에 캐리어만 맡겨요.',
-   move:[{k:'walk',t:'도보',m:4},{k:'sub',t:'1호선',m:6},{k:'walk',t:'도보',m:5}], total:'도보 4 + 1호선 6 + 도보 5 = 15분',
+  {t:'13:15 → 13:30', title:'서울역 → 트래디업 호텔 (짐 맡기기)', pill:['짐 보관','p-b'],
+   note:'1호선 3정거장 15분(승차 7분 + 도보 8분) · 종로3가역 → 삼일대로26길 7<br/>체크인은 15:00부터라 지금은 프런트에 캐리어만 맡겨요.',
+   move:[{k:'walk',t:'도보',m:4},{k:'sub',t:'1호선',m:7},{k:'walk',t:'도보',m:4}], total:'1호선 7분 + 도보 8분 = 15분',
    acts:[['길찾기', kakaoRoute(P.seoulStn,P.hotel),'map',1],['호텔 지도', P.hotel,'map']]},
-  {t:'14:30 → 15:20', title:'원골드 — 샴페인골드 실착', pill:['취소 자유','p-g'],
-   note:'호텔에서 <b>도보 7분</b> · 14:15 출발 · 돈화문로 79 지유빌딩 3층<br/>예약금 0원 · 당일 취소 무료 · 매주 수 휴무 · 예약 시 최대 6만 원 할인',
+  {t:'13:40 → 14:50', title:'점심 — 오늘그대와 익선점 (추천)', pill:['미확정','p-o'],
+   note:'호텔에서 <b>도보 3분·200m</b> · 익선동 한옥 골목 · 네이버 4.92<br/>예약 없이 들어가고, 줄이 길면 더멜란지 서순라길점(캐치테이블 13:30 예약 가능)으로.',
+   move:[{k:'walk',t:'도보',m:3}], total:'도보 3분 · 200m',
+   acts:[['카카오맵', kakaoSearch('오늘그대와 익선'),'map'],['네이버지도', naverSearch('오늘그대와 익선'),'']]},
+  {t:'15:00 → 16:00', title:'원골드 — 샴페인골드 실착', pill:['확정','p-g'],
+   note:'14:50 출발 · 점심 식당에서 <b>도보 6분·400m</b> · 돈화문로 79 지유빌딩 3층<br/>예약금 0원 · 당일 취소 무료 · 매주 수 휴무 · 예약 시 최대 6만 원 할인',
    price:'80~170만 원 · 가성비 1위',
-   move:[{k:'walk',t:'도보',m:7}], total:'도보 7분 (14:15 출발)',
+   move:[{k:'walk',t:'도보',m:6}], total:'도보 6분 · 400m (14:50 출발)',
    acts:[['카카오맵', P.onegold,'map'],['길찾기', kakaoRoute(P.hotel,P.onegold),'map',1]]},
-  {t:'15:30 → 16:30', title:'15:30 자리 — 선택 대기 (후보 중 고르기)', pill:['선택 대기','p-o'],
-   note:'원골드가 15:20에 끝나면 15:30 자리는 비워 뒀어요. 후보 7곳 비교에서 그때 하나 고르면 돼요.<br/>15:30에 실제로 예약되는 곳: <b>센슈얼링</b>(예약금 1만 원 · 방문 상담 시 환불) · <b>제이버튼</b>(예약금 0원). 나비드는 자리 미확인, 소울앤제이는 15:30 마감이에요.',
-   price:'후보 100~250만 원 · 예약금 0원이면 당일 정리도 부담 없음',
-   move:[], total:'',
-   jump7:true},
+  {t:'16:00 → 17:00', title:'휴식·카페 & 공방301로 이동', pill:['여유','p-g'],
+   note:'원골드 → 공방301 <b>도보 15분·900m</b> · <b>16:40엔 무조건 출발</b><br/>남는 20~25분은 서순라길 카페(트마리)에서 쉬거나, 호텔 체크인(15:00부터)을 먼저 해도 돼요.',
+   move:[{k:'walk',t:'도보',m:15}], total:'도보 15분 · 900m (16:40 출발)',
+   acts:[['길찾기', kakaoRoute(P.onegold,P.gongbang),'map',1],['트마리', P.tmari,'map']]},
   {t:'17:00 → 18:00', title:'공방301 종로점 — 확정', pill:['확정','p-g'],
-   note:'15:30에 고른 매장에서 도보 12~19분 · <b>16:40 출발</b> · 동순라길 108 · 예약번호 <b>1414646049</b><br/>자체 공방 5색 금 컬러를 자연광 창가에서 비교',
+   note:'동순라길 108 · 예약번호 <b>1414646049</b> · 15분 이상 늦으면 상담이 어려워요<br/>자체 공방 5색 금 컬러를 자연광 창가에서 비교',
    price:'160~230만 원 · 금 색감 1위',
-   warn:'15분 이상 늦으면 예약금 2만 원 환불 불가 — 16:40엔 무조건 나가기',
-   move:[{k:'walk',t:'도보',m:15}], total:'15:30 매장 출발 · 도보 12~19분 (16:40 출발)',
+   warn:'15분 이상 늦으면 예약금 2만 원 환불 불가 — 16:40엔 나가기',
+   move:[], total:'',
    acts:[['카카오맵', P.gongbang,'map'],['길찾기', kakaoRoute(P.onegold,P.gongbang),'map',1]]},
-  {t:'18:30 → 19:00', title:'새미쥬얼리 — 탄탄한 세공', pill:['예약 전','p-n'],
-   note:'도보 11분 · 18:15 출발 · 종로 121-1 1층 · <b>19:00 마감</b><br/>예약금 0원 · 평일 예약 시 5만 원 백화점 상품권',
-   price:'230~280만 원 · 가장 높은 가격대',
-   warn:'19:00 마감이라 실제로는 30분 — 보고 싶은 반지를 미리 정해 가면 빨라요',
-   move:[{k:'walk',t:'도보',m:11}], total:'도보 11분 (18:15 출발)',
-   acts:[['카카오맵', P.saemi,'map'],['길찾기', kakaoRoute(P.gongbang,P.saemi),'map',1]]},
-  {t:'19:40 → 21:00', title:'저녁 → 호텔 체크인', pill:['선택','p-n'],
-   note:'서순라길·익선동 <b>도보 12분</b> · 스타 셰프(도우룸·을지로보석)도 가능<br/>저녁은 19:40부터, 21:00 전후면 체크인 충분해요.',
-   move:[{k:'walk',t:'도보',m:12}], total:'도보 12분',
-   acts:[['멍석집', P.meongseok,'map'],['길찾기', kakaoRoute(P.saemi,P.hotel),'map',1]]}
+  {t:'18:00 → 18:30', title:'공방301 → 제이버튼 (버스 14분)', pill:['이동','p-b'],
+   note:'143번 간선버스 <b>14분</b> 또는 도보 18분·1.2km · 종로 119 2층<br/>버스가 18:00~18:15에 오면 타고, 아니면 걸어가도 18:30 전에 닿아요.',
+   move:[{k:'bus',t:'버스 143',m:14}], total:'143번 14분 (도보 18분·1.2km)',
+   acts:[['길찾기', kakaoRoute(P.gongbang,P.jbutton),'map',1]]},
+  {t:'18:30 → 19:30', title:'제이버튼 주얼리 본점 — 확정', pill:['확정','p-g'],
+   note:'종로 119 2층 · 샴페인골드·밀그레인·무광 헤어라인·바게트 1포인트<br/>내가 저장한 반지 사진 4장이 이 매장 디자인 · 18K/Pt950 · 평일·당일 각 10%',
+   price:'150~250만 원 · 취향 4장과 일치',
+   warn:'중량(g)과 안쪽 막음 여부를 계약서에 적어 달라고 하기',
+   move:[], total:'1시간',
+   acts:[['카카오맵', P.jbutton,'map'],['길찾기', kakaoRoute(P.gongbang,P.jbutton),'map',1]]},
+  {t:'19:30 → 21:00', title:'저녁 → 호텔 체크인', pill:['선택','p-n'],
+   note:'종로3가·익선동 <b>도보 10분</b> 안쪽 · 멍석집(도보 4분)·송암온반·스타 셰프 3곳<br/>저녁 후 호텔 체크인 · 짐은 13:30에 이미 맡겨 뒀어요.',
+   move:[{k:'walk',t:'도보',m:10}], total:'도보 10분',
+   acts:[['멍석집', P.meongseok,'map'],['길찾기', kakaoRoute(P.jbutton,P.hotel),'map',1]]}
 ];
 
 const DAY2 = [
   {t:'08:30 → 10:30', title:'호텔 조식 & 예식 준비', pill:['여유','p-g'],
    note:'조식 포함 · 12/11에 반지를 다 봤으니 오전은 비워 뒀어요 · 옷과 소지품 정리',
    move:[], total:'', acts:[['호텔 지도', P.hotel,'map']]},
-  {t:'10:30 → 11:05', title:'체크아웃 · 프런트에 짐 보관', pill:['짐','p-b'],
-   note:'공식 체크아웃은 12:00인데 11:05에 나가야 해서 미리 정리해요.<br/>A안이면 밤 20~21시에 찾고, <b>B안이면 캐리어를 로얄호텔 프런트로</b> 옮겨 16:05에 찾아요.',
+  {t:'10:30 → 11:10', title:'캐리어 정리 · 체크아웃(11:10)', pill:['짐','p-b'],
+   note:'공식 체크아웃은 12:00인데 11:10에 나가야 해서 미리 정리해요.<br/>짐은 트래디업 프런트에 맡겨 두고 저녁에 찾는 쪽이 가벼워요 — <b>오늘 밤까지 보관되는지 체크인 때 확인</b>.',
    move:[], total:'', acts:[['호텔 지도', P.hotel,'map']]},
-  {t:'11:05 → 11:47', title:'승현 — 호텔 → 리우 메이크업', pill:['출발','p-o'],
-   note:'5호선+2호선 또는 420번+2호선 <b>42분</b> · 늦어도 11:05 출발<br/>놓치면 11:19 출발로도 12:00 시작에 맞출 수 있어요.',
-   move:[{k:'walk',t:'도보',m:6},{k:'sub',t:'5호선',m:12},{k:'sub',t:'2호선',m:19},{k:'walk',t:'도보',m:5}], total:'대중교통 42분',
+  {t:'11:10 → 11:45', title:'트래디업 → 리우 메이크업 (성수)', pill:['출발','p-o'],
+   note:'5호선 종로3가 → 왕십리 → 2호선 성수 <b>약 32분·9.1km</b><br/>12:00 시작보다 15분 먼저 도착해요.',
+   move:[{k:'walk',t:'도보',m:6},{k:'sub',t:'5호선',m:12},{k:'sub',t:'2호선',m:14}], total:'약 32분 · 9.1km',
    acts:[['길찾기', kakaoRoute(P.hotel,P.riu),'map']]},
   {t:'12:00 → 13:30', title:'리우 메이크업 by 성수', pill:['확정','p-g'],
-   note:'성수일로4가길 7 · <b>28만 원</b> · 카톡으로 "남자분 12:50~13:00 먼저 완료" 확인된 상태',
+   note:'성수일로4가길 7 7층 · <b>28만 원</b> · 카톡으로 "남자분 12:50~13:00 먼저 완료" 확인된 상태',
    warn:'전화 문의 금지 — 카톡으로만 확인해요',
    move:[], total:'1시간 30분', acts:[['지도', P.riu,'map'],['길찾기', kakaoRoute(P.hotel,P.riu),'map',1]]},
-  {t:'13:00 → 13:30', title:'근호 님(혼주) — 호텔 → 로얄호텔', pill:['혼주','p-r'],
-   note:'충무로에서 4호선 1정거장 <b>30분</b> · 13시 택시는 정체로 40분<br/>가족과 먼저 합류해요.',
-   move:[{k:'walk',t:'도보',m:8},{k:'sub',t:'4호선',m:7},{k:'walk',t:'도보',m:5}], total:'도보+4호선 30분',
-   acts:[['길찾기', kakaoRoute(P.hotel,P.royal),'map']]},
-  {t:'13:32 → 14:02', title:'승현 — 리우 → 로얄호텔', pill:['28분 전','p-b'],
-   note:'2호선 성수→을지로입구 16분 + 도보 5분 · <b>예식 28분 전 도착</b><br/>토요일 13시대는 차보다 지하철이 정시에 유리해요.',
+  {t:'13:33 → 14:02', title:'리우 → 로얄호텔서울', pill:['예식 28분 전','p-b'],
+   note:'2호선 성수 → 을지로입구 29분(도보 포함) · <b>14:02 도착</b><br/>토요일 13시대는 차보다 지하철이 정시에 유리해요.',
    move:[{k:'walk',t:'도보',m:8},{k:'sub',t:'2호선',m:16},{k:'walk',t:'도보',m:5}], total:'2호선 16분 + 도보 = 29분',
    acts:[['길찾기', kakaoRoute(P.riu,P.royal),'map']]},
-  {t:'14:30 → 16:30', title:'로얄호텔서울 본식 (혼주)', pill:['확정','p-g'],
-   note:'명동길 61 · <b>02-756-1112</b> · 16:30 종료<br/>인사는 예식 안에서 마치고 곧바로 예식 후 코스로 움직여요.',
-   move:[], total:'2시간', acts:[['호텔 지도', P.royal,'map']]}
-];
-
-const ABA = [
-  {t:'16:30 → 16:44', title:'예식 종료 → 해방촌 신흥시장', note:'택시 14~16분(4.0km) · 16:44 신흥시장 입구', move:[{k:'taxi',t:'택시',m:15}], total:'택시 14~16분',
-   acts:[['길찾기', kakaoRoute(P.royal,P.shinheung),'map']]},
-  {t:'16:50 → 17:00', title:'오토포토 신흥시장 — 즉석 2컷', note:'소월로20길 32 · 5,000원대 · 셀프 부스라 10분이면 끝나요', move:[{k:'walk',t:'도보',m:2}], total:'도보 2분',
-   acts:[['카카오맵', P.otophotoSh,'map']]},
-  {t:'17:00 → 17:14', title:'지름길 사진관 — 2인 30,000원', pill:['미예약','p-n'],
-   note:'소월로20길 36 · 2인 20,000 + 보정·인화 10,000 = <b>30,000원</b> · 토 11:00~20:00<br/>네이버 예약으로 17:00 미리 잡아두면 좋아요.',
-   warn:'아직 예약 전 — 네이버지도에서 17:00 예약해 주세요',
-   move:[{k:'walk',t:'도보',m:1}], total:'도보 1분 (오토포토와 35m)',
-   acts:[['카카오맵', P.jireumgil,'map'],['네이버 예약', naverSearch('지름길 사진관'),'map',1]]},
-  {t:'17:14 → 18:30', title:'남산 전망 덱 — 일몰 17:14', note:'도보 5분 · 해방촌오거리 윗길(소월로) · <b>12/12 일몰 17:14</b><br/>대기 길면 일몰 먼저 보고 내려와 촬영해도 돼요.',
-   move:[{k:'walk',t:'도보',m:5}], total:'도보 5분', acts:[['지도', P.namsan,'map']]},
-  {t:'18:30 → 20:30', title:'신흥시장 저녁 (선택)', note:'시장 골목 식당 · 해방촌오거리 도보 3분 · 시간 남으면 한 시간', move:[{k:'walk',t:'도보',m:3}], total:'도보 3분',
-   acts:[['신흥시장 지도', P.shinheung,'map']]},
-  {t:'20:45 → 21:35', title:'해방촌 → 호텔 짐 픽업 → 서울역', note:'택시 26분 → 21:11 짐 픽업 → 21:35 서울역 · 호텔 밤 20~21시 픽업 확인 필요(02-763-3196)',
-   move:[{k:'taxi',t:'택시',m:26},{k:'walk',t:'도보',m:4},{k:'taxi',t:'택시',m:24}], total:'택시 26 + 짐 + 택시 24 = 50분',
-   acts:[['길찾기', kakaoRoute(P.shinheung,P.hotel),'map']]},
-  {t:'22:08 → 23:32', title:'KTX-산천 229 → 김천구미', pill:['미예매','p-n'],
-   note:'A/B 정한 뒤 코레일톡에서 예매 · 20:58 열차는 해방촌 <b>19:50 출발</b>이어야 타요.',
-   move:[{k:'train',t:'KTX-산천 229',m:84}], total:'1시간 24분', acts:[]}
-];
-
-const ABB = [
-  {t:'16:30 → 16:45', title:'예식 종료 → 서촌', note:'버스 7022 등 29분 · 16:45 서촌<br/>캐리어는 로얄호텔 프런트에서 16:05에 찾아 함께 이동',
-   move:[{k:'bus',t:'버스 7022',m:29}], total:'버스 29분', acts:[['길찾기', kakaoRoute(P.royal,P.seochon),'map']]},
-  {t:'16:45 → 17:30', title:'서촌 포토부스 1~2곳', note:'오토마티코 6,000원(1순위) · 오토포토 5,000원대 · 영카이브 24시간 무인<br/>15~30분이면 끝나요.',
-   move:[{k:'walk',t:'도보',m:5}], total:'골목 도보 5분', acts:[['오토마티코', P.automatico,'map']]},
-  {t:'17:00 → 18:30', title:'대림미술관(무료) 또는 테일러커피', note:'대림미술관 30주년 소장품전 · <b>입장마감 17:00</b> · 오토마티코 도보 9분<br/>시간이 빠듯하면 테일러커피에서 쉬어요.',
-   warn:'미술관 입장 마감이 17:00 — 16:45에 도착해야 들어갈 수 있어요',
-   move:[{k:'walk',t:'도보',m:9}], total:'도보 9분', acts:[['대림미술관', P.daerim,'map'],['테일러커피', P.taylor,'map']]},
-  {t:'18:51 → 19:05', title:'서촌 → 서울역', note:'버스 1711 21분 · 19:05 도착 · 여기서 30분 여유', move:[{k:'bus',t:'버스 1711',m:21}], total:'버스 21분',
-   acts:[['길찾기', kakaoRoute(P.seochon,P.seoulStn),'map']]},
-  {t:'19:35 → 20:57', title:'KTX-산천 69 → 김천구미', pill:['미예매','p-n'], note:'A/B 정한 뒤 코레일톡에서 예매 · 서울역 도착 후 30분 여유', move:[{k:'train',t:'KTX-산천 69',m:82}], total:'1시간 22분', acts:[]}
+  {t:'14:30 → 16:00', title:'로얄호텔서울 본식 (혼주)', pill:['확정','p-g'],
+   note:'명동길 61 · <b>02-756-1112</b> · 16:00 종료<br/>인사는 예식 안에서 마치고 곧바로 촬영지로 움직여요.',
+   move:[], total:'1시간 30분', acts:[['호텔 지도', P.royal,'map']]},
+  {t:'16:00 → 16:50', title:'로얄호텔 → 오디티모드 광화문점', pill:['이동','p-b'],
+   note:'9401번 버스 <b>14분</b> · 151번 19분 · 택시 7~10분 · 도보 25분 · 종로구 삼봉로 71<br/>16:50 도착하면 17:00 촬영 10분 전 도착 조건에 맞아요.',
+   warn:'16:40엔 로얄호텔을 나서기 — 버스 대기가 길면 택시가 빨라요',
+   move:[{k:'bus',t:'버스 9401',m:14},{k:'walk',t:'도보',m:6}], total:'버스 14분 + 도보 (16:50 도착)',
+   acts:[['길찾기', kakaoRoute(P.royal,P.oddymode),'map'],['카카오맵', P.oddymode,'map',1]]},
+  {t:'17:00 → 17:40', title:'오디티모드 — 컬러/그레이 촬영', pill:['확정','p-g'],
+   note:'예약번호 <b>1428826933</b> · 촬영 20분 + 셀렉 20분 · 당일 인화<br/>2인 컬러 60,000원 · 흑백 50,000원 · 12/11까지 무료 취소',
+   move:[], total:'40분', acts:[['카카오맵', P.oddymode,'map']]},
+  {t:'18:00 → 19:00', title:'광화문 마켓 · 청계천 빛초롱 (선택)', pill:['선택','p-n'],
+   note:'광화문광장 <b>17:30~22:30</b> · 청계천 빛초롱 18:00~23:00 · 무료<br/>촬영이 끝나면 도보 10분 안쪽이라 한 시간이면 충분해요.',
+   move:[{k:'walk',t:'도보',m:10}], total:'도보 10분',
+   acts:[['광화문 마켓', P.gwanghwamun,'map'],['빛초롱', P.cheonggye,'map']]},
+  {t:'19:20 → 19:35', title:'오디티모드 → 서울역', pill:['귀가','p-b'],
+   note:'1호선 종각 → 서울역 <b>11분·2.5km</b> + 도보<br/>열차 20:09까지 <b>30분 여유</b> · 짐을 호텔에 맡겼다면 종로3가에서 1정거장 내려 찾고 와도 돼요.',
+   move:[{k:'walk',t:'도보',m:4},{k:'sub',t:'1호선',m:11},{k:'walk',t:'도보',m:4}], total:'1호선 11분 + 도보 = 19분',
+   acts:[['길찾기', kakaoRoute(P.oddymode,P.seoulStn),'map']]},
+  {t:'20:09 → 22:56', title:'ITX-새마을 1025 → 김천', pill:['2매 확정','p-g'],
+   note:'서울역 20:09 출발 · 김천 22:56 도착<br/>12/10 총파업이 예고돼 있어요 — 운휴되면 전액 자동 환불되고 대안은 서울경부 19:50 → 구미 버스예요.',
+   move:[{k:'train',t:'ITX-새마을 1025',m:167}], total:'2시간 47분', acts:[]}
 ];
 
 /* ───────── 반지 카드 ───────── */
 const RINGS = [
-  {n:1, time:'14:30', name:'원골드', pill:['취소 자유','p-g'], addr:'돈화문로 79 지유빌딩 3층 · 도보 7분',
+  {n:1, time:'15:00', name:'원골드', pill:['확정','p-g'], addr:'돈화문로 79 지유빌딩 3층 · 점심 식당에서 도보 6분·400m · 호텔 도보 7분',
    price:'80~170만 원', tag:'가성비 1위',
    note:'예약금 0원 · 당일 취소 무료 · 수 휴무 · 예약 시 최대 6만 원 할인<br/>샴페인골드 실착 후기가 많고 여러 톤을 한 번에 비교할 수 있어요.',
    acts:[['카카오맵', P.onegold,'map'],['길찾기', kakaoRoute(P.hotel,P.onegold),'map',1]]},
-  {n:2, time:'17:00', name:'공방301 종로점', pill:['확정','p-g'], addr:'동순라길 108 · 15:30 매장에서 도보 12~19분 · 예약 1414646049',
-   price:'160~230만 원', tag:'금 색감 1위',
-   note:'취소·미계약·15분 이상 지연이면 예약금 2만 원 환불 불가<br/>자체 공방에서 5가지 금 컬러(내추럴 화이트·브라운골드 등)를 직접 연구 · 자연광 창가 비교 · 직영이라 중간마진 없음',
+  {n:2, time:'17:00', name:'공방301 종로점', pill:['확정','p-g'], addr:'동순라길 108 · 원골드에서 도보 15분·900m · 예약 1414646049',
+   price:'160~230만 원', tag:'5색 금 색감',
+   note:'예약금 2만 원 · 상담만 받고 계약하지 않으면 환불 불가<br/>자체 공방에서 5가지 금 컬러를 직접 연구 · 자연광 창가 비교 · 직영이라 중간마진 없음',
    warn:'15분 이상 늦으면 2만 원 환불 불가 — 16:40엔 나가기',
    acts:[['카카오맵', P.gongbang,'map'],['길찾기', kakaoRoute(P.onegold,P.gongbang),'map',1]]},
-  {n:3, time:'18:30', name:'새미쥬얼리', pill:['예약 전','p-n'], addr:'종로 121-1 1층 · 도보 11분 · 19:00 마감',
-   price:'230~280만 원', tag:'세공 마감 탄탄',
-   note:'예약금 0원 · 평일 예약 시 5만 원 백화점 상품권 · 19:00 마감<br/>가격대는 가장 높지만 골드·백금 세공 마감이 깔끔해요.',
-   warn:'19:00 마감 — 18:30에 도착하면 30분뿐이에요',
-   acts:[['카카오맵', P.saemi,'map'],['길찾기', kakaoRoute(P.gongbang,P.saemi),'map',1]]}
+  {n:3, time:'18:30', name:'제이버튼 주얼리 본점', pill:['확정','p-g'], addr:'종로 119 2층 · 공방301에서 버스 143번 14분·도보 18분',
+   price:'150~250만 원', tag:'내 사진 4장과 일치',
+   note:'예약금 0원 · 18:30 타임 확정 · 18K/Pt950 가능<br/>샴페인골드·엣지 밀그레인·무광 헤어라인·바게트 1포인트 · 평일·당일 각 10%, 후기 최대 7만 원',
+   warn:'중량(g)·안쪽 막음 여부를 계약서에 적어 달라고 하기',
+   acts:[['카카오맵', P.jbutton,'map'],['길찾기', kakaoRoute(P.gongbang,P.jbutton),'map',1]]}
 ];
 
 /* ───────── 후보 7곳 비교 ───────── */
-const KMAP = n => 'https://map.kakao.com/link/search/' + kq(n);
-const RING7 = [
-  {n:1, name:'센슈얼링 종로점', tag:'미니멀·데일리', price:'100~140만', pmin:100, lookRank:4,
-   look:'미니멀·데일리 중심 · 커플링 최대 규모 매장(자체 디자인 포함) · 1:1 전문 상담',
-   dep:'1만 원', depNum:10000, tone:'warn', cancel:'12/9까지 무료',
-   depNote:'예약 확정금 1만 원 — <b>당일 방문 상담만 받아도 100% 환불</b> · 단 12/10(목)·12/11(금) 취소는 1만 원 환불 불가',
-   slot:'15:30 가능', slotTone:'ok', slotNote:'12/11(금) 11:00~19:00 슬롯 · 15:30 자리 있음(11/26 확인)',
-   warn:'웨딩밴드 전 라인은 <b>서촌점 단독</b> — 종로점은 일부 웨딩밴드+커플링만 비교 상담',
-   addr:'종로구 율곡로8길 21-1 1층 · 종로3가역 7번 출구 도보 7분 · 주차 불가',
-   walk:'원골드 → 도보 3분 · 공방301 → 도보 12분 · 금 색감·세공 4순위',
-   acts:[['네이버 예약','https://m.booking.naver.com/booking/6/bizes/460783/items/3735250?startDate=2026-12-11','org'],['카카오맵', KMAP('센슈얼링 종로점'),'map']]},
-  {n:2, name:'공방301 종로점', tag:'5색 금 비교', price:'160~230만', pmin:160, lookRank:1,
-   look:'자체 공방 5색 금 컬러를 자연광 창가에서 비교 · 직영이라 중간마진 없음 · 금 색감 1순위',
-   dep:'2만 원', depNum:20000, tone:'bad', cancel:'12/8 이후 불가',
-   depNote:'예약금 2만 원 — <b>상담만 받고 계약 안 하면 환불 불가</b>(계약 시 계약금에서 차감) · 12/9부터 취소해도 환불 불가',
-   slot:'17:00 확정', slotTone:'ok', slotNote:'유저 예약 완료 · 예약번호 1414646049 · <b>15분 이상 지연 시 상담 어려움</b>',
-   warn:'무료 취소는 12/8(화)까지 — 그 뒤엔 2만 원이 그대로 날아가요',
-   addr:'종로구 동순라길 108 · 종로3가역 7번 출구 쪽',
-   walk:'17:00 확정 · 다음 새미까지 도보 11분',
-   acts:[['예약 내역','https://booking.naver.com/my/bookings/1414646049','org'],['카카오맵', P.gongbang,'map']]},
-  {n:3, name:'새미쥬얼리', tag:'디자인 특허', price:'230~280만', pmin:230, lookRank:7,
-   look:'자체 디자인 특허·가드링 조합 커스텀 · 화려한 라인 강점(깔끔한 라인도 많아요) · 상담 1~1시간 40분 · 티아라·혼주 귀걸이 증정·평생 A/S',
-   dep:'0원', depNum:0, tone:'ok', cancel:'당일도 무료',
-   depNote:'예약금 0원 · 바로확정 · 당일 취소도 부담 없음',
-   slot:'18:30 가능', slotTone:'ok', slotNote:'12/11(금) 11:00~18:30 슬롯 · 18:30 자리 있음(11/26 확인)',
-   warn:'가격대가 7곳 중 가장 높아요 — 예산 250만 원을 넘길 수 있어 상담 때 먼저 말하기',
-   addr:'종로 121-1 1층 · 종로3가역 1번 출구 앞 · 국일관 3시간 무료주차',
-   walk:'공방301 → 도보 11분 · 제이버튼 바로 옆',
-   acts:[['네이버 예약(평일)','https://m.booking.naver.com/booking/6/bizes/570481/items/5726529?startDate=2026-12-11','org'],['카카오맵', P.saemi,'map']]},
-  {n:4, name:'제이버튼 주얼리', tag:'샴페인·커스텀', price:'150~250만', pmin:150, lookRank:3,
-   look:'샴페인골드·커스텀 감성 · 타임제 6타임(11:00·12:30·14:00·15:30·17:00·18:30) · 리뷰 6,094건으로 가장 많아요',
-   dep:'0원', depNum:0, tone:'ok', cancel:'연락만 하면 변경',
-   depNote:'예약금 0원 · 신청 후 확정(평균 40~50분) · 당일 취소도 연락만 주면 돼요',
-   slot:'15:30 가능', slotTone:'ok', slotNote:'12/11(금) 12:30·14:00·15:30·17:00·18:30 자리 있음(11:00은 마감)',
-   warn:'',
-   addr:'종로 119 2층 · 새미쥬얼리 바로 옆 · 1만 원 할인 쿠폰',
-   walk:'원골드 → 도보 11분 · 공방301 → 도보 19분(16:30 출발하면 여유)',
-   acts:[['네이버 예약','https://m.booking.naver.com/booking/13/bizes/495382/items/3832479?startDate=2026-12-11','org'],['카카오맵', KMAP('제이버튼 주얼리'),'map']]},
-  {n:5, name:'나비드주얼리', tag:'18K 밀그레인', price:'100~190만', pmin:100, lookRank:2,
-   look:'18K 샴페인골드·밀그레인 정통 · 3부 다이아 · 평생 무상 A/S · 1:1 상담',
-   dep:'0원', depNum:0, tone:'ok', cancel:'규정 미확인',
-   depNote:'예약금 안내 없음 — 네이버 예약이 아니라 <b>홈페이지 예약</b>이에요 · 취소 규정은 예약 전에 문의',
-   slot:'자리 미확인', slotTone:'warn', slotNote:'홈페이지 예약 10:30~18:00(30분 단위) · 12/11 자리는 아직 조회 못 했어요',
-   warn:'종로5가 쪽이라 다른 6곳과 떨어져 있어요 — 원골드에서 도보 19분',
-   addr:'종로 183 효성주얼리시티 지하 1층 1008호 · 종로5가역 도보 4분 · 건물 지하주차',
-   walk:'원골드 → 도보 19분 · 공방301 → 도보 11분 · 홈페이지 예약 시 평일 10% 할인',
-   acts:[['홈페이지 예약','https://www.navidjewerly.co.kr/CONTACT','org'],['카카오맵', KMAP('나비드주얼리'),'map']]},
-  {n:6, name:'소울앤제이', tag:'핸드메이드 공방', price:'100~150만', pmin:100, lookRank:6,
-   look:'100% 핸드메이드·따뜻한 공방 감성 · 1팀 단독 상담 · 소울공방 상품도 같이 볼 수 있어요',
-   dep:'0원', depNum:0, tone:'warn', cancel:'3일 전 취소 권고',
-   depNote:'예약금 0원 · 바로확정 · 당일 취소가 잦아 <b>최소 3일 전</b> 변경·취소를 권하는 곳이에요',
-   slot:'15:30 마감', slotTone:'bad', slotNote:'12/11(금) 13:30·14:30·16:30만 가능 — 15:30은 이미 마감(11/26 확인)',
-   warn:'15:30 자리는 없어요 · 16:30으로 미루면 새미 18:30과는 겹치지 않아요',
-   addr:'종로구 돈화문로 66 · 원골드에서 도보 3분',
-   walk:'원골드 → 도보 3분 · 공방301 → 도보 16분',
-   acts:[['네이버 예약','https://m.booking.naver.com/booking/6/bizes/928590/items/7453419?startDate=2026-12-11','org'],['카카오맵', KMAP('소울앤제이'),'map']]},
-  {n:7, name:'원골드', tag:'초가성비', price:'80~170만', pmin:80, lookRank:5,
-   look:'디자인 수백 종을 한 매장에서 비교 · 14K/18K · 샴페인골드 실착 후기 다수 · 평생 무상 A/S',
-   dep:'0원', depNum:0, tone:'ok', cancel:'당일도 무료',
-   depNote:'예약금 0원 · 바로확정 · 당일 취소 무료',
-   slot:'14:30 가능', slotTone:'ok', slotNote:'12/11(금) 13:00~18:30 전 타임 가능(11/26 확인)',
-   warn:'매주 수요일 휴무 · 예약 시 최대 6만 원 할인 쿠폰',
-   addr:'돈화문로 79 지유빌딩 3층 · 종로3가역 도보 5~7분',
-   walk:'12/11 14:30 시작점 · 금 색감 3순위지만 디자인 폭이 가장 넓어요',
-   acts:[['네이버 예약','https://m.booking.naver.com/booking/6/bizes/649073/items/4283378?startDate=2026-12-11','org'],['카카오맵', P.onegold,'map']]}
+const CAND = [
+  {name:'새미쥬얼리', price:'230~280만', note:'세공 마감 탄탄 · 종로 121-1 1층 · 예약금 0원 · 19:00 마감'},
+  {name:'센슈얼링 종로점', price:'100~140만', note:'미니멀·데일리 · 예약금 1만 원(방문 상담 시 환불)'},
+  {name:'나비드주얼리', price:'100~190만', note:'18K 밀그레인·3부 다이아 · 종로5가(도보 19분) · 홈페이지 예약'},
+  {name:'소울앤제이', price:'100~150만', note:'핸드메이드 공방 감성 · 돈화문로 66 · 예약금 0원'}
 ];
-let sort7 = 'value';
-const TONE_RANK = {ok:0, warn:1, bad:2};
-function setSort7(k){
-  sort7 = k;
-  document.querySelectorAll('#seg7 button').forEach(b=>b.classList.toggle('on', b.dataset.k === k));
-  renderRing7();
-}
-function renderRing7(){
-  const arr = RING7.slice();
-  if(sort7 === 'value') arr.sort((a,b)=>a.pmin - b.pmin);
-  else if(sort7 === 'safe') arr.sort((a,b)=>a.depNum - b.depNum || TONE_RANK[a.tone] - TONE_RANK[b.tone]);
-  else arr.sort((a,b)=>a.lookRank - b.lookRank);
-  const t = document.getElementById('ring7Table');
-  if(t) t.innerHTML = '<tr><th>매장</th><th>가격(한 쌍)</th><th>예약금·취소</th><th>12/11</th></tr>' + arr.map(r=>
-    '<tr><td><b>' + esc(r.name) + '</b></td><td><b>' + esc(r.price) + '</b></td>' +
-    '<td>' + esc(r.dep) + ' · <span class="t-' + r.tone + '">' + esc(r.cancel) + '</span></td>' +
-    '<td><span class="t-' + r.slotTone + '">' + esc(r.slot) + '</span></td></tr>').join('');
-  const l = document.getElementById('ring7List');
-  if(!l) return;
-  l.innerHTML = arr.map(r=>{
-    const acts = (r.acts||[]).map(a=>'<a class="act-btn ' + (a[2]||'') + '" target="_blank" rel="noopener" href="' + esc(actHref(a[1])) + '">' + esc(a[0]) + '</a>').join('');
-    const pill = r.depNum ? ('예약금 ' + r.dep) : '예약금 0원';
-    const pcls = r.tone === 'ok' ? 'p-g' : (r.tone === 'warn' ? 'p-o' : 'p-r');
-    return '<details class="r7"><summary><span class="r7-no">' + r.n + '</span>' +
-      '<span class="r7-nm"><b>' + esc(r.name) + '</b><span>' + esc(r.price) + ' · ' + esc(r.tag) + ' · ' + esc(r.slot) + '</span></span>' +
-      '<span class="pill ' + pcls + '">' + esc(pill) + '</span></summary>' +
-      '<div class="r7-body">' +
-      '<div class="r7-line"><span class="r7-k">감성</span><span class="r7-v">' + r.look + '</span></div>' +
-      '<div class="r7-line"><span class="r7-k">예약금</span><span class="r7-v">' + r.depNote + '</span></div>' +
-      '<div class="r7-line"><span class="r7-k">12/11</span><span class="r7-v">' + r.slotNote + '</span></div>' +
-      '<div class="r7-line"><span class="r7-k">동선</span><span class="r7-v">' + esc(r.walk) + '<br/><span style="color:var(--sub);font-size:11.5px;">' + esc(r.addr) + '</span></span></div>' +
-      (r.warn ? '<div class="it-warn" style="margin:7px 0 0;">⏰ ' + r.warn + '</div>' : '') +
-      '<div class="it-actions">' + acts + '</div></div></details>';
-  }).join('');
-}
-function jump7(){
-  const sec = document.getElementById('tab-ring');
-  if(sec && sec.classList.contains('hidden')){
-    const btn = document.querySelectorAll('nav.tabbar .tab')[1];
-    if(btn) goTab('ring', btn);
-  }
-  const go = ()=>{ const el = document.getElementById('cmp7'); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); };
-  requestAnimationFrame(()=>requestAnimationFrame(go));
+function renderCand(){
+  const el = document.getElementById('ringCand');
+  if(!el) return;
+  el.innerHTML = CAND.map(c=>'<div class="row"><div><b>' + esc(c.name) + '</b> <span style="color:var(--sub);font-size:12px;">' + esc(c.price) + '</span><br/><span style="font-size:12px;color:var(--sub);">' + esc(c.note) + '</span></div><a class="act-btn map" target="_blank" rel="noopener" href="' + esc(kakaoSearch(c.name)) + '">카카오맵</a></div>').join('');
 }
 
 /* ───────── 체크리스트 ───────── */
 const CHECKS = [
-  ['AB', '예식 후 A안/B안 정하기', '정하면 바로 귀가 KTX 예매 (A 22:08 / B 19:35)'],
-  ['KTX', '귀가 KTX 예매하기', '코레일톡 · A/B 정한 뒤 19:35 · 20:58 · 22:08 중 선택'],
-  ['사진', '지름길 사진관 17:00 예약', 'A안 조건 · 네이버지도 · 2인 20,000 + 인화 10,000'],
-  ['반지', '원골드 14:30 · 공방301 17:00(확정) · 새미 18:30', '15:30은 후보 7곳에서 고르기 · 근호 님 쪽에서 진행 중'],
-  ['짐', '호텔 밤 20~21시 짐 픽업 확인', '02-763-3196 · A안 조건이에요'],
+  ['티켓', 'ITX 1006(김천 10:18) · ITX 1025(서울 20:09) 2매 확인', '코레일톡에서 두 건 모두 보이는지 · 중복 결제는 아닌지'],
+  ['파업', '12/10 총파업 여부 확인', '운휴되면 자동 전액 환불 · 서울경부 19:50 → 구미 버스가 대안'],
+  ['반지', '원골드 15:00 · 공방301 17:00 · 제이버튼 18:30', '원골드·제이버튼 예약금 0원 · 공방301은 2만 원(환불 불가)'],
+  ['점심', '점심 정하기 (추천 오늘그대와 익선)', '14:50엔 원골드로 출발 · 예약 없이 도보 3분'],
+  ['저녁', '저녁 후보 고르기', '멍석집(도보 4분) · 송암온반 · 스타 셰프 3곳'],
+  ['짐', '트래디업 프런트에 12/12 밤까지 짐 보관 되는지', '02-763-3196 · 체크인 때 확인'],
   ['카톡', '리우 카톡 재확인', '남자분 12:50~13:00 완료 · 13:30 종료 (전화 금지)'],
-  ['짐2', 'B안이면 예식 전 로얄호텔 프런트 짐 보관', '16:05에 찾아 캐리어와 함께 서촌으로'],
-  ['예산', '반지 예산 150~250만 · 흰주얼리 제외 확인', '상담 때 예약금·취소 규정도 함께 물어보기'],
-  ['교통', '교통카드 충전 · 12/12 택시비', '명동 → 해방촌 약 4km']
+  ['옷', '혼주 하객룩·구두 준비', '12/12 14:30 본식 · 리우 12:00'],
+  ['사진', '오디티모드 17:00 · 10분 전 도착', '예약번호 1428826933 · 마포점(1428799235) 취소 확인'],
+  ['예산', '반지 예산 150~250만 · 흰주얼리 제외', '18K/Pt950 중량(g)을 계약서에 적어 달라고 하기'],
+  ['교통', '교통카드 충전', '1호선·2호선·5호선 + 143번·9401번 버스']
 ];
 
 /* ───────── 맛집·카페 데이터 ───────── */
@@ -794,26 +669,29 @@ const FOODS = [
    price:'한식 안주 코스 + 주류 인당 7만 원대', note:'조서형 셰프. 인스타 DM으로 예약해요.', acts:[['카카오맵', P.euljiroboseok,'map'],['인스타 DM', 'https://www.instagram.com/euljiro_boseok/','rose',1]]},
   {cat:'star', name:'도량', tag:'스타 셰프', meta:'자하문로6길 6 · 경복궁역 3번 출구<br/>금·토 17:00~21:30 (월 휴무)',
    price:'동파육 4만 · 어향가지 3만', note:'임태훈 셰프. 홀은 16:30 현장 태블릿 웨이팅, 룸은 매월 25일 18:00 캐치테이블 오픈.', acts:[['카카오맵', P.doryang,'map'],['캐치테이블', 'https://app.catchtable.co.kr/','gold',1]]},
+  {cat:'lunch', name:'오늘그대와 익선점 (추천)', tag:'점심', meta:'익선동 한옥 골목 · 호텔 도보 3분·200m · 네이버 4.9', price:'', note:'12/11 점심 1순위. 예약 없이 들어가고, 웨이팅이 있으면 2순위로 넘어가면 돼요.', acts:[['카카오맵', kakaoSearch('오늘그대와 익선'),'map'],['네이버지도', naverSearch('오늘그대와 익선'),'']]},
+  {cat:'lunch', name:'더멜란지 서순라길점', tag:'점심', meta:'서순라길 · 네이버 4.89(리뷰 1,042) · 구글 4.7 · 캐치테이블', price:'', note:'예약금 0원 · 13:30 예약 가능 · 만석이면 90분 제한. 2순위.', acts:[['카카오맵', kakaoSearch('더멜란지 서순라길'),'map'],['캐치테이블', 'https://app.catchtable.co.kr/','gold',1]]},
+  {cat:'lunch', name:'어담익선', tag:'점심', meta:'익선동 · 구글 4.8', price:'', note:'3순위. 익선동 골목 안.', acts:[['카카오맵', kakaoSearch('어담익선'),'map']]},
   {cat:'cafe', name:'카페 트마리', tag:'카페', meta:'서순라길 107-1 · 금 11:00~23:00 · 4.5★', price:'', note:'종묘 돌담 뷰 한옥 카페. 반지 투어 끝나고 저녁 전에 딱이에요.', acts:[['카카오맵', P.tmari,'map'],['네이버지도', naverSearch('트마리'),'']]},
   {cat:'cafe', name:'동백양과점 익선점', tag:'카페', meta:'수표로28길 17-24 · 09:00~22:00', price:'수플레·드립', note:'한옥 처마 밑 전구 감성. 익선동 골목이라 저녁 식사와 묶기 좋아요.', acts:[['카카오맵', P.dongbaek,'map'],['네이버지도', naverSearch('동백양과점 익선'),'']]},
   {cat:'cafe', name:'하이웨스트 익선', tag:'카페', meta:'돈화문로11다길 18 · 09:00~22:00', price:'테디 스콘 · 크리스마스 케이크', note:'12월 한정 크리스마스 케이크가 있는 집. 호텔에서 가까워요.', acts:[['카카오맵', P.highway,'map'],['네이버지도', naverSearch('하이웨스트 익선'),'']]},
-  {cat:'cafe', name:'테일러커피 서촌경복궁점', tag:'카페', meta:'효자로 15 · 08:00~21:00', price:'겨울 케이크', note:'B안용 · 경복궁 돌담길 뷰. 포토부스 사이에 쉬기 좋아요.', acts:[['카카오맵', P.taylor,'map'],['네이버지도', naverSearch('테일러커피 서촌경복궁'),'']]},
-  {cat:'cafe', name:'스태픽스', tag:'카페', meta:'사직로9길 22 · 10:00~20:30', price:'', note:'B안용 · 마당과 크리스마스 트리 감성.', acts:[['카카오맵', P.stationfix,'map'],['네이버지도', naverSearch('스태픽스 서촌'),'']]},
+  {cat:'cafe', name:'테일러커피 서촌경복궁점', tag:'카페', meta:'효자로 15 · 08:00~21:00', price:'겨울 케이크', note:'경복궁 돌담길 뷰 · 서촌 포토부스 사이에 쉬기 좋아요.', acts:[['카카오맵', P.taylor,'map'],['네이버지도', naverSearch('테일러커피 서촌경복궁'),'']]},
+  {cat:'cafe', name:'스태픽스', tag:'카페', meta:'사직로9길 22 · 10:00~20:30', price:'', note:'마당과 크리스마스 트리 감성 · 서촌 쪽 카페.', acts:[['카카오맵', P.stationfix,'map'],['네이버지도', naverSearch('스태픽스 서촌'),'']]},
   {cat:'dinner', name:'멍석집 종로3가점', tag:'저녁', meta:'돈화문로11다길 7 · 12:00~23:30 · 4.9★', price:'', note:'호텔 도보 4분. 반지 투어 끝나고 가장 가까운 저녁 후보.', acts:[['카카오맵', P.meongseok,'map'],['네이버지도', naverSearch('멍석집 종로3가'),'']]},
-  {cat:'dinner', name:'송암온반', tag:'저녁', meta:'돈화문로11나길 31-3 · 11:30~15:30 / 17:00~22:00 · 4.9★', price:'', note:'익선동 골목의 온반집. 저녁 19:40 이후에도 열려 있어요.', acts:[['카카오맵', P.songam,'map'],['네이버지도', naverSearch('송암온반'),'']]},
+  {cat:'dinner', name:'송암온반', tag:'저녁', meta:'돈화문로11나길 31-3 · 11:30~15:30 / 17:00~22:00 · 4.9★', price:'', note:'익선동 골목의 온반집. 저녁 19:30 이후에도 열려 있어요.', acts:[['카카오맵', P.songam,'map'],['네이버지도', naverSearch('송암온반'),'']]},
   {cat:'festival', name:'2026 서울빛초롱축제 (개막일)', tag:'축제', meta:'청계천 삼일교~청계광장 · 18:00~23:00 · 무료', price:'무료', note:'12/11이 첫날! 호텔 도보 12분이라 저녁 후 산책 코스로 딱이에요.', acts:[['카카오맵', P.cheonggye,'map']]},
   {cat:'festival', name:'2026 광화문 마켓 (개막일)', tag:'축제', meta:'광화문광장 · 17:30~22:30 · 무료', price:'무료', note:'산타마을·대형 트리·포토존. 도우룸 광화문과 이어서 보기 좋아요.', acts:[['카카오맵', P.gwanghwamun,'map']]},
-  {cat:'festival', name:'대림미술관 30주년 소장품전', tag:'전시', meta:'자하문로4길 21 · 무료 · <b>입장마감 17:00</b>', price:'무료', note:'피카소·백남준. 오토마티코 도보 9분이라 B안이면 묶어서 볼 수 있어요.', acts:[['카카오맵', P.daerim,'map']]},
+  {cat:'festival', name:'대림미술관 30주년 소장품전', tag:'전시', meta:'자하문로4길 21 · 무료 · <b>입장마감 17:00</b>', price:'무료', note:'피카소·백남준. 오토마티코 도보 9분이라 서촌 코스면 묶어서 볼 수 있어요.', acts:[['카카오맵', P.daerim,'map']]},
   {cat:'festival', name:'국립현대미술관 서울', tag:'전시', meta:'삼청로 30 · 토 야간개장 18:00~21:00 무료', price:'무료', note:'이번 일정엔 시간상 어려워요. 참고만 해두세요.', acts:[['카카오맵', P.mmm,'map']]},
-  {cat:'photo', name:'오토마티코 서촌 (1순위)', tag:'포토부스', meta:'자하문로9길 33-1 · 11:00~21:00', price:'6,000원', note:'1988년 미국 아날로그 부스 복원 · 보정 없이 암실 현상으로 2~3분 만에 1장. B안 1순위예요.', acts:[['카카오맵', P.automatico,'map'],['네이버지도', naverSearch('오토마티코 서촌'),'']]},
+  {cat:'photo', name:'오토마티코 서촌 (1순위)', tag:'포토부스', meta:'자하문로9길 33-1 · 11:00~21:00', price:'6,000원', note:'1988년 미국 아날로그 부스 복원 · 보정 없이 암실 현상으로 2~3분 만에 1장. 시간이 남으면 여기부터.', acts:[['카카오맵', P.automatico,'map'],['네이버지도', naverSearch('오토마티코 서촌'),'']]},
   {cat:'photo', name:'오토포토 서촌 (2순위)', tag:'포토부스', meta:'자하문로 39 · 24시간', price:'5,000원대', note:'흑백 통로 감성. 오토마티코 줄이 길면 여기로.', acts:[['카카오맵', P.otophotoSc,'map']]},
   {cat:'photo', name:'영카이브 서촌 (대안)', tag:'포토부스', meta:'필운대로 47 · 24시간 무인', price:'5,000원대', note:'줄 길 때 쓰는 대안. 무인이라 시간 제약이 없어요.', acts:[['카카오맵', P.youngchive,'map']]},
-  {cat:'photo', name:'오토포토 신흥시장', tag:'포토부스', meta:'소월로20길 32 · 셀프 즉석', price:'5,000원대', note:'A안용 · 지름길 사진관과 35m. 예식 끝나고 바로 2컷 찍기 좋아요.', acts:[['카카오맵', P.otophotoSh,'map']]},
-  {cat:'photo', name:'지름길 사진관', tag:'사진관', meta:'소월로20길 36 · 토 11:00~20:00', price:'2인 20,000 + 보정·인화 10,000 = 30,000원', note:'A안 핵심 · 아직 예약 전이에요. 네이버 예약으로 17:00을 잡아두세요.', acts:[['카카오맵', P.jireumgil,'map'],['네이버 예약', naverSearch('지름길 사진관 용산'),'map',1]]},
-  {cat:'photo', name:'남산 전망 덱', tag:'일몰', meta:'해방촌오거리 윗길(소월로) · 지름길 도보 5분', price:'무료', note:'12/12 일몰 <b>17:14</b>. 사진관과 순서를 바꿔도 돼요.', acts:[['지도', P.namsan,'map']]},
-  {cat:'photo', name:'신흥시장 저녁', tag:'저녁', meta:'시장 골목 식당 · 18:30~ · 해방촌오거리 도보 3분', price:'', note:'A안 마무리 코스. 시장이라 가격 부담이 없어요.', acts:[['신흥시장 지도', P.shinheung,'map']]}
+  {cat:'photo', name:'오토포토 신흥시장', tag:'포토부스', meta:'소월로20길 32 · 셀프 즉석', price:'5,000원대', note:'해방촌 대안 · 지름길 사진관과 35m. 예식 끝나고 바로 2컷 찍기 좋아요.', acts:[['카카오맵', P.otophotoSh,'map']]},
+  {cat:'photo', name:'지름길 사진관', tag:'사진관', meta:'소월로20길 36 · 토 11:00~20:00', price:'2인 20,000 + 보정·인화 10,000 = 30,000원', note:'2인 20,000 + 보정·인화 10,000 = 30,000원 · 아직 예약 전. 이번 일정엔 없고 시간이 남으면 쓰는 코스예요.', acts:[['카카오맵', P.jireumgil,'map'],['네이버 예약', naverSearch('지름길 사진관 용산'),'map',1]]},
+  {cat:'photo', name:'남산 전망 덱', tag:'일몰', meta:'해방촌오거리 윗길(소월로) · 지름길 도보 5분', price:'무료', note:'12/12 일몰 <b>17:14</b> · 해방촌 대안 코스에서 같이 보기 좋아요.', acts:[['지도', P.namsan,'map']]},
+  {cat:'photo', name:'신흥시장 저녁', tag:'저녁', meta:'시장 골목 식당 · 18:30~ · 해방촌오거리 도보 3분', price:'', note:'해방촌 대안 코스의 마무리. 시장이라 가격 부담이 없어요.', acts:[['신흥시장 지도', P.shinheung,'map']]}
 ];
-const CATS = [['all','전체'],['star','⭐ 스타 셰프'],['cafe','☕ 카페'],['dinner','🍽️ 저녁'],['festival','🎄 축제·전시'],['photo','📸 포토부스·사진']];
+const CATS = [['all','전체'],['lunch','🍚 점심'],['star','⭐ 스타 셰프'],['cafe','☕ 카페'],['dinner','🍽️ 저녁'],['festival','🎄 축제·전시'],['photo','📸 포토부스·사진']];
 
 /* ───────── 렌더: 일정 ───────── */
 function itemHTML(it, i, small){
@@ -834,14 +712,11 @@ function itemHTML(it, i, small){
       '<p class="it-note">' + it.note + '</p>' + price + warn +
       (it.move && it.move.length ? routeBar(it.move, it.total) : '') +
       (acts ? '<div class="it-actions">' + acts + '</div>' : '') +
-      (it.jump7 ? '<div class="it-actions"><button class="act-btn gold wide" onclick="jump7()">💍 후보 7곳 비교 · 바로 고르기 ↓</button></div>' : '') +
     '</div></div></div>';
 }
 function renderPlan(){
   $('tl1').innerHTML = DAY1.map((it,i)=>itemHTML(it,i)).join('');
   $('tl2').innerHTML = DAY2.map((it,i)=>itemHTML(it,i)).join('');
-  $('abA').innerHTML = ABA.map((it,i)=>itemHTML(it,i,true)).join('');
-  $('abB').innerHTML = ABB.map((it,i)=>itemHTML(it,i,true)).join('');
 }
 function pickDay(n, btn){
   document.querySelectorAll('.day-chip').forEach(b=>b.classList.remove('active'));
@@ -849,12 +724,6 @@ function pickDay(n, btn){
   $('day1').classList.toggle('hidden', n !== 1);
   $('day2').classList.toggle('hidden', n !== 2);
   window.scrollTo({top:0, behavior:'smooth'});
-}
-function pickAB(k){
-  $('segA').classList.toggle('active', k === 'A');
-  $('segB').classList.toggle('active', k === 'B');
-  $('abA').classList.toggle('hidden', k !== 'A');
-  $('abB').classList.toggle('hidden', k !== 'B');
 }
 
 /* ───────── 렌더: 반지 ───────── */
@@ -917,26 +786,27 @@ function setFood(c){ foodCat = c; renderFood(); }
 /* ───────── 지도 ───────── */
 let MAP = null, LYR = 'osm', osmLayer = null, satLayer = null, markers = [];
 const PINS = [
-  {p:P.seoulStn, g:'start', n:'1', t:'서울역', d:'12/11 13:11 도착 · 12/12 22:08 출발'},
-  {p:P.hotel, g:'ring', n:'2', t:'트래디업 호텔', d:'숙소 · 짐 보관 · 02-763-3196'},
-  {p:P.onegold, g:'ring', n:'3', t:'원골드', d:'14:30 · 80~170만 · 취소 자유'},
-  {p:P.gongbang, g:'ring', n:'4', t:'공방301', d:'17:00 확정 · 160~230만 · 취소 불가'},
-  {p:P.saemi, g:'ring', n:'5', t:'새미쥬얼리', d:'18:30 · 230~280만 · 19:00 마감'},
-  {p:P.sensualing, g:'ring', t:'센슈얼링 종로점(후보)', d:'15:30 가능 · 100~140만 · 예약금 1만(방문 상담 시 환불)'},
-  {p:P.jbutton, g:'ring', t:'제이버튼 주얼리(후보)', d:'15:30 가능 · 150~250만 · 예약금 0원'},
+  {p:P.seoulStn, g:'start', n:'1', t:'서울역', d:'12/11 13:15 도착 · 12/12 20:09 출발'},
+  {p:P.hotel, g:'ring', n:'2', t:'트래디업 호텔', d:'숙소 · 13:30 짐 보관 · 체크인 15:00'},
+  {p:P.onegold, g:'ring', n:'3', t:'원골드', d:'15:00 확정 · 80~170만 · 취소 자유'},
+  {p:P.gongbang, g:'ring', n:'4', t:'공방301', d:'17:00 확정 · 160~230만 · 예약금 2만'},
+  {p:P.jbutton, g:'ring', n:'5', t:'제이버튼 주얼리', d:'18:30 확정 · 150~250만 · 예약금 0원'},
+  {p:P.saemi, g:'ring', t:'새미쥬얼리(이번엔 안 감)', d:'230~280만 · 19:00 마감'},
+  {p:P.sensualing, g:'ring', t:'센슈얼링 종로점(후보)', d:'100~140만 · 예약금 1만(방문 상담 시 환불)'},
   {p:P.navid, g:'ring', t:'나비드주얼리(후보)', d:'100~190만 · 예약금 0원 · 홈페이지 예약'},
-  {p:P.soulnj, g:'ring', t:'소울앤제이(후보)', d:'100~150만 · 15:30 마감(16:30 가능)'},
+  {p:P.soulnj, g:'ring', t:'소울앤제이(후보)', d:'100~150만 · 예약금 0원'},
   {p:P.riu, g:'morning', n:'6', t:'리우 메이크업', d:'12/12 12:00~13:30 · 28만'},
   {p:P.royal, g:'morning', n:'7', t:'로얄호텔서울', d:'12/12 14:30 본식 · 02-756-1112'},
-  {p:P.shinheung, g:'A', n:'A', t:'신흥시장 (해방촌)', d:'A안 · 오토포토·지름길·시장 저녁'},
-  {p:P.jireumgil, g:'A', n:'A', t:'지름길 사진관', d:'A안 17:00 · 2인 30,000원 · 미예약'},
-  {p:P.namsan, g:'A', n:'A', t:'남산 전망 덱', d:'A안 · 일몰 17:14 · 도보 5분'},
-  {p:P.automatico, g:'B', n:'B', t:'오토마티코 서촌', d:'B안 1순위 · 6,000원'},
-  {p:P.otophotoSc, g:'B', n:'B', t:'오토포토 서촌', d:'B안 2순위 · 5,000원대 · 24시간'},
-  {p:P.youngchive, g:'B', n:'B', t:'영카이브 서촌', d:'B안 대안 · 24시간 무인'},
-  {p:P.daerim, g:'B', n:'B', t:'대림미술관', d:'B안 · 무료 · 입장마감 17:00'},
-  {p:P.taylor, g:'food', t:'테일러커피 서촌경복궁', d:'B안 카페 · 08:00~21:00'},
-  {p:P.stationfix, g:'food', t:'스태픽스', d:'B안 카페 · 10:00~20:30'},
+  {p:P.oddymode, g:'morning', n:'8', t:'오디티모드 신라스테이 광화문점', d:'12/12 17:00 촬영 · 예약 1428826933'},
+  {p:P.shinheung, g:'A', n:'A', t:'신흥시장 (해방촌)', d:'대안 코스 · 오토포토·지름길·시장 저녁'},
+  {p:P.jireumgil, g:'A', n:'A', t:'지름길 사진관', d:'대안 · 2인 30,000원 · 미예약'},
+  {p:P.namsan, g:'A', n:'A', t:'남산 전망 덱', d:'대안 · 일몰 17:14 · 도보 5분'},
+  {p:P.automatico, g:'B', n:'B', t:'오토마티코 서촌', d:'대안 · 6,000원'},
+  {p:P.otophotoSc, g:'B', n:'B', t:'오토포토 서촌', d:'대안 · 5,000원대 · 24시간'},
+  {p:P.youngchive, g:'B', n:'B', t:'영카이브 서촌', d:'대안 · 24시간 무인'},
+  {p:P.daerim, g:'B', n:'B', t:'대림미술관', d:'대안 · 무료 · 입장마감 17:00'},
+  {p:P.taylor, g:'food', t:'테일러커피 서촌경복궁', d:'카페 · 08:00~21:00'},
+  {p:P.stationfix, g:'food', t:'스태픽스', d:'카페 · 10:00~20:30'},
   {p:P.doryang, g:'food', t:'도량', d:'스타 셰프 · 17:00~21:30'},
   {p:P.tmari, g:'food', t:'카페 트마리', d:'카페 · 서순라길 · 11:00~23:00'},
   {p:P.dongbaek, g:'food', t:'동백양과점 익선점', d:'카페 · 09:00~22:00'},
@@ -945,12 +815,12 @@ const PINS = [
   {p:P.songam, g:'food', t:'송암온반', d:'저녁 · 17:00~22:00'},
   {p:P.douroum, g:'food', t:'도우룸 광화문', d:'스타 셰프 · 캐치테이블 예약'},
   {p:P.euljiroboseok, g:'food', t:'을지로보석', d:'스타 셰프 · 인스타 DM'},
-  {p:P.cheonggye, g:'fest', t:'청계광장 (빛초롱축제)', d:'12/11 18:00~23:00 · 무료'},
-  {p:P.gwanghwamun, g:'fest', t:'광화문광장 (마켓)', d:'12/11 17:30~22:30 · 무료'},
+  {p:P.cheonggye, g:'fest', t:'청계광장 (빛초롱축제)', d:'18:00~23:00 · 무료'},
+  {p:P.gwanghwamun, g:'fest', t:'광화문광장 (마켓)', d:'17:30~22:30 · 무료'},
   {p:P.mmm, g:'food', t:'국립현대미술관 서울', d:'토 야간개장 18:00~21:00 · 무료'}
 ];
 const GCOLOR = {start:'#14493F', ring:'#1F8A5B', morning:'#2D6FD0', A:'#C25A2A', B:'#7A4B8E', food:'#8C8A80', fest:'#B03A3A'};
-const GNAME = {start:'출발·도착', ring:'12/11 반지·호텔', morning:'12/12 오전·본식', A:'A안 해방촌', B:'B안 서촌', food:'카페·맛집·전시', fest:'축제'};
+const GNAME = {start:'출발·도착', ring:'12/11 반지·호텔', morning:'12/12 오전·본식·촬영', A:'해방촌 대안', B:'서촌 대안', food:'카페·맛집·전시', fest:'축제'};
 function initMap(){
   if(MAP) return;
   if(!$('mapBox') || $('mapBox').offsetWidth === 0) return; /* 탭이 아직 화면에 없으면 초기화 보류 — 회색 빈칸·찌그러짐 방지 */
@@ -1070,7 +940,7 @@ function goTab(id, btn){
 }
 
 /* ───────── 오프라인 ───────── */
-const SW_CACHE = 'seoul-1211-v5';
+const SW_CACHE = 'seoul-1211-v6';
 let offList = null, offBusy = false;
 function isOffline(){ return !navigator.onLine; }
 function offToast(msg){
@@ -1158,7 +1028,7 @@ document.addEventListener('keydown', e=>{
 
 /* 시작 */
 dday();
-renderPlan(); renderRings(); renderRing7(); renderChecks(); renderFood();
+renderPlan(); renderRings(); renderCand(); renderChecks(); renderFood();
 updateOffBadge(); setTimeout(updateOffBadge, 2500); setTimeout(updateOffBadge, 7000);
 if(!isOffline()) setTimeout(()=>ensureOffline(false), 1500);
 if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').then(reg=>{
