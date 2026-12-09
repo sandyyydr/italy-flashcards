@@ -242,9 +242,26 @@ a.tel{color:var(--green);font-weight:800;text-decoration:none;}
     <div id="day1">
       <div class="day-banner">
         <h2>12/11(금) — 김천 → 서울 · 반지 3곳 확정</h2>
-        <p>10:18 ITX → 13:15 서울역 → 13:30 호텔에 짐 → 13:40 점심 → 15:00 원골드 → 17:00 공방301 → 18:30 제이버튼 → 저녁</p>
+        <p>10:18 ITX → 13:15 서울역 → 13:30 호텔에 짐 → 13:40 점심(3곳 중 선택) → 15:00 원골드 → 17:00 공방301 → 18:30 제이버튼 → 저녁</p>
       </div>
       <div id="tl1"></div>
+      <div class="sec-card" id="lunchCard">
+        <h3>🍚 12/11 점심 후보 3곳 <span class="sub">13:40~14:50 · 아직 안 정함</span></h3>
+        <p class="hint" style="margin:0 0 9px;">세 곳 다 트래디업에서 도보 3분 안쪽(타코부스만 3호선 1정거장)이라 어디를 골라도 14:50엔 원골드로 갈 수 있어요. 아래에서 하나 고르면 자세히 열립니다.</p>
+        <table class="cmp">
+          <tr><th></th><th>담솥</th><th>어담익선</th><th>타코부스</th></tr>
+          <tr><td>구글</td><td>4.7</td><td><b>4.8</b></td><td><b>4.9</b></td></tr>
+          <tr><td>가격</td><td>1.3~1.8만</td><td>3.3만~</td><td>2인 2.96만</td></tr>
+          <tr><td>브레이크</td><td>15:30</td><td>15:00</td><td><b>없음</b></td></tr>
+          <tr><td>→ 원골드</td><td>5~6분</td><td><b>4분</b></td><td>11분</td></tr>
+        </table>
+        <div class="seg" style="margin:2px 0 10px;">
+          <button class="active" id="segL0" onclick="pickLunch(0)">담솥</button>
+          <button id="segL1" onclick="pickLunch(1)">어담익선</button>
+          <button id="segL2" onclick="pickLunch(2)">타코부스</button>
+        </div>
+        <div id="lunchPanel"></div>
+      </div>
       <div class="sec-card">
         <h3>🏨 숙소 <span class="sub">12/11~12 · 1박</span></h3>
         <div class="row"><div><b>트래디업 호텔 바이 더 디자이너스</b><br/><span style="font-size:12px;color:var(--sub);">종로구 삼일대로26길 7 · 디럭스 트윈 · 조식 포함 · 주차 불가</span></div><span class="pill p-g">확정</span></div>
@@ -368,7 +385,7 @@ a.tel{color:var(--green);font-weight:800;text-decoration:none;}
   <section id="tab-food" class="hidden">
     <div class="day-banner" style="background:#FBEEE5;">
       <h2 style="color:var(--org);">🍽️ 전부 선택이에요</h2>
-      <p>12/11은 점심 1 + 카페 1 + 저녁 1이면 충분하고, <b>예약이 필요한 건 스타 셰프 3곳</b>뿐이에요. 점심은 호텔 도보 3분 후보부터 보면 됩니다.</p>
+      <p>12/11은 점심 1 + 카페 1 + 저녁 1이면 충분하고, <b>예약이 필요한 건 스타 셰프 3곳</b>뿐이에요. 점심은 트래디업 도보 3분 안쪽 <b>후보 3곳</b> 중에서 고르면 됩니다.</p>
     </div>
     <div class="chip-scroll" id="foodChips"></div>
     <div id="foodList"></div>
@@ -537,10 +554,10 @@ const DAY1 = [
    note:'1호선 3정거장 15분(승차 7분 + 도보 8분) · 종로3가역 → 삼일대로26길 7<br/>체크인은 15:00부터라 지금은 프런트에 캐리어만 맡겨요.',
    move:[{k:'walk',t:'도보',m:4},{k:'sub',t:'1호선',m:7},{k:'walk',t:'도보',m:4}], total:'1호선 7분 + 도보 8분 = 15분',
    acts:[['길찾기', kakaoRoute(P.seoulStn,P.hotel),'map',1],['호텔 지도', P.hotel,'map']]},
-  {t:'13:40 → 14:50', title:'점심 — 오늘그대와 익선점 (추천)', pill:['미확정','p-o'],
-   note:'호텔에서 <b>도보 3분·200m</b> · 익선동 한옥 골목 · 네이버 4.92<br/>예약 없이 들어가고, 줄이 길면 더멜란지 서순라길점(캐치테이블 13:30 예약 가능)으로.',
+  {t:'13:40 → 14:50', title:'점심 — 후보 3곳 중 선택', pill:['미확정','p-o'],
+   note:'트래디업에서 도보 3분 안쪽 3곳 · <b>담솥</b>(1.3~1.8만·15:30 브레이크) · <b>어담익선</b>(초밥 3.3만~·15:00 브레이크) · <b>더타코부스</b>(2인 2.96만·브레이크 없음)<br/>바로 아래 <b>점심 후보 3곳</b>에서 비교하고 하나 고르면 돼요 · 14:50엔 원골드로 출발.',
    move:[{k:'walk',t:'도보',m:3}], total:'도보 3분 · 200m',
-   acts:[['카카오맵', kakaoSearch('오늘그대와 익선'),'map'],['네이버지도', naverSearch('오늘그대와 익선'),'']]},
+   acts:[['담솥', kakaoSearch('담솥 익선점'),'map'],['어담익선', kakaoSearch('어담익선'),'map'],['더타코부스', kakaoSearch('더타코부스 을지로점'),'map']]},
   {t:'15:00 → 16:00', title:'원골드 — 샴페인골드 실착', pill:['확정','p-g'],
    note:'14:50 출발 · 점심 식당에서 <b>도보 6분·400m</b> · 돈화문로 79 지유빌딩 3층<br/>예약금 0원 · 당일 취소 무료 · 매주 수 휴무 · 예약 시 최대 6만 원 할인',
    price:'80~170만 원 · 가성비 1위',
@@ -669,9 +686,6 @@ const FOODS = [
    price:'한식 안주 코스 + 주류 인당 7만 원대', note:'조서형 셰프. 인스타 DM으로 예약해요.', acts:[['카카오맵', P.euljiroboseok,'map'],['인스타 DM', 'https://www.instagram.com/euljiro_boseok/','rose',1]]},
   {cat:'star', name:'도량', tag:'스타 셰프', meta:'자하문로6길 6 · 경복궁역 3번 출구<br/>금·토 17:00~21:30 (월 휴무)',
    price:'동파육 4만 · 어향가지 3만', note:'임태훈 셰프. 홀은 16:30 현장 태블릿 웨이팅, 룸은 매월 25일 18:00 캐치테이블 오픈.', acts:[['카카오맵', P.doryang,'map'],['캐치테이블', 'https://app.catchtable.co.kr/','gold',1]]},
-  {cat:'lunch', name:'오늘그대와 익선점 (추천)', tag:'점심', meta:'익선동 한옥 골목 · 호텔 도보 3분·200m · 네이버 4.9', price:'', note:'12/11 점심 1순위. 예약 없이 들어가고, 웨이팅이 있으면 2순위로 넘어가면 돼요.', acts:[['카카오맵', kakaoSearch('오늘그대와 익선'),'map'],['네이버지도', naverSearch('오늘그대와 익선'),'']]},
-  {cat:'lunch', name:'더멜란지 서순라길점', tag:'점심', meta:'서순라길 · 네이버 4.89(리뷰 1,042) · 구글 4.7 · 캐치테이블', price:'', note:'예약금 0원 · 13:30 예약 가능 · 만석이면 90분 제한. 2순위.', acts:[['카카오맵', kakaoSearch('더멜란지 서순라길'),'map'],['캐치테이블', 'https://app.catchtable.co.kr/','gold',1]]},
-  {cat:'lunch', name:'어담익선', tag:'점심', meta:'익선동 · 구글 4.8', price:'', note:'3순위. 익선동 골목 안.', acts:[['카카오맵', kakaoSearch('어담익선'),'map']]},
   {cat:'cafe', name:'카페 트마리', tag:'카페', meta:'서순라길 107-1 · 금 11:00~23:00 · 4.5★', price:'', note:'종묘 돌담 뷰 한옥 카페. 반지 투어 끝나고 저녁 전에 딱이에요.', acts:[['카카오맵', P.tmari,'map'],['네이버지도', naverSearch('트마리'),'']]},
   {cat:'cafe', name:'동백양과점 익선점', tag:'카페', meta:'수표로28길 17-24 · 09:00~22:00', price:'수플레·드립', note:'한옥 처마 밑 전구 감성. 익선동 골목이라 저녁 식사와 묶기 좋아요.', acts:[['카카오맵', P.dongbaek,'map'],['네이버지도', naverSearch('동백양과점 익선'),'']]},
   {cat:'cafe', name:'하이웨스트 익선', tag:'카페', meta:'돈화문로11다길 18 · 09:00~22:00', price:'테디 스콘 · 크리스마스 케이크', note:'12월 한정 크리스마스 케이크가 있는 집. 호텔에서 가까워요.', acts:[['카카오맵', P.highway,'map'],['네이버지도', naverSearch('하이웨스트 익선'),'']]},
@@ -692,6 +706,47 @@ const FOODS = [
   {cat:'photo', name:'신흥시장 저녁', tag:'저녁', meta:'시장 골목 식당 · 18:30~ · 해방촌오거리 도보 3분', price:'', note:'해방촌 대안 코스의 마무리. 시장이라 가격 부담이 없어요.', acts:[['신흥시장 지도', P.shinheung,'map']]}
 ];
 const CATS = [['all','전체'],['lunch','🍚 점심'],['star','⭐ 스타 셰프'],['cafe','☕ 카페'],['dinner','🍽️ 저녁'],['festival','🎄 축제·전시'],['photo','📸 포토부스·사진']];
+
+/* ───────── 점심 후보 3곳 ───────── */
+const LUNCH = [
+  {name:'담솥 익선점', rate:'구글 4.7', price:'13,000~18,000원', menu:'고등어·전복·연어 솥밥',
+   from:'트래디업 도보 3분', to:'도보 5~6분', brk:'15:30 브레이크',
+   note:'콜레스테롤 관리 메뉴로도 좋다는 평가 · 익선동 한옥 자리 · 웨이팅이 있으면 13:40엔 짧게 보고 넘어가기',
+   acts:[['카카오맵', kakaoSearch('담솥 익선점'),'map'],['네이버지도', naverSearch('담솥 익선점'),'']]},
+  {name:'어담익선', rate:'구글 4.8', price:'초밥 33,000원~ · 2인 어담세트 94,000원', menu:'한옥 숙성 사시미·초밥',
+   from:'트래디업 도보 3분', to:'도보 4분', brk:'15:00 브레이크',
+   note:'네이버·캐치테이블 예약 가능 · 세 곳 중 단가가 가장 높아요(2인 세트 94,000원)',
+   acts:[['카카오맵', kakaoSearch('어담익선'),'map'],['캐치테이블', 'https://app.catchtable.co.kr/','gold',1]]},
+  {name:'더타코부스 을지로점', rate:'구글 4.9', price:'평일 런치 2인 29,600원 · 비리아 타코 13,600원', menu:'타코·비리아',
+   from:'트래디업 → 3호선 1정거장 약 10분', to:'3호선 + 도보 11분', brk:'브레이크타임 없음',
+   note:'캐치테이블 원격 웨이팅 · 브레이크가 없어 예식 준비로 늦어져도 여유가 있어요',
+   acts:[['카카오맵', kakaoSearch('더타코부스 을지로점'),'map'],['캐치테이블', 'https://app.catchtable.co.kr/','gold',1]]}
+];
+let lunchPick = 0;
+function pickLunch(i){
+  lunchPick = i;
+  [0,1,2].forEach(k=>{ const b = document.getElementById('segL' + k); if(b) b.classList.toggle('active', k === i); });
+  renderLunchPanel();
+}
+function renderLunchPanel(){
+  const el = document.getElementById('lunchPanel');
+  if(!el) return;
+  const l = LUNCH[lunchPick];
+  const acts = (l.acts||[]).map(a=>'<a class="act-btn ' + (a[2]||'') + '" target="_blank" rel="noopener" href="' + esc(actHref(a[1])) + '">' + esc(a[0]) + '</a>').join('');
+  el.innerHTML = '<div class="row"><div><b>' + esc(l.name) + '</b> · ' + esc(l.rate) + '<br/><span style="font-size:12px;color:var(--sub);">' + esc(l.menu) + ' · ' + esc(l.brk) + '</span></div></div>' +
+    '<div class="row"><div><b>가격</b></div><div style="text-align:right;font-size:13px;">' + esc(l.price) + '</div></div>' +
+    '<div class="row"><div><b>동선</b></div><div style="text-align:right;font-size:13px;">' + esc(l.from) + '<br/>→ 원골드 ' + esc(l.to) + '</div></div>' +
+    '<p class="hint" style="margin:8px 0 0;">' + l.note + '</p>' +
+    '<div class="it-actions">' + acts + '</div>';
+}
+function lunchCardHTML(l){
+  const acts = (l.acts||[]).map(a=>'<a class="act-btn ' + (a[2]||'') + '" target="_blank" rel="noopener" href="' + esc(actHref(a[1])) + '">' + esc(a[0]) + '</a>').join('');
+  return '<div class="food-card"><div class="food-top"><div class="food-name">' + esc(l.name) + '</div><span class="food-cat">점심 후보</span></div>' +
+    '<div class="food-meta">' + esc(l.rate) + ' · ' + esc(l.menu) + '<br/>' + esc(l.from) + ' · ' + esc(l.brk) + '</div>' +
+    '<div class="food-price">💛 ' + esc(l.price) + '</div>' +
+    '<div class="food-meta" style="margin-top:5px;">' + l.note + '</div>' +
+    '<div class="it-actions">' + acts + '</div></div>';
+}
 
 /* ───────── 렌더: 일정 ───────── */
 function itemHTML(it, i, small){
@@ -770,8 +825,9 @@ function toggleChk(i){
 let foodCat = 'all';
 function renderFood(){
   $('foodChips').innerHTML = CATS.map(c=>'<button class="cpill' + (foodCat===c[0]?' active':'') + '" onclick="setFood(\'' + c[0] + '\')">' + c[1] + '</button>').join('');
+  const lunchHTML = (foodCat==='all' || foodCat==='lunch') ? LUNCH.map(lunchCardHTML).join('') : '';
   const list = FOODS.filter(f=>foodCat==='all' || f.cat===foodCat);
-  $('foodList').innerHTML = list.map(f=>{
+  $('foodList').innerHTML = lunchHTML + list.map(f=>{
     const acts = f.acts.map(a=>'<a class="act-btn ' + (a[2]||'') + '" target="_blank" rel="noopener" href="' + esc(actHref(a[1])) + '">' + esc(a[0]) + '</a>').join('');
     return '<div class="food-card">' +
       '<div class="food-top"><div class="food-name">' + esc(f.name) + '</div><span class="food-cat">' + esc(f.tag) + '</span></div>' +
@@ -940,7 +996,7 @@ function goTab(id, btn){
 }
 
 /* ───────── 오프라인 ───────── */
-const SW_CACHE = 'seoul-1211-v6';
+const SW_CACHE = 'seoul-1211-v7';
 let offList = null, offBusy = false;
 function isOffline(){ return !navigator.onLine; }
 function offToast(msg){
@@ -1028,7 +1084,7 @@ document.addEventListener('keydown', e=>{
 
 /* 시작 */
 dday();
-renderPlan(); renderRings(); renderCand(); renderChecks(); renderFood();
+renderPlan(); renderRings(); renderCand(); renderChecks(); renderFood(); renderLunchPanel();
 updateOffBadge(); setTimeout(updateOffBadge, 2500); setTimeout(updateOffBadge, 7000);
 if(!isOffline()) setTimeout(()=>ensureOffline(false), 1500);
 if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').then(reg=>{
