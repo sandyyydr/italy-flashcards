@@ -1,4 +1,4 @@
-const CACHE = 'seoul-1211-v10';
+const CACHE = 'seoul-1211-v11';
 const CORE = [
   './',
   './index.html',
@@ -7,6 +7,7 @@ const CORE = [
   './vendor/leaflet/leaflet.css',
   './vendor/leaflet/leaflet.js',
   './img/route_map_small.webp',
+  './img/walk_1212_small.webp',
   './mag/p1.webp',
   './mag/p2.webp'
 ];
