@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#58cc02">
-<title>이탈리아 회화 플래시카드 · Day 1~11</title>
+<title>이탈리아 회화 플래시카드 · Day 1~12</title>
 <style>
 :root{
   --g:#58cc02; --gd:#46a302; --g-t:#d7ffb8;
@@ -1896,6 +1896,134 @@ const DAYS_DATA = [
       {id:"d11ex3", tag:"상황", q:"현금으로 내고 ‘거스름돈은 가지세요’라고 할 때 쓰는 말은?",
        options:["Tenga il resto.", "Quant’è in totale?", "Posso pagare così?", "Manca qualcosa."], a:0,
        explain:"Tenga il resto. = 거스름돈은 가지세요. Tenga(가지세요) + il resto(거스름돈)예요."}
+    ]
+  },
+
+  {
+    day: 12,
+    title: "큰 숫자 · 포함 여부 · 계산 마무리 (왕초보)",
+    sheet: "cards/day12.png",
+    short: "큰숫자·포함",
+    sub: "다 포함인가요 · 100유로예요 · 조금 더 저렴한 거 · 이걸로 할게요 + Day 11 복습",
+    cards: [
+      /* ---------- 이탈리아어 (왕초보 2~4단어) ---------- */
+      {id:"d12it01", type:"it", tag:"다 포함인가요", chapter:"숫자·시간·가격", front:"È tutto compreso?", pron:"에 뚜또 콤프레조?", ko:"다 포함된 건가요?", en:"Is everything included?",
+       breakdown:[["È","∼인가요"],["tutto","전부"],["compreso","포함된"]],
+       related:[["Tutto compreso?","전부 포함인가요?"],["Quant’è in totale?","전부 얼마예요?"]],
+       tip:"세금이나 자릿세(coperto)가 이미 들어가 있는지 계산 전에 한 번 확인할 때 써요.",
+       example:{exText:"Scusi, è tutto compreso?", exPron:"스꾸지, 에 뚜또 콤프레조", exMeaning:"실례지만 다 포함된 건가요?"}},
+      {id:"d12it02", type:"it", tag:"100유로", chapter:"숫자·시간·가격", front:"Costa cento euro.", pron:"코스따 첸또 에우로", ko:"100유로예요", en:"It costs a hundred euros",
+       breakdown:[["costa","비용이 들다"],["cento","100"],["euro","유로"]],
+       related:[["Duecento euro.","200유로예요"],["Cinquanta euro.","50유로예요"]],
+       tip:"100은 cento! 200은 duecento, 1,000은 mille로 이어져요.",
+       example:{exText:"Questo costa cento euro.", exPron:"퀘스토 코스따 첸또 에우로", exMeaning:"이건 100유로예요."}},
+      {id:"d12it03", type:"it", tag:"더 저렴한 거", chapter:"숫자·시간·가격", front:"Un po’ più economico?", pron:"운 포 피우 에코노미코?", ko:"조금 더 저렴한 거요?", en:"A bit more affordable?",
+       breakdown:[["un po’","조금"],["più","더"],["economico","저렴한"]],
+       related:[["Qualcosa di più economico?","좀 더 저렴한 거 있나요?"],["Troppo caro.","너무 비싸요"]],
+       tip:"가격이 부담될 때 ‘너무 비싸요’(Troppo caro)보다 부드럽게 다른 옵션을 묻는 말이에요.",
+       example:{exText:"Qualcosa un po’ più economico?", exPron:"꽐코자 운 포 피우 에코노미코", exMeaning:"조금 더 저렴한 거 있나요?"}},
+      {id:"d12it04", type:"it", tag:"이걸로 할게요", chapter:"숫자·시간·가격", front:"Prendo questo, grazie.", pron:"프렌도 퀘스토, 그라찌에", ko:"이걸로 할게요, 감사해요", en:"I’ll take this one, thanks",
+       breakdown:[["Prendo","고르다·사다"],["questo","이것"],["grazie","감사해요"]],
+       related:[["Prendo questi due.","이 둘로 할게요"],["Nient’altro, grazie.","더 필요한 거 없어요"]],
+       tip:"마음에 드는 걸 골라 계산대로 가져갈 때 가장 자연스러운 결정 멘트예요.",
+       example:{exText:"Va bene, prendo questo.", exPron:"바 베네, 프렌도 퀘스토", exMeaning:"좋아요, 이걸로 할게요."}},
+      {id:"d12it05", type:"it", tag:"보조 · 200유로", chapter:"숫자·시간·가격", front:"Duecento euro.", pron:"두에첸또 에우로", ko:"200유로예요", en:"Two hundred euros",
+       breakdown:[["due","2"],["cento","100"],["euro","유로"]],
+       related:[["Cento euro.","100유로"],["Mille euro.","1,000유로"]],
+       tip:"due(2) + cento(100) = duecento(200)! 호텔·가죽 제품 계산할 때 자주 들어요.",
+       example:{exText:"Sono duecento euro.", exPron:"소노 두에첸또 에우로", exMeaning:"200유로입니다."}},
+      {id:"d12it06", type:"it", tag:"보조 · 더 없어요", chapter:"숫자·시간·가격", front:"Nient’altro, grazie.", pron:"니엔딸뜨로, 그라찌에", ko:"더 필요한 거 없어요", en:"Nothing else, thanks",
+       breakdown:[["nient’altro","더 이상 아무것도"],["grazie","감사해요"]],
+       related:[["Basta così, grazie.","이걸로 됐어요"],["Vuole altro?","더 필요하세요?"]],
+       tip:"직원이 ‘Vuole altro?’(더 필요하세요?)라고 물었을 때 웃으며 답하는 한 마디예요.",
+       example:{exText:"No, nient’altro, grazie.", exPron:"노, 니엔딸뜨로, 그라찌에", exMeaning:"아니요, 더 없어요, 감사해요."}},
+      {id:"d12it07", type:"it", tag:"복습·Day 11", chapter:"숫자·시간·가격", front:"Quant’è in totale?", pron:"꽌테 인 토탈레?", ko:"전부 얼마예요?", en:"How much in total?",
+       breakdown:[["Quant’è","얼마예요"],["in totale","전부·합계로"]],
+       related:[["È tutto compreso?","다 포함인가요?"],["Il totale, per favore.","총액 주세요"]],
+       tip:"Day 11 복습! 총액을 묻고(Quant’è in totale?) 세금 포함인지(È tutto compreso?) 이어서 물어보세요.",
+       example:{exText:"Scusi, quant’è in totale?", exPron:"스꾸지, 꽌테 인 토탈레", exMeaning:"실례지만 전부 얼마예요?"}},
+      {id:"d12it08", type:"it", tag:"복습·Day 11", chapter:"숫자·시간·가격", front:"Tenga il resto.", pron:"텡가 일 레스토", ko:"거스름돈은 가지세요", en:"Keep the change",
+       breakdown:[["Tenga","가지세요"],["il resto","거스름돈"]],
+       related:[["Il resto, per favore.","거스름돈 주세요"],["È giusto così?","이게 맞나요?"]],
+       tip:"Day 11 복습! 현금 계산 후 잔돈을 안 받아도 될 때 가볍게 건네세요.",
+       example:{exText:"Tenga il resto, grazie.", exPron:"텡가 일 레스토, 그라찌에", exMeaning:"거스름돈은 가지세요."}},
+
+      /* ---------- 영어 (실전 구·덩어리) ---------- */
+      {id:"d12en01", type:"en", tag:"세금 포함", chapter:"숫자·시간·가격", front:"Does this include tax?",
+       ko:"세금이 포함된 가격인가요?",
+       breakdown:[["include","포함하다"],["tax","세금"]],
+       related:[["Is tax included?","세금 포함인가요?"],["Plus tax?","세금 별도인가요?"]],
+       tip:"쇼핑이나 호텔 체크아웃 때. 유럽은 대개 포함이지만 도시세(city tax)는 별도인 경우가 많아요.",
+       example:{exText:"Does this price include tax?", exPron:"", exMeaning:"이 가격에 세금이 포함돼 있나요?"}},
+      {id:"d12en02", type:"en", tag:"추가 요금", chapter:"숫자·시간·가격", front:"Are there any extra fees?",
+       ko:"추가 요금이 있나요?",
+       breakdown:[["any extra","추가의"],["fees","요금·수수료"]],
+       related:[["Any hidden fees?","숨은 요금 있나요?"],["Is there a service fee?","서비스 수수료가 있나요?"]],
+       tip:"렌터카·투어·숙소 예약 시 마지막에 꼭 한 번 짚고 넘어가기 좋은 표현이에요.",
+       example:{exText:"Are there any extra fees at check-out?", exPron:"", exMeaning:"체크아웃 때 추가 요금이 있나요?"}},
+      {id:"d12en03", type:"en", tag:"결정하기", chapter:"숫자·시간·가격", front:"We’ll take this one.",
+       ko:"이걸로 할게요",
+       breakdown:[["We’ll take","우리가 살게요·할게요"],["this one","이것"]],
+       related:[["We’ll take both.","둘 다 할게요"],["Can we pay now?","지금 결제할 수 있나요?"]],
+       tip:"둘이 상의하다가 결정됐을 때! 한 명일 때는 ‘I’ll take this one.’으로 바꾸면 돼요.",
+       example:{exText:"We’ll take this one, please.", exPron:"", exMeaning:"이걸로 할게요."}},
+      {id:"d12en04", type:"en", tag:"가격 재확인", chapter:"숫자·시간·가격", front:"Could you double-check the price?",
+       ko:"가격 한 번만 다시 확인해 주실래요?",
+       breakdown:[["double-check","다시 확인하다"],["the price","가격"]],
+       related:[["Check the receipt again.","영수증 다시 확인하기"],["Is this the right price?","이 가격이 맞나요?"]],
+       tip:"진열대 가격표와 계산 금액이 다를 때, 기분 상하지 않게 정중히 묻는 말이에요.",
+       example:{exText:"Sorry, could you double-check the price?", exPron:"", exMeaning:"죄송한데 가격 한 번만 다시 확인해 주실래요?"}},
+
+      /* ---------- 단어 (큰 숫자 · 포함 · 결정) ---------- */
+      {id:"d12w01", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"cento", pron:"첸또", ko:"100 (백)", en:"hundred",
+       breakdown:[["cento","100"]],
+       related:[["duecento","200"],["cento euro","100유로"]],
+       tip:"10(dieci) → 20(venti) → 50(cinquanta) → 100(cento) 순으로 외우면 딱이에요.",
+       example:{exText:"Costa cento euro.", exPron:"코스따 첸또 에우로", exMeaning:"100유로예요."}},
+      {id:"d12w02", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"mille", pron:"밀레", ko:"1,000 (천)", en:"thousand",
+       breakdown:[["mille","1,000"]],
+       related:[["Grazie mille!","정말 감사합니다!"],["duemila","2,000"]],
+       tip:"‘Grazie mille!’(천 번 감사 = 정말 감사합니다)의 그 mille예요!",
+       example:{exText:"Mille grazie!", exPron:"밀레 그라찌에", exMeaning:"정말 감사합니다!"}},
+      {id:"d12w03", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"tutto", pron:"뚜또", ko:"전부 · 모두", en:"all · everything",
+       breakdown:[["tutto","전부 · 모든 것"]],
+       related:[["tutto bene","모두 괜찮아요"],["tutto insieme","다 같이"]],
+       tip:"‘Tutto bene?’(다 괜찮아요?), ‘È tutto compreso?’(다 포함인가요?) 어디든 붙는 만능 단어예요.",
+       example:{exText:"È tutto a posto.", exPron:"에 뚜또 아 포스토", exMeaning:"전부 문제없어요."}},
+      {id:"d12w04", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"compreso", pron:"콤프레조", ko:"포함된", en:"included",
+       breakdown:[["compreso","포함된"]],
+       related:[["tutto compreso","전부 포함"],["non compreso","불포함"]],
+       tip:"영수증이나 메뉴판 아래 ‘Servizio compreso’(서비스료 포함)처럼 적혀 있어요.",
+       example:{exText:"La colazione è compresa?", exPron:"라 콜라찌오네 에 콤프레자", exMeaning:"조식이 포함돼 있나요?"}},
+      {id:"d12w05", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"economico", pron:"에코노미코", ko:"저렴한 · 알뜰한", en:"affordable",
+       breakdown:[["economico","경제적인 · 저렴한"]],
+       related:[["più economico","더 저렴한"],["troppo caro","너무 비싼"]],
+       tip:"영어 economy와 닮아서 기억하기 쉬워요. 호텔·옵션을 고를 때 유용해요.",
+       example:{exText:"Un biglietto più economico?", exPron:"운 빌리에또 피우 에코노미코", exMeaning:"더 저렴한 표 있나요?"}}
+    ],
+
+    qa: [
+      {id:"d12qa1", speaker:"🛍️ 상점 직원", q:"Vuole altro?", qPron:"부올레 알뜨로?", qKo:"더 필요한 거 있으세요?",
+       a:"No, basta così, grazie.", aPron:"노, 바스따 코지, 그라찌에", aKo:"아니요, 이걸로 됐어요",
+       tip:"계산대에서 포장 전 꼭 묻는 말. ‘Nient’altro, grazie.’도 같아요."},
+      {id:"d12qa2", speaker:"🧾 계산대 직원", q:"Con scontrino?", qPron:"콘 스콘뜨리노?", qKo:"영수증 드릴까요?",
+       a:"Sì, per favore.", aPron:"시, 뻬르 파보레", aKo:"네, 주세요",
+       tip:"Day 9에서 배운 ‘scontrino’(영수증)! 택스리펀이나 확인용으로 받아두세요."},
+      {id:"d12qa3", speaker:"💶 안내 직원", q:"Va bene cento euro?", qPron:"바 베네 첸또 에우로?", qKo:"100유로 괜찮으세요?",
+       a:"Sì, va bene.", aPron:"시, 바 베네", aKo:"네, 괜찮아요",
+       tip:"투어·택시·환전 등에서 큰 금액을 맞출 때. 너무 비싸면 ‘Un po’ più economico?’"}
+    ],
+
+    extra: [
+      {id:"d12ex1", tag:"상황", q:"‘세금이나 서비스료가 다 포함된 건가요?’라고 묻는 이탈리아어는?",
+       options:["È tutto compreso?", "Quant’è in totale?", "Tenga il resto.", "Nient’altro, grazie."], a:0,
+       explain:"È tutto compreso? = 다 포함된 건가요? tutto(전부) + compreso(포함된)예요."},
+      {id:"d12ex2", tag:"단어", q:"이탈리아어로 숫자 ‘100’을 뜻하는 단어는?",
+       options:["cento", "mille", "venti", "cinquanta"], a:0,
+       explain:"cento = 100. mille(1,000) · venti(20) · cinquanta(50)와 구분하세요."},
+      {id:"d12ex3", tag:"상황", q:"직원이 ‘Vuole altro?’(더 필요한 거 있으세요?)라고 물었을 때 알맞은 대답은?",
+       options:["No, basta così, grazie.", "Costa cento euro.", "Prendo questo.", "È tutto compreso?"], a:0,
+       explain:"No, basta così, grazie. = 아니요, 이걸로 됐어요, 감사해요."}
     ]
   }
 ];
