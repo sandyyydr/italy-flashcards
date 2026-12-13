@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#58cc02">
-<title>이탈리아 회화 플래시카드 · Day 1~12</title>
+<title>이탈리아 회화 플래시카드 · Day 1~13</title>
 <style>
 :root{
   --g:#58cc02; --gd:#46a302; --g-t:#d7ffb8;
@@ -2024,6 +2024,135 @@ const DAYS_DATA = [
       {id:"d12ex3", tag:"상황", q:"직원이 ‘Vuole altro?’(더 필요한 거 있으세요?)라고 물었을 때 알맞은 대답은?",
        options:["No, basta così, grazie.", "Costa cento euro.", "Prendo questo.", "È tutto compreso?"], a:0,
        explain:"No, basta così, grazie. = 아니요, 이걸로 됐어요, 감사해요."}
+    ]
+  },
+
+  /* ================= Day 13 · 2주차 숫자·시간·가격 총복습 ================= */
+  {
+    day: 13,
+    title: "2주차 숫자 · 시간 · 가격 총복습 (왕초보)",
+    sheet: "cards/day13.png",
+    short: "2주차 복습",
+    sub: "다 합쳐서 · 영수증 · 몇 시에 닫아요 · 현금 + Day 8~12 복습",
+    cards: [
+      /* ---------- 이탈리아어 (왕초보 2~4단어) ---------- */
+      {id:"d13it01", type:"it", tag:"다 합쳐서", chapter:"숫자·시간·가격", front:"Quanto viene tutto?", pron:"꽌또 비에네 뚜또?", ko:"다 합쳐서 얼마예요?", en:"How much is it all together?",
+       breakdown:[["Quanto","얼마"],["viene","나오다·되다"],["tutto","전부"]],
+       related:[["Quanto fa?","(계산이) 얼마예요?"],["Quant’è in totale?","전부 얼마예요?"]],
+       tip:"장바구니에 여러 개 담았을 때 계산대에서 한 번에 묶어 묻는 말이에요. Quant’è in totale?와 같은 뜻!",
+       example:{exText:"Quanto viene tutto insieme?", exPron:"꽌또 비에네 뚜또 인시에메", exMeaning:"다 같이 하면 얼마예요?"}},
+      {id:"d13it02", type:"it", tag:"영수증 받기", chapter:"숫자·시간·가격", front:"Posso avere lo scontrino?", pron:"뽀쏘 아베레 로 스콘뜨리노?", ko:"영수증 받을 수 있어요?", en:"Can I have the receipt?",
+       breakdown:[["Posso","∼해도 되나요"],["avere","받다·가지다"],["lo scontrino","영수증"]],
+       related:[["Lo scontrino, per favore.","영수증 주세요"],["Senza scontrino.","영수증 없이요"]],
+       tip:"Day 9의 ‘Lo scontrino, per favore.’를 더 공손하게 바꾼 말이에요. 택스리펀 받을 때 꼭 챙기세요!",
+       example:{exText:"Mi dà lo scontrino?", exPron:"미 다 로 스콘뜨리노", exMeaning:"영수증 주시겠어요?"}},
+      {id:"d13it03", type:"it", tag:"몇 시에 닫아요", chapter:"숫자·시간·가격", front:"A che ora chiudete?", pron:"아 께 오라 끼우데떼?", ko:"몇 시에 문 닫아요?", en:"What time do you close?",
+       breakdown:[["A che ora","몇 시에"],["chiudete","닫으세요 (여러분)"]],
+       related:[["A che ora aprite?","몇 시에 여세요?"],["Siamo chiusi.","영업이 끝났어요"]],
+       tip:"Day 9의 ‘A che ora chiude?’(3인칭)를 직원에게 직접 물을 때는 chiudete로 바꿔요.",
+       example:{exText:"A che ora chiudete stasera?", exPron:"아 께 오라 끼우데떼 스따제라", exMeaning:"오늘 저녁 몇 시에 닫아요?"}},
+      {id:"d13it04", type:"it", tag:"현금으로 낼게요", chapter:"숫자·시간·가격", front:"Pago in contanti.", pron:"빠고 인 꼰딴띠", ko:"현금으로 낼게요", en:"I’ll pay in cash",
+       breakdown:[["Pago","내다·지불하다"],["in contanti","현금으로"]],
+       related:[["Pago con carta.","카드로 낼게요"],["Solo contanti?","현금만 되나요?"]],
+       tip:"Day 5의 ‘Posso pagare con carta?’와 짝이에요. 카드 단말기가 없을 때 바로 써요.",
+       example:{exText:"Pago in contanti, va bene?", exPron:"빠고 인 꼰딴띠, 바 베네", exMeaning:"현금으로 낼게요, 괜찮아요?"}},
+      {id:"d13it05", type:"it", tag:"보조 · 9시예요", chapter:"숫자·시간·가격", front:"Sono le nove.", pron:"소노 레 노베", ko:"9시예요", en:"It’s nine o’clock",
+       breakdown:[["Sono","∼이에요"],["le nove","9시"]],
+       related:[["Sono le dieci.","10시예요"],["Alle nove.","9시에"]],
+       tip:"시간은 ‘Sono le + 숫자’. 1시만 ‘È l’una’라고 해요.",
+       example:{exText:"Sono le nove adesso.", exPron:"소노 레 노베 아데쏘", exMeaning:"지금 9시예요."}},
+      {id:"d13it06", type:"it", tag:"보조 · 조금 비싸네요", chapter:"숫자·시간·가격", front:"È un po’ caro.", pron:"에 운 포 까로", ko:"조금 비싸네요", en:"It’s a bit pricey",
+       breakdown:[["È","∼이에요"],["un po’","조금"],["caro","비싼"]],
+       related:[["Troppo caro.","너무 비싸요"],["Più economico?","더 저렴한 거요?"]],
+       tip:"Day 9의 ‘Troppo caro.’보다 부드러운 말. 흥정할 때 기분 상하지 않게 시작해 보세요.",
+       example:{exText:"Questo è un po’ caro.", exPron:"퀘스토 에 운 포 까로", exMeaning:"이건 조금 비싸네요."}},
+      {id:"d13it07", type:"it", tag:"복습·Day 8", chapter:"숫자·시간·가격", front:"Quanto costa?", pron:"꽌또 꼬스따?", ko:"얼마예요?", en:"How much is it?",
+       breakdown:[["Quanto","얼마"],["costa","비용이 들다"]],
+       related:[["Quanto viene?","얼마예요?"],["Quanto costa questo?","이건 얼마예요?"]],
+       tip:"Day 8 복습! 한 개 가격을 물을 때 기본. 여러 개면 ‘Quanto viene tutto?’로 이어요.",
+       example:{exText:"Scusi, quanto costa?", exPron:"스꾸지, 꽌또 꼬스따", exMeaning:"실례지만 얼마예요?"}},
+      {id:"d13it08", type:"it", tag:"복습·Day 9", chapter:"숫자·시간·가격", front:"C’è uno sconto?", pron:"체 우노 스꼰또?", ko:"할인 있나요?", en:"Is there a discount?",
+       breakdown:[["C’è","있나요"],["uno sconto","할인"]],
+       related:[["Sconto studente?","학생 할인 있나요?"],["Prezzo scontato.","할인된 가격"]],
+       tip:"Day 9 복습! 가게·시장에서 값을 낮추는 첫마디. 오늘 단어 sconto와 함께 외워요.",
+       example:{exText:"C’è uno sconto oggi?", exPron:"체 우노 스꼰또 오지", exMeaning:"오늘 할인 있나요?"}},
+
+      /* ---------- 영어 (실전 구·덩어리) ---------- */
+      {id:"d13en01", type:"en", tag:"세금 포함 총액", chapter:"숫자·시간·가격", front:"What’s the total with tax?",
+       ko:"세금 포함 총액이 얼마예요?",
+       breakdown:[["the total","총액"],["with tax","세금 포함"]],
+       related:[["Is tax included?","세금 포함인가요?"],["Just the total, please.","그냥 총액만 알려 주세요"]],
+       tip:"호텔 체크아웃·렌터카 정산에서 마지막에 확인해요. 도시세(city tax)는 따로인 곳이 많아요.",
+       example:{exText:"What’s the total with city tax?", exPron:"", exMeaning:"도시세까지 포함한 총액이 얼마예요?"}},
+      {id:"d13en02", type:"en", tag:"현금 할인", chapter:"숫자·시간·가격", front:"Is there a cash discount?",
+       ko:"현금으로 내면 할인되나요?",
+       breakdown:[["a cash discount","현금 결제 할인"]],
+       related:[["Any discount for cash?","현금이면 할인되나요?"],["Card only?","카드만 되나요?"]],
+       tip:"이탈리아 시장·작은 가게에는 현금 할인이 있는 곳도 있어요. 가볍게 물어보세요.",
+       example:{exText:"Is there a discount if we pay cash?", exPron:"", exMeaning:"현금으로 내면 할인 있나요?"}},
+      {id:"d13en03", type:"en", tag:"잔돈 바꾸기", chapter:"숫자·시간·가격", front:"Could you break a fifty?",
+       ko:"50유로를 잔돈으로 바꿔 주실 수 있나요?",
+       breakdown:[["break","잔돈으로 바꾸다"],["a fifty","50유로짜리"]],
+       related:[["Do you have change?","잔돈 있나요?"],["Sorry, no change.","죄송해요, 잔돈이 없어요"]],
+       tip:"큰 지폐로 계산할 때 먼저 물어보면 민망한 상황을 피할 수 있어요.",
+       example:{exText:"Could you break a fifty for us?", exPron:"", exMeaning:"50유로를 잔돈으로 바꿔 주실 수 있나요?"}},
+      {id:"d13en04", type:"en", tag:"마지막 입장", chapter:"숫자·시간·가격", front:"What time is last admission?",
+       ko:"마지막 입장이 몇 시예요?",
+       breakdown:[["last admission","마지막 입장"],["What time","몇 시"]],
+       related:[["Last entry at five?","마지막 입장이 5시인가요?"],["We’re closing soon.","곧 문 닫아요"]],
+       tip:"Day 10의 ‘What’s the last entry?’와 같은 뜻. 미술관·성당 마감 시간 확인에 좋아요.",
+       example:{exText:"What time is last admission today?", exPron:"", exMeaning:"오늘 마지막 입장이 몇 시예요?"}},
+
+      /* ---------- 단어 (2주차 숫자·계산 복습) ---------- */
+      {id:"d13w01", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"prezzo", pron:"쁘레쯔조", ko:"가격", en:"price",
+       breakdown:[["prezzo","가격"]],
+       related:[["prezzo fisso","정찰제"],["a che prezzo","얼마에요?"]],
+       tip:"‘Prezzo fisso’는 ‘정찰제(흥정 없음)’라는 뜻이에요. 시장에서도 이 표가 있으면 값을 못 깎아요.",
+       example:{exText:"Qual è il prezzo?", exPron:"꽐 에 일 쁘레쯔조", exMeaning:"가격이 얼마예요?"}},
+      {id:"d13w02", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"totale", pron:"또딸레", ko:"합계 · 총액", en:"total",
+       breakdown:[["totale","합계 · 전부"]],
+       related:[["in totale","전부 합쳐"],["il totale","총액"]],
+       tip:"Day 11의 ‘Quant’è in totale?’ 그 단어예요. 영수증 맨 아래에도 ‘TOTALE’로 적혀 있어요.",
+       example:{exText:"Il totale, per favore.", exPron:"일 또딸레, 뻬르 파보레", exMeaning:"총액 주세요."}},
+      {id:"d13w03", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"sconto", pron:"스꼰또", ko:"할인", en:"discount",
+       breakdown:[["sconto","할인"]],
+       related:[["scontato","할인된"],["senza sconto","할인 없이"]],
+       tip:"‘Saldi’(세일) 표지와 같이 자주 보여요. ‘20% sconto’는 20% 할인이에요.",
+       example:{exText:"C’è uno sconto?", exPron:"체 우노 스꼰또", exMeaning:"할인 있나요?"}},
+      {id:"d13w04", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"orario", pron:"오라리오", ko:"영업시간 · 시간표", en:"opening hours",
+       breakdown:[["orario","시간표 · 영업시간"]],
+       related:[["orario di apertura","영업시간"],["orario dei treni","기차 시간표"]],
+       tip:"가게 문에 붙은 ‘Orario’ 표를 보면 점심 휴무(13~15시)도 알 수 있어요.",
+       example:{exText:"Dov’è l’orario?", exPron:"도베 로라리오", exMeaning:"시간표가 어디 있어요?"}},
+      {id:"d13w05", type:"word", tag:"단어", chapter:"숫자·시간·가격", front:"contanti", pron:"꼰딴띠", ko:"현금", en:"cash",
+       breakdown:[["contanti","현금"]],
+       related:[["in contanti","현금으로"],["solo contanti","현금만"]],
+       tip:"Day 5의 ‘Carta o contanti?’ 그 단어! 현금 인출기는 이탈리아어로 ‘Bancomat’이에요.",
+       example:{exText:"Solo contanti, grazie.", exPron:"솔로 꼰딴띠, 그라찌에", exMeaning:"현금만 받아요."}}
+    ],
+
+    qa: [
+      {id:"d13qa1", speaker:"💶 계산대 직원", q:"Quanto fa?", qPron:"꽌또 파?", qKo:"계산하면 얼마예요?",
+       a:"Sono venti euro.", aPron:"소노 벤띠 에우로", aKo:"20유로예요",
+       tip:"계산원이 총액을 말할 때도 ‘Fa venti euro.’라고 해요. fa는 fare(하다·되다)에서 와요."},
+      {id:"d13qa2", speaker:"🧾 가게 직원", q:"Solo contanti.", qPron:"솔로 꼰딴띠", qKo:"현금만 받아요",
+       a:"Va bene, contanti.", aPron:"바 베네, 꼰딴띠", aKo:"네, 현금으로 할게요",
+       tip:"카드가 안 되는 가게도 있어요. 그럴 땐 근처 ‘Bancomat’(ATM)을 찾으면 돼요."},
+      {id:"d13qa3", speaker:"🛍️ 상점 직원", q:"Ha moneta?", qPron:"아 모네따?", qKo:"동전(잔돈) 있으세요?",
+       a:"Sì, ecco.", aPron:"시, 에코", aKo:"네, 여기요",
+       tip:"큰 지폐로 낼 때 잔돈이 있는지 물어요. 없으면 ‘No, mi dispiace.’(아니요, 죄송해요)."}
+    ],
+
+    extra: [
+      {id:"d13ex1", tag:"상황", q:"계산대에서 ‘영수증 받을 수 있어요?’라고 정중히 묻는 말은?",
+       options:["Posso avere lo scontrino?", "Dov’è l’orario?", "Sono le nove.", "Pago in contanti."], a:0,
+       explain:"Posso avere lo scontrino? = 영수증 받을 수 있어요? Posso avere + 물건으로 공손하게 부탁해요."},
+      {id:"d13ex2", tag:"단어", q:"이탈리아어로 ‘현금’을 뜻하는 단어는?",
+       options:["contanti", "sconto", "prezzo", "orario"], a:0,
+       explain:"contanti = 현금. sconto(할인) · prezzo(가격) · orario(영업시간)와 구분하세요."},
+      {id:"d13ex3", tag:"상황", q:"직원이 ‘Ha moneta?’(동전 있으세요?)라고 물었을 때 알맞은 대답은?",
+       options:["Sì, ecco.", "Sono nove euro.", "A che ora chiudete?", "Pago con carta."], a:0,
+       explain:"Sì, ecco. = 네, 여기요. 동전을 건네며 하는 대답이에요."}
     ]
   }
 ];
