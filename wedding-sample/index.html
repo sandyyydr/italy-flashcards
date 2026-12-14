@@ -43,7 +43,7 @@
   /* ============ HERO ============ */
   .hero{
     position:relative;min-height:100svh;min-height:640px;display:flex;flex-direction:column;justify-content:flex-end;
-    padding:0 26px calc(46px + env(safe-area-inset-bottom));overflow:hidden;color:#fff;
+    padding:0 26px calc(72px + env(safe-area-inset-bottom));overflow:hidden;color:#fff;
   }
   .hero__bg{position:absolute;inset:0;background:#e6cdc6 center 22%/cover no-repeat;background-image:url('img/hero.jpg');transform:scale(1.02);animation:slow 22s ease-in-out infinite alternate}
   @keyframes slow{from{transform:scale(1.02) translateY(0)}to{transform:scale(1.08) translateY(-8px)}}
@@ -63,14 +63,14 @@
   .hero__date{font-family:var(--serif);font-size:14.5px;letter-spacing:.16em;color:#fff;line-height:2}
   .hero__date b{font-weight:700;letter-spacing:.2em}
   .hero__venue{font-size:12.5px;letter-spacing:.1em;color:rgba(255,255,255,.9);margin-top:2px}
-  .scroll-hint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font-size:9px;letter-spacing:.3em;
+  .scroll-hint{position:absolute;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);font-size:9px;letter-spacing:.3em;
     color:rgba(255,255,255,.7);z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;animation:floaty 2.4s ease-in-out infinite}
-  .scroll-hint::after{content:"";width:1px;height:22px;background:linear-gradient(rgba(255,255,255,.7),transparent)}
+  .scroll-hint::after{content:"";width:1px;height:16px;background:linear-gradient(rgba(255,255,255,.7),transparent)}
   @keyframes floaty{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,5px)}}
 
-  #bgm{position:fixed;z-index:80;right:calc(50% - 215px + 16px);bottom:calc(18px + env(safe-area-inset-bottom));
-    width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.55);
-    background:rgba(74,63,59,.42);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);
+  #bgm{position:absolute;z-index:6;right:20px;top:62px;
+    width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.55);
+    background:rgba(74,63,59,.36);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);
     color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;
     box-shadow:0 6px 20px rgba(60,38,32,.22);transition:transform .25s,background .25s}
   #bgm:active{transform:scale(.94)}
@@ -81,7 +81,9 @@
   #bgm .wave{display:none}
   #bgm.playing .note{display:none}
   #bgm.playing .wave{display:block}
-  @media (max-width:460px){ #bgm{right:16px} }
+  .bgm-foot{grid-column:1 / -1;justify-content:center!important;gap:8px!important}
+  .bgm-foot .ic{background:#f2e3dc;color:var(--rose-deep)!important;font-size:12px!important}
+  .bgm-foot.playing .ic{background:var(--rose);color:#fff!important}
 
   /* ============ common ============ */
   section{padding:52px 26px;position:relative}
@@ -123,16 +125,17 @@
   .ep__panel img{width:100%;height:auto;display:block}
   .ep__panel.noimg{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center}
   .ep__panel.noimg::after{content:"삽화 준비 중";font-size:11px;letter-spacing:.2em;color:#b79f95}
-  .gold{position:absolute;left:0;right:0;top:18px;text-align:center;font-family:'Cormorant Garamond',serif;font-size:23px;
-    letter-spacing:.04em;color:#8d6a3f;text-shadow:0 1px 10px rgba(255,255,255,.85),0 0 22px rgba(255,214,140,.7);font-weight:600}
+  .gold{position:absolute;left:50%;top:16px;transform:translateX(-50%);white-space:nowrap;
+    padding:5px 16px;border-radius:999px;background:rgba(255,250,244,.75);backdrop-filter:blur(4px);
+    font-family:'Cormorant Garamond',serif;font-size:19px;letter-spacing:.04em;color:#9a6f38;font-weight:600}
   .bubble{position:absolute;max-width:172px;background:rgba(255,255,255,.96);border-radius:18px;padding:9px 13px;
     font-size:12.5px;line-height:1.5;color:#3f3631;box-shadow:0 6px 18px rgba(96,66,56,.18)}
-  .bubble::after{content:"";position:absolute;width:13px;height:13px;background:inherit;transform:rotate(45deg);border-radius:3px;bottom:-6px}
+  .bubble::after{content:"";position:absolute;width:13px;height:13px;background:inherit;transform:rotate(45deg);border-radius:3px;top:-6px}
   .bubble .nm{display:block;font-size:9.5px;letter-spacing:.14em;color:var(--rose);margin-bottom:2px;font-weight:700}
   .bl{left:12px;bottom:14px}.bl::after{left:22px}
   .br{right:12px;bottom:14px;text-align:right}.br::after{right:22px}
-  .tl{left:12px;top:14px}.tl::after{left:22px;top:-6px;bottom:auto}
-  .tr{right:12px;top:14px;text-align:right}.tr::after{right:22px;top:-6px;bottom:auto}
+  .tl{left:12px;top:14px}.tl::after{left:22px}
+  .tr{right:12px;top:14px;text-align:right}.tr::after{right:22px}
   .bubble.think{background:rgba(255,255,255,.92);border:1px dashed rgba(201,139,134,.75);font-family:var(--serif);color:var(--rose-deep)}
   .bubble.think::after{display:none}
   .ep__cap{padding:12px 26px 0;font-family:var(--serif);font-size:12.8px;line-height:1.95;color:#5d504a}
@@ -289,7 +292,7 @@
       <div class="hero__venue">구미 라뷰웨딩컨벤션 끌레르벨홀</div>
     </div>
     <div class="scroll-hint">SCROLL</div>
-    <button id="bgm" aria-label="배경음악 켜기" aria-pressed="false">
+    <button id="bgm" class="bgm-toggle" aria-label="배경음악 켜기" aria-pressed="false">
       <span class="ring"></span>
       <svg class="note" viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
       <svg class="wave" viewBox="0 0 24 24"><path d="M3 10h2v4H3v-4zm3-3h2v10H6V7zm3-3h2v16H9V4zm3 5h2v6h-2V9zm3-3h2v12h-2V6zm3 5h2v2h-2v-2z"/></svg>
@@ -642,6 +645,9 @@
       <button type="button" onclick="copyText(location.href,'초대장 링크를 복사했어요')">
         <span class="ic lk">⧉</span>링크 복사
       </button>
+      <button type="button" class="bgm-toggle bgm-foot" aria-pressed="false">
+        <span class="ic">♪</span><span class="lbl">배경음악 켜기</span>
+      </button>
     </div>
     <div class="foot">
       <b>최근호 ♥ 이승현</b><br>
@@ -762,7 +768,16 @@ document.getElementById('modal').addEventListener('click', e => {
 
 /* ---------- BGM : gentle music-box loop (Web Audio, no files) ---------- */
 (function(){
-  const btn = document.getElementById('bgm');
+  const btns = document.querySelectorAll('.bgm-toggle');
+  function paint(v){
+    btns.forEach(b => {
+      b.classList.toggle('playing', v);
+      b.setAttribute('aria-pressed', v ? 'true' : 'false');
+      const lbl = b.querySelector('.lbl');
+      if (lbl) lbl.textContent = v ? '배경음악 끄기' : '배경음악 켜기';
+      if (b.id === 'bgm') b.setAttribute('aria-label', v ? '배경음악 끄기' : '배경음악 켜기');
+    });
+  }
   let ctx = null, master = null, timer = null, step = 0, on = false;
   const CH = [
     [60, 64, 67, 71], // Cmaj7
@@ -835,13 +850,11 @@ document.getElementById('modal').addEventListener('click', e => {
     }
     setTimeout(() => clearInterval(timer), 700);
   }
-  btn.addEventListener('click', () => {
+  btns.forEach(b => b.addEventListener('click', () => {
     on = !on;
-    btn.classList.toggle('playing', on);
-    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-    btn.setAttribute('aria-label', on ? '배경음악 끄기' : '배경음악 켜기');
+    paint(on);
     if (on) { start(); toast('배경음악을 켰어요'); } else { stop(); toast('배경음악을 껐어요'); }
-  });
+  }));
   document.addEventListener('visibilitychange', () => {
     if (!ctx) return;
     if (document.hidden && on) ctx.suspend();
