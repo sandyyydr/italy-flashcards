@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>최근호 ♥ 이승현 결혼합니다</title>
+<meta name="description" content="2027년 9월 25일 토요일 오후 1시 · 구미 라뷰웨딩컨벤션 끌레르벨홀">
+<meta property="og:title" content="최근호 ♥ 이승현 결혼합니다">
+<meta property="og:description" content="2027. 09. 25 SAT 1:00 PM · 구미 라뷰웨딩컨벤션 끌레르벨홀">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://sandyyydr.github.io/italy-flashcards/wedding-sample/img/hero.jpg">
+<meta name="theme-color" content="#f7efe8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&family=Gowun+Dodum&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fbf6f1;
+    --paper:#fffdfb;
+    --blush:#e8c3bf;
+    --rose:#c98b86;
+    --rose-deep:#a8645f;
+    --ink:#4a3f3b;
+    --ink-soft:#7c6c65;
+    --line:#eadcd4;
+    --shadow:0 10px 40px rgba(120,86,72,.12);
+    --serif:'Gowun Batang','Nanum Myeongjo',serif;
+    --display:'Nanum Myeongjo',serif;
+    --sans:'Gowun Dodum',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:radial-gradient(120% 60% at 50% 0%, #f3e6df 0%, #efe4dc 40%, #e9e0d8 100%);
+    font-family:var(--sans);color:var(--ink);line-height:1.75;
+    -webkit-font-smoothing:antialiased;word-break:keep-all;overflow-x:hidden;
+  }
+  .page{max-width:430px;margin:0 auto;background:var(--paper);box-shadow:0 0 60px rgba(120,86,72,.18);position:relative;overflow:hidden}
+
+  #progress{position:fixed;top:0;left:50%;transform:translateX(-50%);width:100%;max-width:430px;height:2px;z-index:70}
+  #progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blush),var(--rose));transition:width .1s linear}
+
+  /* ============ HERO ============ */
+  .hero{
+    position:relative;min-height:100svh;min-height:640px;display:flex;flex-direction:column;justify-content:flex-end;
+    padding:0 26px calc(46px + env(safe-area-inset-bottom));overflow:hidden;color:#fff;
+  }
+  .hero__bg{position:absolute;inset:0;background:#e6cdc6 center 22%/cover no-repeat;background-image:url('img/hero.jpg');transform:scale(1.02);animation:slow 22s ease-in-out infinite alternate}
+  @keyframes slow{from{transform:scale(1.02) translateY(0)}to{transform:scale(1.08) translateY(-8px)}}
+  .hero__bg::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(84,58,50,.18) 0%, rgba(84,58,50,0) 26%, rgba(72,48,42,.10) 55%, rgba(66,44,38,.74) 100%),
+               radial-gradient(120% 80% at 50% 100%, rgba(60,38,32,.5), transparent 60%)}
+  .hero__top{position:absolute;top:0;left:0;right:0;padding:26px 26px 0;display:flex;justify-content:space-between;
+    font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:rgba(255,255,255,.86)}
+  .hero__top span:last-child{letter-spacing:.18em}
+  .hero__inner{position:relative;z-index:2;text-align:center}
+  .hero__kicker{font-size:11px;letter-spacing:.5em;color:rgba(255,255,255,.82);margin-bottom:14px;text-transform:uppercase}
+  .hero__names{font-family:var(--display);font-weight:800;font-size:38px;line-height:1.22;text-shadow:0 2px 18px rgba(60,38,32,.4);margin:0}
+  .hero__names .heart{display:inline-block;color:#f6c9c3;font-size:26px;vertical-align:2px;margin:0 6px;animation:beat 2.6s ease-in-out infinite}
+  @keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.14)}24%{transform:scale(1)}36%{transform:scale(1.1)}}
+  .hero__sub{font-family:var(--serif);font-size:15px;letter-spacing:.28em;margin-top:10px;color:rgba(255,255,255,.94)}
+  .hero__rule{width:38px;height:1px;background:rgba(255,255,255,.6);margin:22px auto 18px}
+  .hero__date{font-family:var(--serif);font-size:14.5px;letter-spacing:.16em;color:#fff;line-height:2}
+  .hero__date b{font-weight:700;letter-spacing:.2em}
+  .hero__venue{font-size:12.5px;letter-spacing:.1em;color:rgba(255,255,255,.9);margin-top:2px}
+  .scroll-hint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font-size:9px;letter-spacing:.3em;
+    color:rgba(255,255,255,.7);z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;animation:floaty 2.4s ease-in-out infinite}
+  .scroll-hint::after{content:"";width:1px;height:22px;background:linear-gradient(rgba(255,255,255,.7),transparent)}
+  @keyframes floaty{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,5px)}}
+
+  #bgm{position:fixed;z-index:80;right:calc(50% - 215px + 16px);bottom:calc(18px + env(safe-area-inset-bottom));
+    width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.55);
+    background:rgba(74,63,59,.42);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);
+    color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;
+    box-shadow:0 6px 20px rgba(60,38,32,.22);transition:transform .25s,background .25s}
+  #bgm:active{transform:scale(.94)}
+  #bgm svg{width:20px;height:20px;fill:currentColor}
+  #bgm .ring{position:absolute;inset:-3px;border-radius:50%;border:1px solid rgba(255,255,255,.3);opacity:0}
+  #bgm.playing .ring{animation:pulse 2.4s ease-out infinite}
+  @keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.5)}}
+  #bgm .wave{display:none}
+  #bgm.playing .note{display:none}
+  #bgm.playing .wave{display:block}
+  @media (max-width:460px){ #bgm{right:16px} }
+
+  /* ============ common ============ */
+  section{padding:52px 26px;position:relative}
+  .sec-label{font-size:10px;letter-spacing:.42em;text-transform:uppercase;color:var(--rose);text-align:center;margin-bottom:10px}
+  .sec-title{font-family:var(--display);font-size:21px;font-weight:700;text-align:center;letter-spacing:.02em;margin:0 0 6px}
+  .sec-desc{text-align:center;font-size:12.5px;color:var(--ink-soft);margin:0 0 24px}
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.3,1)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+
+  /* ============ GREETING ============ */
+  .greet{background:linear-gradient(180deg,var(--paper),#fdf8f4)}
+  .greet__body{font-family:var(--serif);font-size:14.5px;line-height:2.15;text-align:center;color:#5d504a;margin:22px 0 0}
+  .greet__body .hl{color:var(--rose-deep)}
+  .greet__names{margin-top:30px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;text-align:center;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}
+  .greet__names .who{font-size:13px}
+  .greet__names .who b{display:block;font-family:var(--display);font-size:16px;font-weight:700;margin-top:4px}
+  .greet__names .who small{display:block;font-size:10.5px;letter-spacing:.24em;color:var(--ink-soft);margin-bottom:2px}
+  .greet__names .amp{color:var(--blush);font-size:18px}
+  .parents{margin-top:22px;font-size:12.5px;color:var(--ink-soft);line-height:2.1;display:grid;gap:4px}
+  .parents .row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dotted var(--line);padding-bottom:4px}
+  .parents .row span:first-child{color:var(--rose);font-size:11.5px;letter-spacing:.1em}
+  .parents .row span:last-child{text-align:right}
+  .ph{color:#9a8b84;background:#f4ece7;border-radius:4px;padding:1px 6px;font-size:11.5px;font-style:normal}
+
+  /* ============ WEBTOON ============ */
+  .webtoon{background:radial-gradient(90% 30% at 50% 0%, #fff 0%, #fbf4ef 60%, #f7efe9 100%);padding-left:0;padding-right:0}
+  .webtoon .sec-label,.webtoon .sec-title,.webtoon .sec-desc{padding:0 26px}
+  .ep{position:relative;margin-top:30px}
+  .ep__head{display:flex;align-items:center;gap:10px;padding:0 22px 11px}
+  .ep__badge{font-family:var(--serif);font-size:10.5px;letter-spacing:.16em;color:#fff;
+    background:linear-gradient(135deg,var(--rose),var(--rose-deep));padding:4px 10px;border-radius:999px;flex:none;
+    box-shadow:0 3px 10px rgba(168,100,95,.3)}
+  .ep__title{font-family:var(--display);font-size:14.5px;font-weight:700;margin:0}
+  .ep__panel{position:relative;margin:0 16px;border-radius:16px;overflow:hidden;background:linear-gradient(160deg,#f0ded7,#e7d3ca);
+    box-shadow:0 14px 34px rgba(140,100,86,.16);min-height:180px}
+  .ep__panel + .ep__panel{margin-top:10px}
+  .ep__panel img{width:100%;height:auto;display:block}
+  .ep__panel.noimg{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center}
+  .ep__panel.noimg::after{content:"삽화 준비 중";font-size:11px;letter-spacing:.2em;color:#b79f95}
+  .gold{position:absolute;left:0;right:0;top:18px;text-align:center;font-family:'Cormorant Garamond',serif;font-size:23px;
+    letter-spacing:.04em;color:#8d6a3f;text-shadow:0 1px 10px rgba(255,255,255,.85),0 0 22px rgba(255,214,140,.7);font-weight:600}
+  .bubble{position:absolute;max-width:172px;background:rgba(255,255,255,.96);border-radius:18px;padding:9px 13px;
+    font-size:12.5px;line-height:1.5;color:#3f3631;box-shadow:0 6px 18px rgba(96,66,56,.18)}
+  .bubble::after{content:"";position:absolute;width:13px;height:13px;background:inherit;transform:rotate(45deg);border-radius:3px;bottom:-6px}
+  .bubble .nm{display:block;font-size:9.5px;letter-spacing:.14em;color:var(--rose);margin-bottom:2px;font-weight:700}
+  .bl{left:12px;bottom:14px}.bl::after{left:22px}
+  .br{right:12px;bottom:14px;text-align:right}.br::after{right:22px}
+  .tl{left:12px;top:14px}.tl::after{left:22px;top:-6px;bottom:auto}
+  .tr{right:12px;top:14px;text-align:right}.tr::after{right:22px;top:-6px;bottom:auto}
+  .bubble.think{background:rgba(255,255,255,.92);border:1px dashed rgba(201,139,134,.75);font-family:var(--serif);color:var(--rose-deep)}
+  .bubble.think::after{display:none}
+  .ep__cap{padding:12px 26px 0;font-family:var(--serif);font-size:12.8px;line-height:1.95;color:#5d504a}
+  .ep__cap .q{color:var(--rose-deep)}
+  .ep__turn{text-align:center;margin:26px auto 0;color:var(--blush);font-size:13px;letter-spacing:.3em}
+  .webtoon__end{margin:32px 20px 0;padding:24px 20px;border-radius:18px;text-align:center;
+    background:linear-gradient(150deg,#fff,#fbf1ec);border:1px solid var(--line);
+    font-family:var(--serif);font-size:13px;line-height:2;color:#5d504a}
+  .webtoon__end b{display:block;font-family:var(--display);font-size:16px;color:var(--rose-deep);margin-top:6px}
+
+  /* ============ DATE ============ */
+  .date{background:#fdf8f4;text-align:center}
+  .dday{display:inline-flex;flex-direction:column;gap:2px;align-items:center;margin:0 auto 22px;padding:14px 28px;
+    border-radius:999px;background:#fff;box-shadow:var(--shadow);border:1px solid var(--line)}
+  .dday .num{font-family:var(--display);font-size:24px;font-weight:800;color:var(--rose-deep)}
+  .dday .lbl{font-size:9.5px;letter-spacing:.3em;color:var(--ink-soft)}
+  .cal{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 14px 20px;box-shadow:0 8px 26px rgba(140,100,86,.08)}
+  .cal__head{font-family:var(--display);font-size:14px;letter-spacing:.18em;color:var(--rose-deep);margin-bottom:12px}
+  .cal__grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px 0}
+  .cal__dow,.cal__day{font-size:11.5px;line-height:1;height:34px;display:flex;align-items:center;justify-content:center;position:relative;color:#6a5a53}
+  .cal__dow{font-size:10px;letter-spacing:.1em;color:#a6958e;height:26px}
+  .cal__dow.sun,.cal__day.sun{color:#cf8b86}
+  .cal__day.on{color:#fff;font-weight:700;background:linear-gradient(140deg,var(--rose),var(--rose-deep));
+    border-radius:50%;width:32px;height:32px;box-shadow:0 4px 12px rgba(168,100,95,.4);justify-self:center;align-self:center}
+  .cal__day.on::after{content:"♥";position:absolute;top:-11px;left:50%;transform:translateX(-50%);font-size:9px;color:var(--rose)}
+  .date__line{font-family:var(--serif);font-size:13.5px;line-height:2.1;color:#5d504a;margin-top:20px}
+  .countdown{display:flex;justify-content:center;gap:10px;margin-top:18px}
+  .countdown div{min-width:62px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 4px;box-shadow:0 4px 14px rgba(140,100,86,.07)}
+  .countdown b{display:block;font-family:var(--display);font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums}
+  .countdown span{font-size:9px;letter-spacing:.16em;color:#a6958e}
+
+  /* ============ LOCATION ============ */
+  .loc{background:linear-gradient(180deg,#fdf8f4,#fbf4ef)}
+  .map{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);
+    background:linear-gradient(150deg,#eef1ea,#e3e7dd);height:205px;box-shadow:0 10px 26px rgba(140,100,86,.1)}
+  .map iframe{width:100%;height:100%;border:0;display:block;filter:saturate(.85)}
+  .map__card{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);
+    border-radius:12px;padding:10px 13px;box-shadow:0 6px 18px rgba(96,66,56,.16);display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .map__card .nm{font-family:var(--display);font-size:13px;font-weight:700}
+  .map__card .ad{font-size:11px;color:var(--ink-soft);margin-top:2px}
+  .map__card .pin{color:var(--rose);font-size:16px;flex:none}
+  .venue{margin-top:18px;text-align:center}
+  .venue__hall{font-family:var(--display);font-size:16.5px;font-weight:700}
+  .venue__addr{font-size:12.5px;color:var(--ink-soft);margin-top:6px;line-height:1.8}
+  .btns{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+  .btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:13px 4px;border-radius:14px;
+    border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font-size:11.5px;
+    box-shadow:0 4px 14px rgba(140,100,86,.07);transition:transform .18s;cursor:pointer;font-family:var(--sans)}
+  .btn:active{transform:scale(.97)}
+  .btn .ic{width:22px;height:22px;border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:700}
+  .btn .ic.naver{background:#03c75a}
+  .btn .ic.kakao{background:#f7e14a;color:#3c1e1e}
+  .btn .ic.tmap{background:#1a63d8}
+  .btn.wide{grid-column:1 / -1;flex-direction:row;gap:8px;padding:12px;font-size:12px}
+  .btn.wide .ic{background:#e8ded8;color:#7c6c65}
+
+  /* ============ ACCOUNT ============ */
+  .acc{background:#fffdfb}
+  .acc__item{border:1px solid var(--line);border-radius:16px;margin-bottom:10px;overflow:hidden;background:#fff}
+  .acc__item summary{list-style:none;cursor:pointer;padding:15px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;
+    font-family:var(--display);font-size:14px;font-weight:700}
+  .acc__item summary::-webkit-details-marker{display:none}
+  .acc__item summary .chev{width:18px;height:18px;border-radius:50%;background:#f4ece7;color:var(--rose);
+    display:flex;align-items:center;justify-content:center;font-size:10px;transition:transform .3s;flex:none}
+  .acc__item[open] summary .chev{transform:rotate(180deg)}
+  .acc__body{padding:0 18px 16px;border-top:1px dashed var(--line)}
+  .acct{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dotted var(--line)}
+  .acct:last-child{border-bottom:0;padding-bottom:2px}
+  .acct .info{min-width:0}
+  .acct .bank{font-size:12px;color:var(--rose)}
+  .acct .own{font-size:11px;color:var(--ink-soft);margin-top:1px}
+  .copy{flex:none;border:1px solid var(--line);background:#fdf7f3;color:var(--rose-deep);border-radius:999px;
+    padding:7px 12px;font-size:11px;cursor:pointer;font-family:var(--sans)}
+  .copy:active{transform:scale(.95)}
+  .acc__note{font-size:11px;color:#a6958e;text-align:center;margin-top:12px;line-height:1.8}
+
+  /* ============ RSVP ============ */
+  .rsvp{background:linear-gradient(180deg,#fbf4ef,#f7efe9)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 20px;box-shadow:0 12px 30px rgba(140,100,86,.1)}
+  .card__top{text-align:center;padding-bottom:15px;border-bottom:1px dashed var(--line)}
+  .card__top .t{font-family:var(--display);font-size:15px;font-weight:700}
+  .card__top .s{font-size:11.5px;color:var(--ink-soft);margin-top:5px}
+  .chip{display:inline-block;margin-top:10px;font-size:10px;letter-spacing:.14em;color:#a06a5f;background:#f8ebe6;
+    border:1px solid #f0dcd4;border-radius:999px;padding:4px 10px}
+  .field{margin-top:14px}
+  .field label{display:block;font-size:11px;letter-spacing:.1em;color:var(--ink-soft);margin-bottom:5px}
+  .field input,.field textarea{width:100%;border:1px solid var(--line);background:#fdfaf8;border-radius:11px;
+    padding:11px 12px;font-family:var(--sans);font-size:13px;color:var(--ink);outline:none;transition:border-color .2s,background .2s}
+  .field input:focus,.field textarea:focus{border-color:var(--blush);background:#fff}
+  .field textarea{resize:none;height:70px;line-height:1.7}
+  .seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .seg input{display:none}
+  .seg label{display:flex;align-items:center;justify-content:center;margin:0;border:1px solid var(--line);border-radius:11px;
+    padding:11px 6px;font-size:12px;color:var(--ink-soft);cursor:pointer;background:#fdfaf8;letter-spacing:0}
+  .seg label:has(input:checked){border-color:var(--rose);background:#fdf1ec;color:var(--rose-deep);font-weight:700}
+  .submit{width:100%;margin-top:16px;border:0;border-radius:13px;padding:14px;background:linear-gradient(135deg,var(--rose),var(--rose-deep));
+    color:#fff;font-family:var(--display);font-size:14px;letter-spacing:.08em;font-weight:700;cursor:pointer;
+    box-shadow:0 8px 20px rgba(168,100,95,.28)}
+  .rsvp__note{font-size:10.5px;color:#a6958e;text-align:center;margin-top:12px;line-height:1.8}
+
+  /* ============ FOOTER ============ */
+  footer{padding:42px 26px calc(38px + env(safe-area-inset-bottom));text-align:center;background:#fffdfb;border-top:1px solid var(--line)}
+  .share{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .share button{display:flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);background:#fff;
+    border-radius:14px;padding:14px 8px;font-family:var(--sans);font-size:12px;color:var(--ink);cursor:pointer;
+    box-shadow:0 4px 14px rgba(140,100,86,.07)}
+  .share button:active{transform:scale(.98)}
+  .share .ic{width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#fff}
+  .share .ic.kk{background:#f7e14a;color:#3c1e1e}
+  .share .ic.lk{background:#e8ded8;color:#7c6c65}
+  .foot{margin-top:26px;font-family:var(--serif);font-size:12.5px;color:#8d7c74;line-height:2.1}
+  .foot b{color:var(--rose-deep);font-family:var(--display)}
+  .foot .tiny{font-size:10px;letter-spacing:.2em;color:#c0b0a8;margin-top:12px}
+
+  #toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,14px);z-index:90;
+    background:rgba(58,47,43,.92);color:#fff;border-radius:999px;padding:10px 18px;font-size:12px;
+    opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;white-space:nowrap;box-shadow:0 10px 26px rgba(40,28,24,.3)}
+  #toast.on{opacity:1;transform:translate(-50%,0)}
+
+  #modal{position:fixed;inset:0;z-index:95;display:none;align-items:center;justify-content:center;padding:26px;
+    background:rgba(58,47,43,.4);backdrop-filter:blur(3px)}
+  #modal.on{display:flex}
+  #modal .box{width:100%;max-width:340px;background:#fff;border-radius:20px;padding:26px 22px;text-align:center;
+    box-shadow:0 20px 50px rgba(40,28,24,.28);animation:pop .32s cubic-bezier(.2,.8,.3,1)}
+  @keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+  #modal .box .em{font-size:30px}
+  #modal .box h3{font-family:var(--display);font-size:16px;margin:10px 0 6px}
+  #modal .box p{font-size:12.5px;color:var(--ink-soft);line-height:1.9;margin:0}
+  #modal .box button{margin-top:18px;width:100%;border:0;border-radius:12px;padding:12px;background:#f4ece7;
+    color:var(--rose-deep);font-family:var(--sans);font-size:13px;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="progress"><i></i></div>
+
+<div class="page">
+
+  <!-- ================= HERO ================= -->
+  <div class="hero">
+    <div class="hero__bg" id="heroBg"></div>
+    <div class="hero__top">
+      <span>Wedding Invitation</span>
+      <span>2027</span>
+    </div>
+    <div class="hero__inner">
+      <div class="hero__kicker">We are getting married</div>
+      <h1 class="hero__names">최근호<span class="heart">♥</span>이승현</h1>
+      <div class="hero__sub">결혼합니다</div>
+      <div class="hero__rule"></div>
+      <div class="hero__date">
+        <b>2027. 09. 25</b> SAT<br>
+        <b>1:00 PM</b>
+      </div>
+      <div class="hero__venue">구미 라뷰웨딩컨벤션 끌레르벨홀</div>
+    </div>
+    <div class="scroll-hint">SCROLL</div>
+    <button id="bgm" aria-label="배경음악 켜기" aria-pressed="false">
+      <span class="ring"></span>
+      <svg class="note" viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
+      <svg class="wave" viewBox="0 0 24 24"><path d="M3 10h2v4H3v-4zm3-3h2v10H6V7zm3-3h2v16H9V4zm3 5h2v6h-2V9zm3-3h2v12h-2V6zm3 5h2v2h-2v-2z"/></svg>
+    </button>
+  </div>
+
+  <!-- ================= GREETING ================= -->
+  <section class="greet">
+    <div class="reveal">
+      <div class="sec-label">Invitation</div>
+      <h2 class="sec-title">소중한 분들을 모십니다</h2>
+    </div>
+    <div class="greet__body reveal d1">
+      웃다가 시작된 두 사람이<br>
+      이제 평생 웃으면서 살기로 했습니다.<br><br>
+      <span class="hl">뒷고기집 옆자리</span>에서 시작된 인연이<br>
+      2027년 9월의 어느 토요일,<br>
+      부부라는 이름으로 이어집니다.<br><br>
+      오셔서 저희의 첫날을<br>
+      같이 웃어 주세요.
+    </div>
+
+    <div class="greet__names reveal d2">
+      <div class="who"><small>GROOM</small><b>최근호</b></div>
+      <div class="amp">♥</div>
+      <div class="who"><small>BRIDE</small><b>이승현</b></div>
+    </div>
+
+    <div class="parents reveal d3">
+      <div class="row"><span>신랑측 혼주</span><span><em class="ph">[신랑측 혼주 성함 예정]</em></span></div>
+      <div class="row"><span>신부측 혼주</span><span><em class="ph">[신부측 혼주 성함 예정]</em></span></div>
+    </div>
+  </section>
+
+  <!-- ================= WEBTOON ================= -->
+  <section class="webtoon">
+    <div class="reveal">
+      <div class="sec-label">Our Story</div>
+      <h2 class="sec-title">웹툰으로 보는 우리 이야기</h2>
+      <p class="sec-desc">EP.01 – EP.06 · 30초면 충분합니다</p>
+    </div>
+
+    <!-- EP.01 -->
+    <article class="ep reveal">
+      <div class="ep__head">
+        <span class="ep__badge">EP.01</span>
+        <h3 class="ep__title">1월의 뒷고기집</h3>
+      </div>
+      <div class="ep__panel">
+        <img src="img/ep01.jpg" alt="뒷고기집에서 옆자리에 앉은 두 사람" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">
+        <div class="bubble bl"><span class="nm">승현</span>여기 앉아도 돼요?</div>
+        <div class="bubble br"><span class="nm">근호</span>네, 어차피 여기밖에 없어요.</div>
+      </div>
+      <div class="ep__cap">
+        11월 입사 승현 + 1월 입사 근호. 신규 모임에 <span class="q">둘 다 늦어서</span> 문 열고 들어갔더니,
+        남은 자리가 딱 둘.
+      </div>
+    </article>
+
+    <div class="ep__turn reveal">· · ·</div>
+
+    <!-- EP.02 -->
+    <article class="ep reveal">
+      <div class="ep__head">
+        <span class="ep__badge">EP.02</span>
+        <h3 class="ep__title">“목소리 너무 좋군…”</h3>
+      </div>
+      <div class="ep__panel">
+        <img src="img/ep02.jpg" alt="핸드폰을 건네는 두 사람" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">
+        <div class="bubble tl think">목소리… 너무 좋군…</div>
+        <div class="bubble bl"><span class="nm">승현</span>계속 얘기하고 싶은데… 번호 알려줄래요?</div>
+        <div class="bubble br"><span class="nm">근호</span>네, 지금 줄게요.</div>
+      </div>
+      <div class="ep__cap">
+        취향도, 이상형도, 웃는 지점까지 다 통함. 문제는 <span class="q">중저음 목소리</span>.
+        홀린 김에 승현이 먼저 물었다.
+      </div>
+    </article>
+
+    <div class="ep__turn reveal">· · ·</div>
+
+    <!-- EP.03 -->
+    <article class="ep reveal">
+      <div class="ep__head">
+        <span class="ep__badge">EP.03</span>
+        <h3 class="ep__title">샌드위치와 186cm의 심쿵 피지컬</h3>
+      </div>
+      <div class="ep__panel">
+        <img src="img/ep03.jpg" alt="사무실 문 앞에 서 있는 근호" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">
+        <div class="bubble bl"><span class="nm">승현</span>샌드위치, 드릴까요??</div>
+        <div class="bubble br"><span class="nm">근호</span>바로 내려갈게요.</div>
+      </div>
+      <div class="ep__cap">
+        다음 날은 온톡 안부, 그다음 날은 샌드위치. “드릴까요??” 했더니 3초 만에 답이 왔다.
+        <span class="q">문 열자마자 딱 서 있는 186cm.</span> 심쿵 두 번째.
+      </div>
+    </article>
+
+    <div class="ep__turn reveal">· · ·</div>
+
+    <!-- EP.04 -->
+    <article class="ep reveal">
+      <div class="ep__head">
+        <span class="ep__badge">EP.04</span>
+        <h3 class="ep__title">“언제 몇 시 몇 분 몇 초?!”</h3>
+      </div>
+      <div class="ep__panel">
+        <img src="img/ep04.jpg" alt="주말 각자의 자리에서 카톡을 나누는 두 사람" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">
+        <div class="bubble bl"><span class="nm">승현</span>언제 몇 시 몇 분 몇 초?!</div>
+        <div class="bubble br"><span class="nm">근호</span>오늘 보자!</div>
+      </div>
+      <div class="ep__cap">
+        주말엔 근호는 비상근무, 승현은 사촌 오빠 결혼식. 그런데 카톡은 <span class="q">쉴 새가 없었다.</span>
+        월요일 “저녁 먹자” 한마디에 승현의 직진 본능이 깨어남.
+      </div>
+    </article>
+
+    <div class="ep__turn reveal">· · ·</div>
+
+    <!-- EP.05 -->
+    <article class="ep reveal">
+      <div class="ep__head">
+        <span class="ep__badge">EP.05</span>
+        <h3 class="ep__title">달그릇공방 &amp; 강변공원의 ‘슬픈 다짐’</h3>
+      </div>
+      <div class="ep__panel">
+        <img src="img/ep05a.jpg" alt="파스타집에서 먹방 배틀 중인 두 사람" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">
+        <div class="bubble tl"><span class="nm">승현</span>나 이거 다 먹을 수 있어.</div>
+        <div class="bubble tr"><span class="nm">근호</span>…그럼 나는 두 접시.</div>
+      </div>
+      <div class="ep__cap">
+        파스타집 달그릇공방에서 먹방 배틀, 배 터질 뻔. 밤 11시 강변공원에서
+        <span class="q">다비치 ‘슬픈 다짐’ 취향 일치</span>로 빵 터짐.
+      </div>
+      <div class="ep__panel">
+        <img src="img/ep05b.jpg" alt="강변공원에서 손을 잡은 두 사람" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">
+        <div class="bubble tl"><span class="nm">근호</span>손 한번 재볼까?</div>
+        <div class="bubble tr"><span class="nm">승현</span>손 시려… 춥다!</div>
+      </div>
+      <div class="ep__cap">
+        “손 시렵다” 스킬로 덥석. 그날부터 밤 12시까지 <span class="q">매일 2만 보</span>.
+      </div>
+      <div class="ep__panel">
+        <img src="img/ep05c.jpg" alt="밤거리에서 마주 보는 두 사람" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">
+        <div class="bubble br"><span class="nm">근호</span>우리 사귀자.</div>
+      </div>
+      <div class="ep__cap">일주일 뒤, 근호의 직진 고백. <span class="q">연애 시작.</span></div>
+    </article>
+
+    <div class="ep__turn reveal">· · ·</div>
+
+    <!-- EP.06 -->
+    <article class="ep reveal">
+      <div class="ep__head">
+        <span class="ep__badge">EP.06</span>
+        <h3 class="ep__title">곰돌이 풍선과 “Will you marry me”</h3>
+      </div>
+      <div class="ep__panel">
+        <img src="img/ep06a.jpg" alt="촛불과 곰돌이 풍선이 가득한 거실" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">
+        <div class="bubble tl think">야근한다며…?</div>
+        <div class="bubble bl"><span class="nm">승현</span>이게 다 뭐야…!</div>
+      </div>
+      <div class="ep__cap">
+        “언제 프로포즈해?” “그러게~” 하던 근호. 결혼 <span class="q">딱 1년 전</span>, 몰래 칼퇴해서
+        촛불과 곰돌이 풍선을 불고 있었다. <span class="q">다 불기도 전에</span> 승현이 들어옴.
+      </div>
+      <div class="ep__panel">
+        <img src="img/ep06b.jpg" alt="반지를 끼워 주는 두 사람" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">
+        <div class="gold">Will you marry me</div>
+        <div class="bubble bl"><span class="nm">근호</span>나랑 결혼해 줄래?</div>
+        <div class="bubble br"><span class="nm">승현</span>…응. (눈물 먼저)</div>
+      </div>
+      <div class="ep__cap">반지가 쏙. 눈물은 반지보다 빨랐다.</div>
+    </article>
+
+    <div class="webtoon__end reveal">
+      2026년 9월 25일의 프러포즈,<br>
+      그리고 2027년 9월 25일.
+      <b>평생을 함께하는 부부가 됩니다.</b>
+    </div>
+  </section>
+
+  <!-- ================= DATE ================= -->
+  <section class="date">
+    <div class="reveal">
+      <div class="sec-label">The Day</div>
+      <h2 class="sec-title">2027년 9월 25일 토요일</h2>
+      <p class="sec-desc">오후 1시 · 구미 라뷰웨딩컨벤션 끌레르벨홀</p>
+    </div>
+
+    <div class="dday reveal d1">
+      <span class="num" id="ddayNum">D-000</span>
+      <span class="lbl">결혼식까지</span>
+    </div>
+
+    <div class="cal reveal d2">
+      <div class="cal__head">SEPTEMBER 2027</div>
+      <div class="cal__grid" id="calGrid"></div>
+    </div>
+
+    <div class="date__line reveal d3">
+      토요일 오후 1시, 끌레르벨홀에서<br>
+      두 사람의 첫걸음을 함께 지켜봐 주세요.
+    </div>
+
+    <div class="countdown reveal d3">
+      <div><b id="cdD">-</b><span>DAYS</span></div>
+      <div><b id="cdH">-</b><span>HOURS</span></div>
+      <div><b id="cdM">-</b><span>MIN</span></div>
+      <div><b id="cdS">-</b><span>SEC</span></div>
+    </div>
+  </section>
+
+  <!-- ================= LOCATION ================= -->
+  <section class="loc">
+    <div class="reveal">
+      <div class="sec-label">Location</div>
+      <h2 class="sec-title">오시는 길</h2>
+      <p class="sec-desc">경북 구미시 새마을로 225</p>
+    </div>
+
+    <div class="map reveal d1">
+      <iframe title="라뷰웨딩컨벤션 위치 지도"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=128.3545%2C36.0985%2C128.3685%2C36.1075&amp;layer=mapnik&amp;marker=36.1030082%2C128.3614514"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="map__card">
+        <div>
+          <div class="nm">라뷰웨딩컨벤션</div>
+          <div class="ad">경북 구미시 새마을로 225</div>
+        </div>
+        <div class="pin">◉</div>
+      </div>
+    </div>
+
+    <div class="venue reveal d2">
+      <div class="venue__hall">구미 라뷰웨딩컨벤션 · 끌레르벨홀</div>
+      <div class="venue__addr">경북 구미시 새마을로 225 · 054-604-0113</div>
+    </div>
+
+    <div class="btns reveal d3">
+      <a class="btn" href="https://map.naver.com/p/search/%EA%B2%BD%EB%B6%81%20%EA%B5%AC%EB%AF%B8%EC%8B%9C%20%EC%83%88%EB%A7%88%EC%9D%84%EB%A1%9C%20225" target="_blank" rel="noopener">
+        <span class="ic naver">N</span>네이버 지도
+      </a>
+      <a class="btn" href="https://map.kakao.com/link/map/%EB%9D%BC%EB%B7%B0%EC%9B%A8%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98,27106942" target="_blank" rel="noopener">
+        <span class="ic kakao">K</span>카카오맵
+      </a>
+      <a class="btn" href="tmap://route?goalname=%EB%9D%BC%EB%B7%B0%EC%9B%A8%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98&amp;goalx=128.3614514&amp;goaly=36.1030082">
+        <span class="ic tmap">T</span>티맵
+      </a>
+      <button class="btn wide" type="button" onclick="copyText('경북 구미시 새마을로 225 라뷰웨딩컨벤션','주소를 복사했어요')">
+        <span class="ic">⧉</span>주소 복사하기
+      </button>
+    </div>
+  </section>
+
+  <!-- ================= ACCOUNT ================= -->
+  <section class="acc">
+    <div class="reveal">
+      <div class="sec-label">With Love</div>
+      <h2 class="sec-title">마음 전하실 곳</h2>
+      <p class="sec-desc">참석이 어려우신 분들을 위해 마련했습니다</p>
+    </div>
+
+    <div class="reveal d1">
+      <details class="acc__item">
+        <summary>신랑측 · 최근호 <span class="chev">▾</span></summary>
+        <div class="acc__body">
+          <div class="acct">
+            <div class="info">
+              <div class="bank">[은행] <span class="ph">[계좌번호 입력 예정]</span></div>
+              <div class="own">예금주 최근호</div>
+            </div>
+            <button class="copy" type="button" onclick="copyText('[은행] [계좌번호 입력 예정] 최근호','신랑측 계좌를 복사했어요')">복사</button>
+          </div>
+          <div class="acct">
+            <div class="info">
+              <div class="bank">[은행] <span class="ph">[신랑측 혼주 계좌 예정]</span></div>
+              <div class="own">예금주 <span class="ph">[혼주 성함]</span></div>
+            </div>
+            <button class="copy" type="button" onclick="copyText('[은행] [신랑측 혼주 계좌 예정]','계좌를 복사했어요')">복사</button>
+          </div>
+        </div>
+      </details>
+
+      <details class="acc__item">
+        <summary>신부측 · 이승현 <span class="chev">▾</span></summary>
+        <div class="acc__body">
+          <div class="acct">
+            <div class="info">
+              <div class="bank">[은행] <span class="ph">[계좌번호 입력 예정]</span></div>
+              <div class="own">예금주 이승현</div>
+            </div>
+            <button class="copy" type="button" onclick="copyText('[은행] [계좌번호 입력 예정] 이승현','신부측 계좌를 복사했어요')">복사</button>
+          </div>
+          <div class="acct">
+            <div class="info">
+              <div class="bank">[은행] <span class="ph">[신부측 혼주 계좌 예정]</span></div>
+              <div class="own">예금주 <span class="ph">[혼주 성함]</span></div>
+            </div>
+            <button class="copy" type="button" onclick="copyText('[은행] [신부측 혼주 계좌 예정]','계좌를 복사했어요')">복사</button>
+          </div>
+        </div>
+      </details>
+    </div>
+    <p class="acc__note reveal d2">※ 샘플 화면입니다. 실제 계좌번호와 혼주 성함은<br>청첩장 발행 전에 채워 넣을 예정입니다.</p>
+  </section>
+
+  <!-- ================= RSVP ================= -->
+  <section class="rsvp">
+    <div class="reveal">
+      <div class="sec-label">RSVP</div>
+      <h2 class="sec-title">참석 여부 전하기</h2>
+      <p class="sec-desc">2027년 8월 25일까지 알려 주시면 감사하겠습니다</p>
+    </div>
+
+    <div class="card reveal d1">
+      <div class="card__top">
+        <div class="t">참석 의사 전달</div>
+        <div class="s">따뜻한 축하의 마음을 남겨 주세요</div>
+        <span class="chip">샘플 체험용 · 실제 접수 아님</span>
+      </div>
+      <form id="rsvpForm" onsubmit="return submitRsvp(event)">
+        <div class="field">
+          <label for="gname">성함</label>
+          <input id="gname" name="name" type="text" placeholder="홍길동" autocomplete="name">
+        </div>
+        <div class="field">
+          <label>참석 여부</label>
+          <div class="seg">
+            <label><input type="radio" name="attend" value="yes" checked><span>참석합니다</span></label>
+            <label><input type="radio" name="attend" value="no"><span>축하만 전합니다</span></label>
+          </div>
+        </div>
+        <div class="field">
+          <label for="gmsg">축하 메시지</label>
+          <textarea id="gmsg" name="msg" placeholder="축하의 한마디를 남겨 주세요"></textarea>
+        </div>
+        <button class="submit" type="submit">마음 전하기</button>
+      </form>
+      <p class="rsvp__note">이 화면은 동작을 미리 보여 드리는 <b>샘플</b>입니다.<br>실제 접수는 추후 구글폼과 연결할 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="share">
+      <button type="button" onclick="shareKakao()">
+        <span class="ic kk">T</span>카카오톡으로 공유
+      </button>
+      <button type="button" onclick="copyText(location.href,'초대장 링크를 복사했어요')">
+        <span class="ic lk">⧉</span>링크 복사
+      </button>
+    </div>
+    <div class="foot">
+      <b>최근호 ♥ 이승현</b><br>
+      2027. 09. 25 SAT 1:00 PM<br>
+      구미 라뷰웨딩컨벤션 끌레르벨홀
+      <div class="tiny">MOBILE WEBTOON INVITATION</div>
+    </div>
+  </footer>
+</div>
+
+<div id="toast"></div>
+<div id="modal">
+  <div class="box">
+    <div class="em">💌</div>
+    <h3>마음이 전해졌어요</h3>
+    <p>샘플 화면이라 실제로 접수되지는 않습니다.<br>따뜻한 마음 감사합니다!</p>
+    <button type="button" onclick="document.getElementById('modal').classList.remove('on')">확인</button>
+  </div>
+</div>
+
+<script>
+/* ---------- scroll progress + reveal ---------- */
+const bar = document.querySelector('#progress i');
+addEventListener('scroll', () => {
+  const h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.width = (h > 0 ? (scrollY / h) * 100 : 0) + '%';
+}, {passive:true});
+
+const io = new IntersectionObserver((es) => {
+  es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, {threshold:.1, rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* ---------- hero image fallback ---------- */
+const heroBg = document.getElementById('heroBg');
+(function(){
+  const probe = new Image();
+  probe.onload = () => { heroBg.style.backgroundImage = "url('img/hero.jpg')"; };
+  probe.src = 'img/hero.jpg';
+})();
+
+/* ---------- calendar (Sept 2027) ---------- */
+(function(){
+  const grid = document.getElementById('calGrid');
+  ['일','월','화','수','목','금','토'].forEach((d,i) => {
+    const s = document.createElement('div');
+    s.className = 'cal__dow' + (i === 0 ? ' sun' : '');
+    s.textContent = d;
+    grid.appendChild(s);
+  });
+  const first = new Date(2027, 8, 1).getDay();
+  for (let i = 0; i < first; i++) grid.appendChild(document.createElement('div'));
+  for (let d = 1; d <= 30; d++) {
+    const cell = document.createElement('div');
+    cell.className = 'cal__day' + (new Date(2027, 8, d).getDay() === 0 ? ' sun' : '');
+    cell.textContent = d;
+    if (d === 25) cell.classList.add('on');
+    grid.appendChild(cell);
+  }
+})();
+
+/* ---------- D-day + countdown ---------- */
+const WED = new Date('2027-09-25T13:00:00+09:00').getTime();
+function tick(){
+  const diff = WED - Date.now();
+  document.getElementById('ddayNum').textContent = diff > 0 ? 'D-' + Math.ceil(diff / 86400000) : 'D-DAY';
+  const s = Math.max(0, Math.floor(diff / 1000));
+  const pad = n => String(n).padStart(2, '0');
+  document.getElementById('cdD').textContent = Math.floor(s / 86400);
+  document.getElementById('cdH').textContent = pad(Math.floor(s % 86400 / 3600));
+  document.getElementById('cdM').textContent = pad(Math.floor(s % 3600 / 60));
+  document.getElementById('cdS').textContent = pad(s % 60);
+}
+tick(); setInterval(tick, 1000);
+
+/* ---------- toast + copy ---------- */
+let toastTimer;
+function toast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('on');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('on'), 1800);
+}
+function copyText(text, msg){
+  const done = () => toast(msg || '복사했어요');
+  const fallback = () => {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done(); } catch(e) { toast('길게 눌러 복사해 주세요'); }
+    ta.remove();
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done).catch(fallback);
+  } else fallback();
+}
+
+/* ---------- share ---------- */
+function shareKakao(){
+  const data = {
+    title: '최근호 ♥ 이승현 결혼합니다',
+    text: '2027. 09. 25 SAT 1:00 PM · 구미 라뷰웨딩컨벤션 끌레르벨홀',
+    url: location.href
+  };
+  if (navigator.share) navigator.share(data).catch(() => {});
+  else copyText(location.href, '링크를 복사했어요. 카카오톡에 붙여 넣어 주세요');
+}
+
+/* ---------- RSVP sample ---------- */
+function submitRsvp(e){
+  e.preventDefault();
+  document.getElementById('modal').classList.add('on');
+  return false;
+}
+document.getElementById('modal').addEventListener('click', e => {
+  if (e.target.id === 'modal') e.currentTarget.classList.remove('on');
+});
+
+/* ---------- BGM : gentle music-box loop (Web Audio, no files) ---------- */
+(function(){
+  const btn = document.getElementById('bgm');
+  let ctx = null, master = null, timer = null, step = 0, on = false;
+  const CH = [
+    [60, 64, 67, 71], // Cmaj7
+    [57, 60, 64, 67], // Am7
+    [53, 57, 60, 64], // Fmaj7
+    [55, 59, 62, 65]  // G7
+  ];
+  const MEL = [72, 76, 79, 76, 74, 71, 67, 71];
+  const f = m => 440 * Math.pow(2, (m - 69) / 12);
+  const T = 0.42;
+  let next = 0;
+
+  function bell(freq, when, gain, dur){
+    const o = ctx.createOscillator(), g = ctx.createGain(), h = ctx.createOscillator(), hg = ctx.createGain();
+    o.type = 'triangle'; o.frequency.value = freq;
+    h.type = 'sine'; h.frequency.value = freq * 2.01;
+    g.gain.setValueAtTime(0, when);
+    g.gain.linearRampToValueAtTime(gain, when + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0008, when + dur);
+    hg.gain.setValueAtTime(0, when);
+    hg.gain.linearRampToValueAtTime(gain * 0.22, when + 0.008);
+    hg.gain.exponentialRampToValueAtTime(0.0004, when + dur * 0.6);
+    o.connect(g); h.connect(hg); g.connect(master); hg.connect(master);
+    o.start(when); h.start(when);
+    o.stop(when + dur + 0.05); h.stop(when + dur + 0.05);
+  }
+
+  function playStep(s, when){
+    const bar = Math.floor(s / 6) % 4;
+    const beat = s % 6;
+    const chord = CH[bar];
+    if (beat === 0 || beat === 3) bell(f(chord[0] - 12), when, 0.075, 2.4);
+    if (beat === 0) chord.forEach((n, i) => bell(f(n), when + i * 0.055, 0.028, 1.9));
+    if (s % 3 === 0) bell(f(MEL[Math.floor(s / 3) % MEL.length]), when + 0.02, 0.055, 1.6);
+    if (beat === 5 && s % 12 === 11) bell(f(chord[3] + 12), when + 0.1, 0.02, 1.2);
+  }
+
+  function scheduler(){
+    if (!ctx) return;
+    while (next < ctx.currentTime + 0.25) {
+      playStep(step, next);
+      next += T / 2;
+      step++;
+    }
+  }
+
+  function start(){
+    if (!ctx) {
+      ctx = new (window.AudioContext || window.webkitAudioContext)();
+      master = ctx.createGain();
+      master.gain.value = 0;
+      const lp = ctx.createBiquadFilter();
+      lp.type = 'lowpass'; lp.frequency.value = 2600; lp.Q.value = 0.6;
+      master.connect(lp); lp.connect(ctx.destination);
+    }
+    ctx.resume();
+    next = ctx.currentTime + 0.08;
+    master.gain.cancelScheduledValues(ctx.currentTime);
+    master.gain.setValueAtTime(master.gain.value, ctx.currentTime);
+    master.gain.linearRampToValueAtTime(0.5, ctx.currentTime + 1.2);
+    clearInterval(timer);
+    timer = setInterval(scheduler, 60);
+    scheduler();
+  }
+  function stop(){
+    if (master) {
+      master.gain.cancelScheduledValues(ctx.currentTime);
+      master.gain.setValueAtTime(master.gain.value, ctx.currentTime);
+      master.gain.linearRampToValueAtTime(0, ctx.currentTime + 0.6);
+    }
+    setTimeout(() => clearInterval(timer), 700);
+  }
+  btn.addEventListener('click', () => {
+    on = !on;
+    btn.classList.toggle('playing', on);
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.setAttribute('aria-label', on ? '배경음악 끄기' : '배경음악 켜기');
+    if (on) { start(); toast('배경음악을 켰어요'); } else { stop(); toast('배경음악을 껐어요'); }
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (!ctx) return;
+    if (document.hidden && on) ctx.suspend();
+    else if (!document.hidden && on) ctx.resume();
+  });
+})();
+</script>
+</body>
+</html>
