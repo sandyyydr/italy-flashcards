@@ -1,4 +1,4 @@
-const CACHE = 'italy-planner-v21';
+const CACHE = 'italy-planner-v22';
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', './index.html'])));
   self.skipWaiting();
